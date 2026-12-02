@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- P20 · long-press shortcuts on the launcher icon.
+     Static rather than dynamic: these four are the same four every install has,
+     they never change, and a dynamic shortcut would mean a Kotlin call on every
+     launch to publish a list that is a constant.
+
+     Triple slash in the URIs on purpose — `vantera://log` parses with `log` as
+     the host and an empty path, which matches no route. See `IntentRouter._go`. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="log_grey"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_grey">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="${deepLinkScheme}:///log?action=dumpGrey"
+            android:targetPackage="${applicationId}"
+            android:targetClass="com.vantera.app.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="log_fresh"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_fresh">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="${deepLinkScheme}:///log?action=fillFresh"
+            android:targetPackage="${applicationId}"
+            android:targetClass="com.vantera.app.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="log_propane"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_propane">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="${deepLinkScheme}:///log?action=fillPropane"
+            android:targetPackage="${applicationId}"
+            android:targetClass="com.vantera.app.MainActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="log_shore"
+        android:enabled="true"
+        android:shortcutShortLabel="@string/shortcut_shore">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="${deepLinkScheme}:///log?action=shorePower"
+            android:targetPackage="${applicationId}"
+            android:targetClass="com.vantera.app.MainActivity" />
+    </shortcut>
+</shortcuts>

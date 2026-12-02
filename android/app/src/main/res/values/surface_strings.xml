@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- P19/P20. Separate from the generated app_name resValue so the flavor
+     machinery in build.gradle.kts stays the only owner of that one. -->
+<resources>
+    <string name="widget_description">How long you can stay, and what runs out first.</string>
+    <string name="widget_autonomy">AUTONOMY</string>
+    <string name="widget_subscription_ended">subscription ended</string>
+    <string name="widget_est">est.</string>
+    <string name="widget_setup">Set up your van</string>
+    <string name="age_just_now">just now</string>
+    <string name="age_hours_ago">%d h ago</string>
+    <plurals name="age_days_ago">
+        <item quantity="one">1 day ago</item>
+        <item quantity="other">%d days ago</item>
+    </plurals>
+    <string name="tile_label">Log a fill or dump</string>
+    <string name="shortcut_grey">Dump grey</string>
+    <string name="shortcut_fresh">Fill fresh</string>
+    <string name="shortcut_propane">Top up propane</string>
+    <string name="shortcut_shore">Shore power</string>
+</resources>

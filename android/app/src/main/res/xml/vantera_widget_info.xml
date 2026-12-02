@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- P19. Sizes chosen to match the iOS pair rather than to fill the grid:
+     2x2 is the small (hero + constraint), 4x2 is the medium (hero + the four
+     gauges). `resizeMode` lets a user stretch it, and the Glance composable
+     is responsive, so a stretched widget renders the wide layout rather than
+     a scaled-up narrow one.
+
+     updatePeriodMillis is 0 on purpose. The app pushes on every model change,
+     which is the only time the number moves; a periodic poll would spend the
+     launcher's budget re-reading a value nothing wrote. -->
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:minWidth="140dp"
+    android:minHeight="140dp"
+    android:targetCellWidth="2"
+    android:targetCellHeight="2"
+    android:maxResizeWidth="320dp"
+    android:maxResizeHeight="160dp"
+    android:description="@string/widget_description"
+    android:previewLayout="@layout/widget_preview"
+    android:resizeMode="horizontal|vertical"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen" />
