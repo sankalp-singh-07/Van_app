@@ -1,0 +1,158 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Weather, sync, region bundles, vector tiles and the store SDK all need
+         this, and it belongs HERE rather than being inherited from the debug
+         manifest. Flutter's template ships INTERNET in src/debug and
+         src/profile only; an app that does not declare it in its own manifest
+         works perfectly in development and has no network at all in release,
+         which is the one build nobody runs before shipping. -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+
+    <!-- Location, for solar yield. Foreground only: there is deliberately no
+         ACCESS_BACKGROUND_LOCATION here, and adding one would require a Play
+         Store declaration for a feature this app does not have. COARSE is
+         listed first because it is genuinely sufficient — latitude to the
+         nearest few kilometres is all the solar model consumes — and FINE is
+         requested only so that a user who grants precise accuracy is not
+         downgraded. -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+
+    <!-- P18. Android 13+ requires this to be granted at runtime, and the app
+         asks for it after the first logged fill rather than on launch — see
+         `NotificationScheduler.askPermission`.
+
+         There is deliberately no SCHEDULE_EXACT_ALARM here. Everything this app
+         schedules is inexact (`inexactAllowWhileIdle`): a tank that fills
+         tomorrow does not justify waking a sleeping device to the minute, and
+         asking for the exact-alarm permission would be the app overstating its
+         own urgency to both the OS and the user. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+
+    <!-- Scheduled notifications are held by AlarmManager, which forgets them
+         across a reboot. Without this the user simply stops being told
+         anything after their phone restarts, silently. -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+
+    <!-- The app is fully functional with no location at all, so a device
+         without GPS must not be filtered out of the store listing. -->
+    <uses-feature android:name="android.hardware.location" android:required="false"/>
+    <uses-feature android:name="android.hardware.location.gps" android:required="false"/>
+
+    <application
+        android:label="@string/app_name"
+        android:allowBackup="false"
+        android:fullBackupContent="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:name="${applicationName}"
+        android:icon="@mipmap/ic_launcher">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:taskAffinity=""
+            android:theme="@style/LaunchTheme"
+            android:configChanges="orientation|keyboardHidden|keyboard|screenSize|smallestScreenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
+            android:hardwareAccelerated="true"
+            android:windowSoftInputMode="adjustResize">
+            <!-- Specifies an Android theme to apply to this Activity as soon as
+                 the Android process has started. This theme is visible to the user
+                 while the Flutter UI initializes. After that, this theme continues
+                 to determine the Window background behind the Flutter UI. -->
+            <meta-data
+              android:name="io.flutter.embedding.android.NormalTheme"
+              android:resource="@style/NormalTheme"
+              />
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <!-- Deep links: vantera://log, vantera://service/<id>.
+                 The scheme is per-flavor, injected from build.gradle.kts. -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="${deepLinkScheme}"/>
+            </intent-filter>
+            <!-- P20 · long-press the launcher icon. Four entries, one per
+                 loggable action, all of them the deep link above with an
+                 `?action=` on it. -->
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts"/>
+        </activity>
+
+        <!-- P19 · the Glance home screen widget. `SurfaceBridge` names this
+             class explicitly, so a rename here silently stops every widget
+             refreshing. Exported because the launcher lives in another process
+             and has to be able to bind it. -->
+        <receiver
+            android:name=".VanteraWidgetReceiver"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/vantera_widget_info"/>
+        </receiver>
+
+        <!-- P20 · the quick settings tile. Opens the log sheet; it is not a
+             toggle. See QuickLogTileService for why it never lights up. -->
+        <service
+            android:name=".QuickLogTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_stat_autonomy"
+            android:label="@string/tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter>
+                <action android:name="android.service.quicksettings.action.QS_TILE"/>
+            </intent-filter>
+        </service>
+        <!-- P18. The plugin ships no receivers of its own, so a scheduled
+             notification without these is one that is silently never shown —
+             the app looks like it is working right up until the moment it has
+             something to say. The boot receiver is what reinstates the queue
+             after a restart. -->
+        <receiver android:exported="false"
+            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationReceiver"/>
+        <receiver android:exported="false"
+            android:name="com.dexterous.flutterlocalnotifications.ScheduledNotificationBootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED"/>
+                <action android:name="android.intent.action.QUICKBOOT_POWERON"/>
+                <action android:name="com.htc.intent.action.QUICKBOOT_POWERON"/>
+            </intent-filter>
+        </receiver>
+
+        <!-- Don't delete the meta-data below.
+             This is used by the Flutter tool to generate GeneratedPluginRegistrant.java -->
+        <meta-data
+            android:name="flutterEmbedding"
+            android:value="2" />
+    </application>
+    <!-- Required to query activities that can process text, see:
+         https://developer.android.com/training/package-visibility and
+         https://developer.android.com/reference/android/content/Intent#ACTION_PROCESS_TEXT.
+
+         In particular, this is used by the Flutter engine in io.flutter.plugin.text.ProcessTextPlugin. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.PROCESS_TEXT"/>
+            <data android:mimeType="text/plain"/>
+        </intent>
+        <!-- Android 11+ package visibility. Without these the camera intent and
+             the browser both resolve to nothing and fail silently: a photo
+             attachment that does nothing, and a Terms link that does nothing.
+             image_picker declares its own, but the legal links are ours. -->
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="https"/>
+        </intent>
+    </queries>
+</manifest>
