@@ -1,0 +1,349 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+# A new push to the same PR cancels the previous run — three flavors on a
+# macOS runner is the expensive part of this workflow.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Keep in step with .fvmrc.
+  FLUTTER_VERSION: "3.44.8"
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Format
+        run: dart format --set-exit-if-changed --output=none lib test packages/vantera_domain/lib packages/vantera_domain/test packages/vantera_ui/lib
+      - name: Analyze
+        run: flutter analyze --fatal-infos
+      - name: Enforce file/class size limits
+        run: dart run tool/check_sizes.dart
+      # P12 · no position may reach the network, including analytics and crash
+      # reports. `test/passive_observation_test.dart` asserts it for the payloads
+      # that exist today; this catches the next one at the moment it is written,
+      # which is the only moment anyone is thinking about it.
+      - name: No position in outbound payloads
+        run: dart run tool/check_no_position_egress.dart
+      # P28 · a skipped test is a decision to ship without that coverage.
+      # Sometimes correct — the goldens are host-specific and skipped with a
+      # reason next to them. Never correct with no reason at all: six months on,
+      # "deliberate" and "this broke and somebody was in a hurry" look identical.
+      - name: Every skip is explained
+        run: dart run tool/check_no_skips.dart
+      # Generated drift code and the committed schema snapshot are checked in.
+      # Regenerating must be a no-op — a stale .g.dart or a schema edit without
+      # a re-dump silently breaks every future migration test.
+      - name: Generated code is up to date
+        run: |
+          dart run build_runner build
+          dart run drift_dev schema dump lib/data/app_db.dart drift_schemas/
+          # The frozen schemas the migration test runs against. Regenerating
+          # must be a no-op for the same reason the dump must: a new schema
+          # version whose test helper was never generated fails as "unknown
+          # schema version N" at the moment somebody else pulls, rather than at
+          # the moment it was introduced.
+          dart run drift_dev schema generate --data-classes --companions             drift_schemas/ test/generated_migrations/
+          # The ARB catalogue and the Dart it generates, for the same reason.
+          flutter gen-l10n
+          git diff --exit-code -- '*.g.dart' drift_schemas/             test/generated_migrations/ lib/l10n/
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter test
+      # P25 · `test/contrast_test.dart` regenerates `docs/qa/contrast.md` from
+      # the live token values. The document is derived, never maintained, so a
+      # token change that was not re-checked shows up here as a diff rather
+      # than as a table that quietly went stale.
+      - name: Contrast documentation is current
+        run: git diff --exit-code -- docs/qa/contrast.md
+      # P28 · 100 % of the domain package. It is pure — no Flutter, no IO, no
+      # clock, no randomness — so every line is reachable from a function call
+      # with a value in and a value out. A line that cannot be covered here is
+      # a line that cannot happen.
+      - name: Domain tests (pure Dart) and coverage
+        working-directory: packages/vantera_domain
+        run: |
+          dart pub get
+          dart test --coverage=coverage
+          dart run coverage:format_coverage --lcov --in=coverage             --out=lcov.info --report-on=lib
+      - name: Domain coverage is 100%
+        run: dart run tool/check_coverage.dart packages/vantera_domain/lcov.info
+      # P16 · the ETL has to keep running, and it has to keep running without
+      # the network: `--from` replays a saved Overpass response, so a public API
+      # being down can never fail the build. This catches the normaliser
+      # breaking on real tag shapes, which unit tests over hand-written maps
+      # would not.
+      - name: Service ETL runs against its fixture
+        run: |
+          dart run tool/ingest_services.dart --region ci \
+            --bbox 44,-1,46,1 \
+            --from test/fixtures/overpass_sample.json \
+            --out build/services/ci.ndjson
+          test -s build/services/ci.ndjson
+
+  # P22 · the backend. Runs in workerd against a real local D1, because what
+  # these tests assert — idempotency, cursor ordering, the account claim,
+  # out-of-order billing webhooks — is SQL behaviour, and a mocked database
+  # would prove only that the mock agrees with itself.
+  workers:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: workers
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: workers/package-lock.json
+      - run: npm ci
+      # `Env` is generated from the bindings, never hand-written, so it has to
+      # exist before the type check can mean anything.
+      - run: npx wrangler types
+      - run: npm run typecheck
+      - run: npm test
+
+  build-android:
+    # The release AAB below is the artifact a release would be cut from: it
+    # must not build green while analyze or the tests are red.
+    needs: [analyze, test]
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        flavor: [dev, staging, prod]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter build apk --debug --flavor ${{ matrix.flavor }}
+      # P26 · the size ceiling, on the artifact the user would actually
+      # download. Debug APKs are meaningless here, so the prod flavor gets a
+      # release build of its own.
+      #
+      # An **App Bundle**, not an APK: Play has required AAB for new apps since
+      # 2021, so a pipeline that only ever produced APKs was measuring — and
+      # proving buildable — an artifact that cannot be uploaded. The APK is
+      # still built alongside it for the size gate, which needs a concrete
+      # download size rather than a bundle's.
+      - name: Release build and size
+        if: matrix.flavor == 'prod'
+        env:
+          DEFINES: >-
+            --dart-define=VANTERA_API_URL=${{ vars.VANTERA_API_URL }}
+            --dart-define=VANTERA_TILE_URL=${{ vars.VANTERA_TILE_URL }}
+            --dart-define=VANTERA_BUNDLE_URL=${{ vars.VANTERA_BUNDLE_URL }}
+            --dart-define=VANTERA_STYLE_URL=${{ vars.VANTERA_STYLE_URL }}
+        run: |
+          flutter build appbundle --release --flavor prod $DEFINES
+          flutter build apk --release --flavor prod $DEFINES
+          dart run tool/check_budgets.dart size             build/app/outputs/flutter-apk/app-prod-release.apk
+
+  # The one thing that cannot be checked by building: whether a release build
+  # is actually *configured*. Every one of these is a `String.fromEnvironment`
+  # or a manifest entry that is silently empty when nobody supplies it, and each
+  # produces a build that runs perfectly and does nothing — no network on
+  # Android, an empty map, a store that grants subscriptions for free.
+  release-config:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Release configuration is complete
+        run: dart run tool/check_release_config.dart
+
+  # P8 · the reveal's frame budget, on hardware.
+  #
+  # A widget test cannot measure jank: `flutter test` renders into a fake clock
+  # with no raster thread, so every frame is free. This is the only place the
+  # "zero dropped frames" acceptance criterion is actually checked.
+  #
+  # API 26 on the default x86_64 image is deliberately the *slowest* thing CI
+  # will run — a budget that only passes on fast hardware tells you nothing
+  # about the 2019-class Android the product is aimed at. The assertion lives
+  # in test_driver/integration_test.dart, on the host side, because that is
+  # where the timeline arrives.
+  reveal-jank:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+
+      # KVM, or the emulator falls back to software rendering and every frame
+      # misses the budget for reasons that have nothing to do with our code.
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"'             | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      - name: Frame budgets, cold start and the full arc
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 26
+          arch: x86_64
+          profile: pixel_2
+          force-avd-creation: false
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          disable-animations: false
+          script: |
+            for target in reveal_jank scroll_jank arc; do
+              flutter drive                 --driver=test_driver/integration_test.dart                 --target=integration_test/${target}_test.dart                 --profile                 --flavor dev
+            done
+            # P26 · cold start is measured by the SDK, not by a test: a test
+            # cannot observe its own process starting. `--trace-startup` writes
+            # build/start_up_info.json on the way up.
+            timeout 180 flutter run --profile --trace-startup --flavor dev -d emulator-5554 || true
+            dart run tool/check_budgets.dart startup
+
+      # The verdict is a pass/fail line; the timeline is what you need when it
+      # fails, so it outlives the runner.
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reveal-timeline
+          path: build/integration_response_data/
+          if-no-files-found: warn
+
+  # This job is the only verification the iOS flavor build configurations get:
+  # they are hand-edited in project.pbxproj and cannot be built on Windows.
+  build-ios:
+    runs-on: macos-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        flavor: [dev, staging, prod]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter build ios --debug --no-codesign --flavor ${{ matrix.flavor }}
+
+  # The content foundry. Not the videos — nothing here renders — but the rules
+  # that decide what may be written, and the arithmetic that decides whether
+  # enough of it can be.
+  #
+  # Two things run, and the second is the one this job exists for.
+  #
+  # `selftest.py` is the eight passes: the shared regression corpus, every
+  # module's own demo, the corpus through every gate, the spec bank, the brief
+  # linter, the template sweep, the judge's anchors and the volume report.
+  #
+  # `batch.py volume --check` is **G4**, and it fails the build below 60
+  # posts/app/month with the arithmetic in the error. It exists because a goal
+  # inversion survived fifteen rounds of review: every round tightened the
+  # gates, every round the honest output got smaller, and nothing was
+  # computing the number that would have said so. A gate can be recalibrated
+  # by whoever is trying to ship; a floor with a build behind it cannot.
+  #
+  # **The shared rules live beside the three repos, not inside this one.**
+  # `../register/` is the module Vantera, Endonem and Migraine Meta share —
+  # that is the whole point of it, and it is why a copy per repo was the defect
+  # it was written to close. CI therefore needs it checked out, and until it
+  # has a remote there is nothing to check out from: set the `REGISTER_REPO`
+  # repository variable to its slug and this job runs. Unset, it emits a
+  # warning rather than passing quietly, because a check that silently does not
+  # run is worse than no check.
+  reels:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: van_app
+      - if: vars.REGISTER_REPO == ''
+        run: |
+          echo "::warning title=Foundry unverified::vars.REGISTER_REPO is not           set, so ../register/ cannot be checked out and neither the gate           selftest nor the G4 volume floor ran."
+      - uses: actions/checkout@v4
+        if: vars.REGISTER_REPO != ''
+        with:
+          repository: ${{ vars.REGISTER_REPO }}
+          path: register
+      - uses: actions/setup-python@v5
+        if: vars.REGISTER_REPO != ''
+        with:
+          python-version: "3.12"
+      - name: Install what the gates need
+        if: vars.REGISTER_REPO != ''
+        run: pip install pillow
+      # ffmpeg/ffprobe are a hard requirement of `batch.demo`: without them
+      # every render fails one at a time, slowly, hours into a build.
+      - name: ffmpeg
+        if: vars.REGISTER_REPO != ''
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: The gates
+        if: vars.REGISTER_REPO != ''
+        working-directory: van_app
+        env:
+          REGISTER_HOME: ${{ github.workspace }}/register
+        run: python tool/reels/selftest.py
+      # G4. The math is in the failure, so a red build here is readable
+      # without opening anything.
+      - name: G4 · the volume floor
+        if: vars.REGISTER_REPO != ''
+        working-directory: van_app
+        env:
+          REGISTER_HOME: ${{ github.workspace }}/register
+        run: python tool/reels/batch.py volume --check
+
+  commits:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm install --no-save @commitlint/cli @commitlint/config-conventional
+      - name: Lint commit messages
+        run: npx commitlint --from ${{ github.event.pull_request.base.sha }} --to ${{ github.event.pull_request.head.sha }} --verbose
