@@ -1,0 +1,2459 @@
+{
+  "@@locale": "fr",
+  "appTitle": "Vantera",
+  "@appTitle": {
+    "description": "The product name, as shown in the task switcher."
+  },
+  "autonomyEyebrow": "HORS RÉSEAU POUR",
+  "@autonomyEyebrow": {
+    "description": "Small tracked label above the hero number on the dashboard. Deliberately not 'AUTONOMY': that is RV-trade jargon the app never defines, and the eyebrow's whole job is to say what the number underneath it counts."
+  },
+  "lastUpdated": "en pause · dernière mise à jour {date}",
+  "@lastUpdated": {
+    "description": "Shown on the home gate card, under the blurred hero. The date is when the model last had real evidence, never today. Leads with 'paused' because 'last updated 9 Aug' on its own reads as a stale app rather than a withheld feature.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "9 Aug"
+      }
+    }
+  },
+  "notUpdating": "en pause",
+  "@notUpdating": {
+    "description": "Replaces lastUpdated when nothing has ever been logged, so there is no date to name."
+  },
+  "logCtaEmpty": "Rien n'est encore enregistré.Estimations jusqu'à ce que vous enregistriez un remplissage.",
+  "logCount": "{count, plural, =1{1 entrée enregistrée · amélioration de la précision du modèle} other{{count} entrées enregistrées · amélioration de la précision du modèle}}",
+  "@logCount": {
+    "description": "Under the log button on the dashboard.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "logAFillOrDump": "Enregistrer un remplissage ou un vidage",
+  "sevenDayPlan": "Plan sur sept jours",
+  "sevenDayPlanHint": "Ouvre le plan complet",
+  "solarUnavailable": "Prévisions solairesindisponible.",
+  "solarUnavailableKnown": "Utilisation du rendement typique de votre configuration.",
+  "syncedNoForecast": "Synchronisé.Les prévisions solaires sont toujours indisponibles.",
+  "failureOffline": "{feature} indisponible hors ligne.",
+  "@failureOffline": {
+    "description": "The 'what broke' sentence for an offline failure. {feature} is what the user was looking at, e.g. 'Solar forecast'. See failureWhat in l10n_bridges.dart.",
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "failureStorageFull": "Votre téléphone manque d'espace, donc {feature} ne peut pas être enregistré.",
+  "@failureStorageFull": {
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "your log"
+      }
+    }
+  },
+  "failureClockSkew": "L'horloge de votre téléphone a changé, donc {feature} a été recalculé.",
+  "@failureClockSkew": {
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "your autonomy"
+      }
+    }
+  },
+  "failurePermissionRevoked": "{feature} a besoin d'une autorisation qui a été désactivée.",
+  "@failurePermissionRevoked": {
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "failureDatabaseCorrupt": "{feature} couldn't be opened — restart the app, and contact support if it happens again.",
+  "@failureDatabaseCorrupt": {
+    "description": "The 'what broke' sentence when the database cannot be opened. Retrying cannot help, so render sites must pass onRetry:null.",
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "failureMigrationFailed": "{feature} couldn't be updated — restart the app, and contact support if it happens again.",
+  "@failureMigrationFailed": {
+    "description": "The 'what broke' sentence when a schema migration failed. Retrying cannot help, so render sites must pass onRetry:null.",
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "failureUnavailable": "{feature}indisponible.",
+  "@failureUnavailable": {
+    "description": "The fallback 'what broke' sentence for every other failure kind.",
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "retry": "Réessayer",
+  "online": "En ligne",
+  "offlineWith": "Hors ligne.{detail}",
+  "@offlineWith": {
+    "placeholders": {
+      "detail": {
+        "type": "String",
+        "example": "ALL SYNCED"
+      }
+    }
+  },
+  "allSynced": "TOUS SYNCHRONISÉS",
+  "toSync": "{count} AVEC SYNCHRONISATION",
+  "@toSync": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallSetUp": "{rig} — configurez",
+  "@paywallSetUp": {
+    "placeholders": {
+      "rig": {
+        "type": "String",
+        "example": "Sprinter"
+      }
+    }
+  },
+  "paywallWelcomeBack": "{count, plural, =1{Bienvenue — votre 1 journal et votre modèle sont exactement là où vous les avez laissés.} other{Bienvenue — vos journaux {count} et votre modèle sont exactement là où vous les avez laissés.eux.}}",
+  "@paywallWelcomeBack": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallHeadline": "Vous êtes à {duration} — aujourd'hui.",
+  "@paywallHeadline": {
+    "description": "The '— today' is the whole argument for a subscription in two words: the number is a reading, not a fact about the van. paywallPromise directly beneath says what moves it.",
+    "placeholders": {
+      "duration": {
+        "type": "String",
+        "example": "3d 18h"
+      }
+    }
+  },
+  "paywallPromise": "Cela évolue avec la météo et à chaque remplissage que vous enregistrez.Vantera le garde bien et nomme l'arrêt à faire avant de vous tarir.",
+  "@paywallPromise": {
+    "description": "The one line on this screen that says what is actually for sale, above the price rather than below it. Everything above it is the user's own number; everything below it is the offer. Every clause is a thing the app does on a screen the user can reach — no outcome claims, no statistics."
+  },
+  "gateEyebrow": "ABONNES UNIQUEMENT",
+  "gateUnlock": "See plans →",
+  "gateKeepsYourData": "Essai gratuit pour les nouveaux abonnés.Annulez à tout moment : vos journaux restent sur ce téléphone de toute façon.",
+  "gateLogTitle": "C'est ici que le numéro devient le vôtre.",
+  "@gateLogTitle": {
+    "description": "ProGate copy. Each gate names the thing being withheld in the user's terms — never 'premium feature' — and never implies anything was taken away, because nothing was."
+  },
+  "gateLogBody": "Chaque remplissage et vidage que vous enregistrez enseigne au modèle de cette camionnette : vos douches, votre réfrigérateur.Sans eux, nous utilisons la moyenne de quelqu'un d'autre.",
+  "gateMapTitle": "Eau, décharges et propane, sur la route sur laquelle vous êtes déjà.",
+  "gateMapBody": "Arrêts filtrés en fonction de ce que votre fourgon prend réellement et classés par détour, enregistrés sur le téléphone - de sorte que la carte fonctionne toujours dans la vallée sans signal.",
+  "gateBuildTitle": "Changez de fourgon avant de dépenser dessus.",
+  "gateBuildBody": "Déplacez le réservoir, la batterie ou le réseau et observez lejours de réponse - la même arithmétique que votre numéro en direct.Moins cher à découvrir ici que dans un atelier.",
+  "gateForecastTitle": "Sachez le jour où vous en manquerez.À l'avance.",
+  "gateForecastBody": "Sept jours de soleil, de météo et de votre propre usage, simulés heure par heure.Il nomme le jour, la chose qui s'épuise et l'arrêt à faire en premier.",
+  "gateHomeTitle": "Votre numéro, en direct.",
+  "@gateHomeTitle": {
+    "description": "Home is gated too since ADR 0024, but ProGate renders the real dashboard blurred underneath — so this copy points at what is behind it rather than describing a feature in the abstract."
+  },
+  "gateHomeBody": "C'est votre camionnette derrière le flou - vos réservoirs, votre batterie, la météo là où vous êtes, recalculée chaque jour.C'est réel;il ne fonctionne tout simplement pas encore.",
+  "gateResourceTitle": "Toute l'histoire sur un seul char.",
+  "gateResourceBody": "Ce qu'il contient, ce que vous utilisez réellement, notre degré de certitude et la tendance de chaque remplissage que vous avez enregistré.",
+  "gateServiceTitle": "Tout ce que vous savez sur cet arrêt.",
+  "gateServiceBody": "Ce qu'il faut, ce que cela coûte, quand quelqu'un l'a trouvé fonctionnel pour la dernière fois et à quelle distance de votre itinéraire il se trouve réellement.",
+  "gateRegionsTitle": "Prenez la carte là où le signal n'est pas.",
+  "gateRegionsBody": "Téléchargez une région - vignettes, arrêts et prévisions - et chaque écran continue de fonctionner.sur le ferry et à l'extrémité de la voie ferrée.Vous choisissez ce qui est stocké et voyez ce que cela coûte.",
+  "gateMyData": "Exporter ou supprimer mes données",
+  "@gateMyData": {
+    "description": "The way out of a gate that is not a purchase. Export and erasure are a right, not a feature: this is the only entrance to them a locked user can reach, because the other one is on the gated build tab. Never remove it, never bury it."
+  },
+  "accountTitle": "Vos données",
+  "paywallClose": "Fermer",
+  "paywallCloseHint": "Rejete l'offre.L'application cesse de régler les problèmes à votre place ;rien n'est supprimé et vous pouvez toujours tout exporter.",
+  "guessGapTitle": "Vous étiez {delta} absent.",
+  "@guessGapTitle": {
+    "description": "Paywall panel heading. The gap between what the user guessed on the summary screen, before seeing anything, and what the model actually returned. Absent when they guessed within half a day — someone who called it must not be told they cannot be trusted to.",
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "guessGap": "Vous avez deviné {guess}.Vous êtes à {actual}.Cet écart se comble à chaque fois que vous enregistrez un remplissage.",
+  "@guessGap": {
+    "description": "Body of the same panel. Quotes the user's own prediction back, then the derived number, then the one thing that narrows the difference. Deliberately not smug: the gap is the product's reason to exist, not the user's mistake.",
+    "placeholders": {
+      "guess": {
+        "type": "String",
+        "example": "a week"
+      },
+      "actual": {
+        "type": "String",
+        "example": "3d 18h"
+      }
+    }
+  },
+  "tuneDiscoveryTitle": "Vous avez résolu cela vous-même.",
+  "tuneDiscovery": "{control} à {value} vous amène à {duration}.",
+  "@tuneDiscovery": {
+    "description": "The one line on the paywall that is a fact rather than a promise: the what-if the user left on the previous screen, recomputed by the same function as the hero number. Absent when they moved nothing.",
+    "placeholders": {
+      "control": {
+        "type": "String",
+        "example": "Battery"
+      },
+      "value": {
+        "type": "String",
+        "example": "600 Ah"
+      },
+      "duration": {
+        "type": "String",
+        "example": "6d 4h"
+      }
+    }
+  },
+  "variantPersonal": "C'est le numéro de votre camionnette, pas une règle empirique.",
+  "variantLoss": "Sans abonnement, c'est une capture d'écran - figée le jour de votre arrêt.Vos journaux restent les vôtres dans tous les cas.",
+  "variantSocial": "Il devient plus net à chaque fois que vous enregistrez un remplissage.Notre moyenne ne le fera jamais.",
+  "@variantSocial": {
+    "description": "The D3 arm. It used to read 'Vans like yours plan a week ahead with this' — social proof with no user count behind it, on an app that has never shipped, which is misleading content under both stores' guidelines and an FTC endorsement problem in the US. Same job, same slot, but a claim about the model rather than about a crowd, and one the conditioning backtests in packages/vantera_domain/test can actually stand behind. Put a crowd claim back only when there is a real number for it."
+  },
+  "calibrationFills": "{count, plural, =1{UN REMPLISSAGE DE PLUS ET VOTRE TAUX {resource} PEUT ÊTRE MESURÉ, NON ESTIMÉ} other{{count} PLUS DE REMPLISSAGES ET VOTRE TAUX {resource} PEUT ÊTRE MESURÉ, NON ESTIMÉ}}",
+  "@calibrationFills": {
+    "description": "Makes the calibration visible while it happens — the rings already go dashed-to-solid and the band already narrows, but nothing said so. 'CAN BE', never 'WILL BE': passing the observation count makes measured possible, not certain, because the variance condition still has to be met. See LearnedRates.fillsUntilMeasured.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "resource": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallSeePlans": "Voir le prix→",
+  "@paywallSeePlans": {
+    "description": "The sticky bar that appears once the offer scrolls off the top. Deliberately a scroll-to and not a second buy button: the auto-renew disclosure has to sit next to the control that commits, and a bar that charges the card with the terms three screens away is the placement both stores reject."
+  },
+  "trialTimelineEyebrow": "COMMENT FONCTIONNE L'ESSAI GRATUIT",
+  "@trialTimelineEyebrow": {
+    "description": "It used to read 'WHEN YOU PAY' — the same three rows, titled as a warning at the exact moment someone is deciding. Same facts, same disclosure, framed as the reassurance it actually is."
+  },
+  "trialTodayWhen": "Aujourd'hui",
+  "trialTodayWhat": "{offer} commence maintenant.Tout se déverrouille et vous n'êtes pas facturé.",
+  "@trialTodayWhat": {
+    "description": "{offer} is the store's own introductory-offer string, never our own '7 days free' — trial length is configured per product and is routinely 3, 14 or 30 days.",
+    "placeholders": {
+      "offer": {
+        "type": "String"
+      }
+    }
+  },
+  "trialEndsWhen": "Puis",
+  "trialEndsWhat": "Il se renouvelle au prix ci-dessus à moins que vous n'annuliez - deux clics dans Paramètres.",
+  "benefitsEyebrow": "CE QUE VOUS OBTENEZ",
+  "benefitLearnsTitle": "Il devient votre fourgonnette, pas une camionnette moyenne",
+  "benefitLearnsBody": "votre première entrée déplace le numéro plus que toute autre ;chaque remplissage après, il échange notre estimation contre vos douches, votre réfrigérateur, votre hiver",
+  "@benefitLearnsBody": {
+    "description": "This row used to promise 'within a fortnight, the number is running on your consumption' — the app telling a seven-day trialist that its best feature arrives after the bill, and not even the whole truth: `planAssumesFull` means one entry is the single largest jump the number makes. Lead with that. Every body in this list is one clause: six rows of 30-word prose below the price is an argument nobody finishes reading."
+  },
+  "benefitLiveTitle": "Un chiffre qui suit",
+  "benefitLiveBody": "recalculé chaque jour en fonction de la météo là où vous vous trouvez réellement, et non de l'endroit où vous partez",
+  "benefitPlanTitle": "La semaine, avant que cela n'arrive",
+  "benefitPlanBody": "sept jours simulés heure par heure : quel jour vous êtes à sec et ce qui s'épuise en premier",
+  "benefitWaterTitle": "Eau, décharges et propane sur votreitinéraire",
+  "benefitWaterBody": "arrêts filtrés en fonction de ce que votre fourgon prend, classés par détour, enregistrés sur le téléphone",
+  "benefitOfflineTitle": "Fonctionne sans signal",
+  "benefitOfflineBody": "téléchargez une région et chaque écran calcule toujours, hors ligne, sur ce téléphone",
+  "planAnnual": "ANNUEL",
+  "planMonthly": "MENSUEL",
+  "bestValue": "MEILLEURVALEUR",
+  "periodYear": "année",
+  "@periodYear": {
+    "description": "The unit word in '{price}/{unit}' composites (autoRenew, subscribeFor). Plan.period carries the store's canonical token — 'year', 'month', or raw ISO 8601 for anything else — and the word is chosen here at render, never in the billing layer, which has no locale."
+  },
+  "periodMonth": "mois",
+  "@periodMonth": {
+    "description": "The month twin of periodYear."
+  },
+  "planPerYear": "{price} / an",
+  "@planPerYear": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "$59.99"
+      }
+    }
+  },
+  "planPerMonth": "{price} / mois",
+  "@planPerMonth": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "$7.99"
+      }
+    }
+  },
+  "planIntroThen": "{offer}, puis {price}",
+  "@planIntroThen": {
+    "description": "The intro-offer line. Both halves come from the store, never from the app.",
+    "placeholders": {
+      "offer": {
+        "type": "String",
+        "example": "7 days free"
+      },
+      "price": {
+        "type": "String",
+        "example": "$59.99 / year"
+      }
+    }
+  },
+  "planPerMonthBilledYearly": "{perMonth}/mois, facturé annuellement",
+  "@planPerMonthBilledYearly": {
+    "placeholders": {
+      "perMonth": {
+        "type": "String",
+        "example": "$5.00"
+      }
+    }
+  },
+  "planPerMonthSaving": "{perMonth}/mois, facturé annuellement — {percent} % de moins que mensuellement",
+  "@planPerMonthSaving": {
+    "description": "The annual anchor. Both halves come from the store as numbers (Plan.amount), never from parsing a localised price string — see _savingPercent in offer.dart, which also refuses the claim when the two plans are in different currencies or the saving is under 5%. Falls back to planPerMonthBilledYearly whenever the comparison is not safe to make.",
+    "placeholders": {
+      "perMonth": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "autoRenewIntro": "{offer}, puis {price}.Se renouvelle automatiquement jusqu'à annulation.Annulez à tout moment dans Paramètres, au moins 24 heures avant le renouvellement.",
+  "@autoRenewIntro": {
+    "description": "Required next to the purchase control by both stores, and required before the commitment by EU consumer law.",
+    "placeholders": {
+      "offer": {
+        "type": "String",
+        "example": "7 days free"
+      },
+      "price": {
+        "type": "String",
+        "example": "$59.99/year"
+      }
+    }
+  },
+  "autoRenew": "{price}.Se renouvelle automatiquement jusqu'à annulation.Annulez à tout moment dans Paramètres, au moins 24 heures avant le renouvellement.",
+  "@autoRenew": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "$59.99/year"
+      }
+    }
+  },
+  "checkingPrices": "Vérification des prix auprès du magasin…",
+  "priceUnreachable": "Le magasin n'est pas joignable, nous ne pouvons donc pas vous indiquer le prix qui vous serait facturé.Réessayez lorsque vous recevez le signal.",
+  "buying": "Un instant…",
+  "checkingPrice": "Vérification du prix…",
+  "priceUnavailable": "Prix indisponible",
+  "priceUnavailableHint": "Indisponible jusqu'à ce que le magasin confirme le prix",
+  "startFree": "Démarrer {offer}",
+  "@startFree": {
+    "placeholders": {
+      "offer": {
+        "type": "String",
+        "example": "7 days free"
+      }
+    }
+  },
+  "subscribeFor": "Abonnez-vous — {price}",
+  "@subscribeFor": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "$59.99/year"
+      }
+    }
+  },
+  "noChargeToday": "Sans frais aujourd'hui.Annulez à tout moment dans Paramètres.",
+  "restorePurchases": "Restaurer les achats",
+  "restoring": "Vérification auprès du magasin…",
+  "terms": "Conditions",
+  "privacy": "Confidentialité",
+  "couldNotOpen": "Impossible d'ouvrir {url}",
+  "@couldNotOpen": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "storeNoConnectionPurchase": "Aucune connexion avec le magasin.Rien n'a été facturé.",
+  "storeFailedPurchase": "Le magasin n'a pas pu finaliser cette opération.Rien n'a été facturé.",
+  "storePurchasePending": "Votre achat est en attente d'approbation.Tout se déverrouille automatiquement une fois approuvé.",
+  "@storePurchasePending": {
+    "description": "Ask-to-Buy or a step-up payment method: the store has the order but has not completed it. Must not say 'failed' — the charge may still land — and must not claim the purchase succeeded, because nothing is granted yet. The unlock happens by itself when the store answers."
+  },
+  "restored": "Restauré.Vous êtes prêt.",
+  "nothingToRestore": "Rien à restaurer sur ce compte de magasin.",
+  "storeNoConnectionRestore": "Aucune connexion au magasin.Réessayez lorsque vous recevez le signal.",
+  "storeFailedRestore": "Le magasin n'a pas pu vérifier cela.Réessayez sous peu.",
+  "trialEndsOn": "Votre essai se termine {date}.",
+  "@trialEndsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "15 August"
+      }
+    }
+  },
+  "sinceYouStarted": "DEPUIS VOUS AVEZ COMMENCÉ",
+  "fillsLogged": "{count, plural, =1{remplissage ou vidage enregistré} other{remplissages et vidages enregistrés}}",
+  "@fillsLogged": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yourRealUse": "{resource} — votre utilisation réelle,{confidence}",
+  "@yourRealUse": {
+    "description": "The resource label leads the sentence because it arrives capitalised ('Grey water') and localised elsewhere; it cannot be safely lowercased mid-sentence in every locale.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Grey water"
+      },
+      "confidence": {
+        "type": "String",
+        "example": "measured from your logs"
+      }
+    }
+  },
+  "perDay": "{amount}/jour",
+  "@perDay": {
+    "description": "A rate readout: an already-formatted amount, per day.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "9 L"
+      }
+    }
+  },
+  "modelAccuracy": "précision du modèle, mesurée par rapport à vos propres journaux",
+  "nothingToDo": "Rien à faire si vous souhaitez continuer.",
+  "planStartsOn": "Le {date}, votre plan démarre.Rien à faire si vous souhaitez continuer.",
+  "@planStartsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "15 August"
+      }
+    }
+  },
+  "soundsGood": "Ça a l'air bien",
+  "managePlan": "Gérer le plan",
+  "recoveryEyebrow": "Quelque chose ne va pas",
+  "recoveryTitle": "{app} n'a pas pu démarrer.",
+  "@recoveryTitle": {
+    "placeholders": {
+      "app": {
+        "type": "String",
+        "example": "Vantera"
+      }
+    }
+  },
+  "recoveryBody": "Vos journaux sont toujours sur ce téléphone – l'application ne peut tout simplement pas s'ouvrir pour le moment.L'envoi du rapport ci-dessous est le moyen le plus rapide de les récupérer, et il ne contient aucune donnée de localisation ni rien sur l'endroit où vous vous êtes garé.",
+  "recoverySend": "Envoyer un rapport",
+  "recoverySendFailed": "Couldn't open the share sheet. Try again, or contact support.",
+  "recoveryStartOver": "Recommencer",
+  "recoveryStartOverWarning": "Recommencer supprime chaque journal, chaque région téléchargée et la configuration de votre fourgon.Il ne peut pas être annulé et votre abonnement n'est pas affecté - restaurez-le à partir du paywall par la suite.",
+  "recoveryDeleting": "Suppression…",
+  "recoveryConfirmDelete": "Oui, supprimez tout et redémarrez",
+  "cancel": "Annuler",
+  "recoveryDoneTitle": "Terminé",
+  "recoveryDoneBody": "Fermez complètement {app} et rouvrez-le pour terminer la configuration.",
+  "@recoveryDoneBody": {
+    "placeholders": {
+      "app": {
+        "type": "String",
+        "example": "Vantera"
+      }
+    }
+  },
+  "ok": "OK",
+  "gaugeOpensDetail": "Ouvre{resource} en détail",
+  "@gaugeOpensDetail": {
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "fresh water"
+      }
+    }
+  },
+  "chartDayValue": "{weekday} {date} : {amount} {unit}",
+  "@chartDayValue": {
+    "placeholders": {
+      "weekday": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String",
+        "example": "litres"
+      }
+    }
+  },
+  "chartDayEmpty": "{weekday} {date} : rien enregistré",
+  "@chartDayEmpty": {
+    "placeholders": {
+      "weekday": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "chartEstimatePerDay": "Estimation {amount} {unit} par jour",
+  "@chartEstimatePerDay": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "chartEmpty": "Tableau d'utilisation quotidienne.Rien n'a été enregistré au cours des {days} derniers jours.",
+  "@chartEmpty": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "chartSummary": "Tableau d'utilisation quotidienne, {days} jours, {measured} d'entre eux mesurés.",
+  "@chartSummary": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "measured": {
+        "type": "int"
+      }
+    }
+  },
+  "quickLog": "Journal rapide",
+  "backToActions": "Retour à la liste d'actions",
+  "undo": "Annuler",
+  "logNotSaved": "Cela n'a pas été enregistré.Rien n'a été enregistré – réessayez.",
+  "entryDeleted": "Entrée supprimée.",
+  "deleteFailed": "Impossible de supprimer cela.Il est toujours dans votre journal.",
+  "delete": "Supprimer",
+  "keep": "Conserver",
+  "keepIt": "Conserver",
+  "close": "Fermer",
+  "done": "Terminé",
+  "dismiss": "Rejeter",
+  "deleted": "Supprimé.",
+  "routeNotFoundTitle": "Ce lien n'a pas fonctionné",
+  "routeNotFoundBody": "Il pointe quelque part que cette version de l'application n'a pas.Il n'y a aucun problème avec vos données.",
+  "routeNotFoundAction": "Aller à mon van",
+  "genericErrorTitle": "Quelque chose s'est mal passé",
+  "@genericErrorTitle": {
+    "description": "Heading of the brand-styled replacement for Flutter's default error box (ErrorWidget.builder). It can render anywhere a build failed, so it stays short and names no feature."
+  },
+  "genericErrorBody": "Cette partie de l'application a cessé de fonctionner.Le redémarrage de l'application corrige généralement le problème.",
+  "@genericErrorBody": {
+    "description": "Body of the same error box. No stack trace, no error code: those are for the support bundle, not for a person staring at a broken screen."
+  },
+  "storeManageUnavailable": "Impossible d'ouvrir le magasin.Gérez votre abonnement à partir des paramètres de compte de votre appareil.",
+  "mapLayersFailed": "La carte s'est chargée, mais ses arrêts ne l'ont pas été.",
+  "stopsNearYou": "Arrêts près de chez vous",
+  "rankedByDetour": "Classés par détour et non par distance.",
+  "showMap": "Afficher la carte",
+  "showList": "Afficher la liste",
+  "downloadThisArea": "Télécharger cette zone",
+  "water": "Eau",
+  "grey": "Gris",
+  "propane": "Propane",
+  "power": "Électricité",
+  "filterOnRoute": "Sur l'itinéraire",
+  "filterFree": "Gratuit",
+  "filterHideBlocked": "Masquer les blocages",
+  "downloadAreaTitle": "Télécharger cette zone",
+  "downloadEstimating": "Déterminer ce que cela vous coûtera.",
+  "downloadSize": "Environ {size}, y compris les arrêts de cette zone et leprévisions.",
+  "@downloadSize": {
+    "description": "Pre-download estimate. Deliberately no stop count: the count is only known once the download has run, and quoting the local table's count here read '0 stops' before every first download.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadNoPointSource": "Cette version n'a pas de source d'arrêt configurée - seules les tuiles de carte et les prévisions seront enregistrées.",
+  "downloadKeepOpen": "Gardez cet écran ouvert.L'annulation supprime ce qui s'est produit jusqu'à présent.",
+  "downloadStart": "Télécharger",
+  "downloadCancel": "Annuler le téléchargement",
+  "downloadCancelConfirm": "Stop here? What has come down so far is removed.",
+  "downloadNeedsArea": "No area to download yet — pan the map or wait for your location.",
+  "downloadProgress": "{size} · {percent}%",
+  "@downloadProgress": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "downloadStageTiles": "Tuiles de carte…",
+  "downloadStagePoints": "Arrêts…",
+  "downloadStageForecast": "Prévisions…",
+  "downloadStageDone": "Finition…",
+  "downloadDone": "Téléchargé.{size} pour {stops} arrêts : cette zone fonctionne désormais sans signal.",
+  "@downloadDone": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "stops": {
+        "type": "int"
+      }
+    }
+  },
+  "downloadFailed": "Ce téléchargement n'est pas terminé.Tout ce qui est affiché se trouve sur l'écran de stockage et peut être supprimé.",
+  "downloadsTitle": "Téléchargements",
+  "downloadsEmpty": "Rien n'est encore téléchargé.Téléchargez une région à partir de la carte et cela fonctionne sans signal : tuiles, arrêts et prévisions ensemble.",
+  "onThisPhone": "Sur ce téléphone",
+  "interrupted": "Interrompu",
+  "regionCount": "{count, plural, =1{1 région} other{{count} régions}}",
+  "@regionCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "stopCount": "{count, plural, =1{1 arrêt}other{{count} arrêts}}",
+  "@stopCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "estimatedSize": "{size} est.",
+  "@estimatedSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteRegion": "Supprimer {name}",
+  "@deleteRegion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteRegionTitle": "Supprimer {name}?",
+  "@deleteRegionTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteRegionBody": "Libère {size}.La carte et ses arrêts ne fonctionnent plus hors ligne dans cette zone.",
+  "@deleteRegionBody": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "calibrationWithin": "Les estimations de taille ont été inférieures à {percent} % de la valeur réelle.",
+  "@calibrationWithin": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "calibrationUnder": "Les estimations de taille ont été erronées de {percent}% (sous-estimation).",
+  "@calibrationUnder": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "calibrationOver": "Les estimations de taille ont été erronées de {percent}% (surestimation).",
+  "@calibrationOver": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "accountHeading": "ACCOUNT",
+  "accountChecking": "Vérification de votrecompte…",
+  "accountSignedIn": "Connecté. Vos journaux sont synchronisés avec vos autres appareils.",
+  "accountNone": "Aucun compte.Tout fonctionne et tout reste sur ce téléphone.Ajoutez-en un uniquement si vous souhaitez un deuxième appareil ou un moyen de revenir en arrière après avoir perdu celui-ci.",
+  "accountCreate": "Créez un compte",
+  "accountCreateDetail": "Passkey, Apple, Google ou un lien de courrier électronique.Aucun mot de passe.",
+  "accountCreateUnavailable": "Pas encore disponible dans cette version.Tout fonctionne sans un : vos données résident sur ce téléphone.",
+  "accountSignOut": "Déconnexion",
+  "accountSignOutDetail": "Conserve chaque journal sur ce téléphone.",
+  "accountExport": "Exporter mes données",
+  "accountExportDetail": "Chaque ligne que cette application contient, au format JSON.",
+  "accountManage": "Gérer l'abonnement",
+  "accountManageDetail": "Ouvre la boutique.L'annulation se fait ici, pas ici.",
+  "accountDelete": "Tout supprimer",
+  "accountDeleteDetail": "Compte et toutes les données locales.Exporter d'abord – c'est final.",
+  "accountSignedInToast": "Connecté. Rien n'a été déplacé.",
+  "accountOffline": "Aucune connexion.Entre-temps, vos données sont en sécurité ici et rien n'a été modifié.",
+  "accountFailed": "Cela n'a pas été terminé.Rien n'a été modifié.",
+  "deleteAllTitle": "Tout supprimer ?",
+  "deleteAllBody": "Chaque journal, votre profil de fourgon et votre compte.Cela est irréversible et cela prend jusqu'à 30 jours pour terminer de notre côté.",
+  "coldTitle": "Combien de jours avant de devoir déménager ?",
+  "coldBody": "La plupart des habitants des fourgons le pensent.Vous êtes sur le point de le savoir.",
+  "coldCta": "Configurer mon van",
+  "coldCtaHint": "Trois questions, puis votre numéro",
+  "coldFootnote": "Environ une minute · pas de compte, pas de carte",
+  "onboardingContinue": "Continuer",
+  "onboardingBack": "Retour",
+  "onboardingReviewEyebrow": "REVIEW",
+  "onboardingStepEyebrow": "ÉTAPE {step} / {total}",
+  "@onboardingStepEyebrow": {
+    "description": "The tracked eyebrow beside the onboarding progress bar.",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingReviewSpoken": "Révisez vos réponses",
+  "onboardingStepSpoken": "Étape {step} de {total}",
+  "@onboardingStepSpoken": {
+    "description": "What a screen reader says for the eyebrow, unabbreviated.",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingAnnouncement": "{step}.{title}",
+  "@onboardingAnnouncement": {
+    "description": "Announced on arriving at an onboarding step, which a route swap alone leaves silent.",
+    "placeholders": {
+      "step": {
+        "type": "String",
+        "example": "Step 2 of 4"
+      },
+      "title": {
+        "type": "String",
+        "example": "Your systems"
+      }
+    }
+  },
+  "rigTitle": "Quel fourgon ?",
+  "rigSubtitle": "Choisissez votre véhicule de base — nous connaissons déjà ses spécifications.",
+  "rigSearchLabel": "Recherchez des fourgons par marque ou modèle",
+  "rigSearchHint": "Recherchez des fourgons",
+  "rigNoMatches": "Aucun fourgon portant ce nom.Entrez ses spécifications à la main ci-dessous – quatre chiffres sur la plaque de porte et nous les traitons comme des données d'usine.",
+  "rigRowSemantic": "{name}, {sub}.{position} de {total}",
+  "@rigRowSemantic": {
+    "description": "One row of the rig picker. Position is spoken because the list is long and filtered.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Sprinter"
+      },
+      "sub": {
+        "type": "String",
+        "example": "Mercedes-Benz · 2018–"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "rigManualFigures": "vos chiffres — vérifiez-les par rapport à votre V5C ou à votre titre",
+  "rigFactoryData": "confirmé à partir des données d'usine",
+  "rigPayloadLine": "{payload} de charge utile · PNBV {gvwr}",
+  "@rigPayloadLine": {
+    "placeholders": {
+      "payload": {
+        "type": "String",
+        "example": "1,360 kg"
+      },
+      "gvwr": {
+        "type": "String",
+        "example": "3,500 kg"
+      }
+    }
+  },
+  "rigContinueHintDisabled": "Choisissez d'abord une camionnette",
+  "rigContinueHint": "Vient à vos systèmes",
+  "rigFieldWheelbase": "empattement(mm)",
+  "rigFieldRoof": "hauteur du toit (mm)",
+  "rigFieldKerb": "poids du trottoir (kg)",
+  "rigFieldGvwr": "PNBV (kg)",
+  "rigManualName": "Mon fourgon",
+  "rigManualSub": "saisi manuellement",
+  "rigUseTheseSpecs": "Utilisez ces spécifications",
+  "rigSpecsSaved": "Spécifications enregistrées - traitées comme des données d'usine à partir de maintenant.",
+  "@rigSpecsSaved": {
+    "description": "Toast after the manual specs validate and save."
+  },
+  "rigErrorMissing": "Entrez un {field}.",
+  "@rigErrorMissing": {
+    "description": "A manual-spec field was left blank. {field} is one of the rigFieldName* values, lowercase mid-sentence.",
+    "placeholders": {
+      "field": {
+        "type": "String",
+        "example": "wheelbase"
+      }
+    }
+  },
+  "rigErrorRange": "{field} devrait être compris entre {min} et {max}{unit}.",
+  "@rigErrorRange": {
+    "description": "A manual-spec value outside the plausible range for a van. Units are always mm or kg — spec-sheet figures, never converted.",
+    "placeholders": {
+      "field": {
+        "type": "String",
+        "example": "wheelbase"
+      },
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      },
+      "unit": {
+        "type": "String",
+        "example": "mm"
+      }
+    }
+  },
+  "rigErrorPayload": "PNBV doit être supérieur au poids à vide, sinon la charge utile est nulle ou négative.",
+  "rigFieldNameWheelbase": "empattement",
+  "rigFieldNameRoof": "hauteur du toit",
+  "rigFieldNameKerb": "poids à vide",
+  "rigFieldNameGvwr": "PNBV",
+  "systemsTitle": "Vos systèmes",
+  "systemsSubtitle": "Les valeurs par défaut sont typiques pour une construction {rig}.Ajustez-vous au vôtre.",
+  "@systemsSubtitle": {
+    "placeholders": {
+      "rig": {
+        "type": "String",
+        "example": "Sprinter"
+      }
+    }
+  },
+  "systemsContinueHint": "Va à qui est à bord",
+  "systemsUnitsLabel": "{units} unités",
+  "@systemsUnitsLabel": {
+    "placeholders": {
+      "units": {
+        "type": "String",
+        "example": "Metric"
+      }
+    }
+  },
+  "systemsWeightTitle": "Poids, tout est plein",
+  "systemsWeightValue": "{total} de {limit}",
+  "@systemsWeightValue": {
+    "placeholders": {
+      "total": {
+        "type": "String",
+        "example": "1,497 kg"
+      },
+      "limit": {
+        "type": "String",
+        "example": "1,360 kg"
+      }
+    }
+  },
+  "systemsWeightNote": "Estimé à partir de vos chiffres plus une conversion typique.Rien ici ne vous empêche de le construire.",
+  "systemsFreshWater": "Eau douce",
+  "systemsFreshWaterSemantic": "Capacité d'eau douce",
+  "systemsGreyTank": "Réservoir gris",
+  "systemsGreyTankSemantic": "Capacité du réservoir gris",
+  "systemsGreyCassette": "Cassette",
+  "systemsGreyBlack": "Réservoir noir",
+  "systemsGreyNone": "Aucun",
+  "systemsBattery": "Batterie de loisirs",
+  "systemsBatterySemantic": "Capacité de la batterie de loisirs",
+  "systemsBatteryAh": "{ah} Ah",
+  "@systemsBatteryAh": {
+    "placeholders": {
+      "ah": {
+        "type": "String",
+        "example": "300"
+      }
+    }
+  },
+  "systemsBatteryAmpHours": "{ah} ampèresheures",
+  "@systemsBatteryAmpHours": {
+    "placeholders": {
+      "ah": {
+        "type": "String",
+        "example": "300"
+      }
+    }
+  },
+  "systemsChemLifepo4": "LiFePO₄",
+  "systemsChemAgm": "AGM",
+  "systemsChemLead": "Plomb-acide",
+  "systemsChemNoteLifepo4": "LiFePO₄ vous donne ~ 90 % de cela — {usable} Ah utilisable.",
+  "@systemsChemNoteLifepo4": {
+    "placeholders": {
+      "usable": {
+        "type": "String",
+        "example": "270"
+      }
+    }
+  },
+  "systemsChemNoteAgm": "AGM vous donne ~ 50 % de cela — {usable} Ah utilisable.",
+  "@systemsChemNoteAgm": {
+    "placeholders": {
+      "usable": {
+        "type": "String",
+        "example": "150"
+      }
+    }
+  },
+  "systemsChemNoteLead": "Le plomb-acide vous donne~ 50 % et déteste les cycles profonds.",
+  "systemsSolar": "Panneau solaire",
+  "systemsSolarSemantic": "Taille du panneau solaire",
+  "systemsSolarW": "{watts} W",
+  "@systemsSolarW": {
+    "placeholders": {
+      "watts": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "systemsSolarWatts": "{watts} watts",
+  "@systemsSolarWatts": {
+    "placeholders": {
+      "watts": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "systemsBottleCount": "{count, plural, =1{1 bouteille} other{{count} bouteilles}}",
+  "@systemsBottleCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "systemsHeaterLabel": "Carburant de chauffage",
+  "@systemsHeaterLabel": {
+    "description": "Caption above the diesel/propane picker inside the propane card. It sits there rather than in a card of its own because in cold weather the heater *is* most of the propane rate — the question is about how fast the bottles empty, not about the heater."
+  },
+  "systemsHeaterDiesel": "Diesel",
+  "systemsHeaterPropane": "Propane",
+  "systemsHeaterNote": "Un chauffage diesel consomme toujours de l'énergie pour son ventilateur - il ne touche jamais vos bouteilles.",
+  "@systemsHeaterNote": {
+    "description": "States what changes and what does not, so the answer does not read as a discount on everything. The fan term stays in the power budget either way; only the propane burn moves."
+  },
+  "widgetPromptEyebrow": "VOTRE NUMÉRO, À L'EXTÉRIEUR DUAPP",
+  "@widgetPromptEyebrow": {
+    "description": "Shown once, after the first logged entry. The widget is the strongest retention surface the app has and nothing anywhere told users it existed."
+  },
+  "widgetPromptTitle": "Placez-le sur votre écran d'accueil.",
+  "widgetPromptIos": "Touchez et maintenez votre écran d'accueil, appuyez sur Modifier, puis Ajouter un widget - et recherchez Vantera.",
+  "widgetPromptAndroid": "Touchez et maintenez votre écran d'accueil, appuyez sur Widgets, puis recherchez Vantera.",
+  "@widgetPromptAndroid": {
+    "description": "Instructions rather than a button on both platforms. iOS has no API to add a widget for the user at all; Android has one, but a half-supported one-tap path is worse than the same sentence on both."
+  },
+  "widgetPromptDismiss": "Compris",
+  "payoffEyebrow": "VOS NIVEAUX RÉELS",
+  "@payoffEyebrow": {
+    "description": "Card shown while exactly one entry has been logged. The number it names is the seven-day plan's first day, not the hero — the hero runs from full capacity by design, so logging your levels does not move it."
+  },
+  "payoffChange": "{from} →{to}",
+  "@payoffChange": {
+    "placeholders": {
+      "from": {
+        "type": "String",
+        "example": "3d 18h"
+      },
+      "to": {
+        "type": "String",
+        "example": "1d 6h"
+      }
+    }
+  },
+  "payoffBody": "Il s'agit du plan d'aujourd'hui sur les niveaux que vous venez d'enregistrer, plutôt que sur des réservoirs pleins.Les autres sont toujours supposés pleins jusqu'à ce que vous les enregistriez.",
+  "@payoffBody": {
+    "description": "Says what changed and what is still assumed, in that order. The number usually goes *down* here, and that is the point — it is the app telling you that you have less than the estimate implied, which is the whole reason to log."
+  },
+  "heroDeltaYesterday": "DEPUIS HIER",
+  "heroDeltaDaysAgo": "DEPUIS {days} JOURS",
+  "@heroDeltaDaysAgo": {
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "heroDeltaGain": "+{hours}",
+  "@heroDeltaGain": {
+    "placeholders": {
+      "hours": {
+        "type": "String",
+        "example": "7h"
+      }
+    }
+  },
+  "heroDeltaLoss": "−{hours}",
+  "@heroDeltaLoss": {
+    "placeholders": {
+      "hours": {
+        "type": "String",
+        "example": "7h"
+      }
+    }
+  },
+  "heroDeltaBody": "{resource} est ce qui en décide aujourd'hui.",
+  "@heroDeltaBody": {
+    "description": "Deliberately does not name a cause. Several inputs can move the number overnight — the forecast, an edit to the build, a sub-threshold change in the learned rate — and the app does not store enough to tell them apart. Naming the binding constraint is a fact; blaming the weather would be a guess.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Grey water"
+      }
+    }
+  },
+  "heroDeltaHint": "Ouvre votre semaine de sept jours.plan",
+  "crewTitle": "Qui est à bord ?",
+  "crewSubtitle": "Échelle d'eau et d'électricité avec les gens.",
+  "crewSolo": "Juste moi",
+  "crewDuo": "Deux d'entre nous",
+  "crewKids": "Deux + enfants",
+  "crewDog": "+ chien",
+  "crewDogLabel": "Voyager avec un chien",
+  "crewContinueHint": "Va à vos réponses, pour vérifier",
+  "summaryTitle": "Vérifiez ceci.",
+  "summarySubtitle": "Appuyez sur n'importe quoi pour le modifier.Le nombre n'est aussi bon que celui-ci.",
+  "summaryVan": "Van",
+  "summaryNotChosen": "Non choisi",
+  "summaryGreyValue": "{size} · {type}",
+  "@summaryGreyValue": {
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "45 L"
+      },
+      "type": {
+        "type": "String",
+        "example": "cassette"
+      }
+    }
+  },
+  "summaryBattery": "Batterie",
+  "summaryBatteryValue": "{ah} Ah · {chem}",
+  "@summaryBatteryValue": {
+    "placeholders": {
+      "ah": {
+        "type": "String",
+        "example": "300"
+      },
+      "chem": {
+        "type": "String",
+        "example": "LiFePO₄"
+      }
+    }
+  },
+  "summarySolar": "Solar",
+  "summaryPropaneValue": "{bottles} ×{size}",
+  "@summaryPropaneValue": {
+    "placeholders": {
+      "bottles": {
+        "type": "String",
+        "example": "2"
+      },
+      "size": {
+        "type": "String",
+        "example": "11 kg"
+      }
+    }
+  },
+  "summaryCrew": "Crew",
+  "summaryWeightNote": "Le poids ne change pas vos journées hors réseau - cela change si vous êtes légal.",
+  "summaryRowSemantic": "{label} : {value}",
+  "@summaryRowSemantic": {
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Van"
+      },
+      "value": {
+        "type": "String",
+        "example": "Sprinter"
+      }
+    }
+  },
+  "summaryRowSemanticDetail": "{label} : {value}, {detail}",
+  "@summaryRowSemanticDetail": {
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Van"
+      },
+      "value": {
+        "type": "String",
+        "example": "Sprinter"
+      },
+      "detail": {
+        "type": "String",
+        "example": "Mercedes-Benz"
+      }
+    }
+  },
+  "summaryEdit": "Edit",
+  "summaryGuessEyebrow": "AVANT DE VOUS LE DIRE",
+  "summaryGuessQuestion": "Combien de jours pensez-vous que vous tiendriez ?",
+  "summaryGuessNote": "Pas de mauvaise réponse – nous voulons juste votre instinct d'abord.",
+  "summaryGuessTwoDays": "2 jours",
+  "summaryGuessFourDays": "4 jours",
+  "summaryGuessWeek": "une semaine",
+  "summaryGuessWeekOrMore": "une semaine ou plus",
+  "summaryGuessWeekLabel": "Asemaine",
+  "summaryGuessLongerLabel": "Plus longue",
+  "summaryCtaDisabled": "Choisissez une supposition ci-dessus",
+  "summaryCta": "Montrez-moi le numéro",
+  "summaryCompleteFailed": "Cela n'a pas été enregistré.Réessayez.",
+  "@summaryCompleteFailed": {
+    "description": "Toast when finishing onboarding could not write the profile. Nothing is lost; the button works again."
+  },
+  "locationBackTooltip": "Retour à votre numéro",
+  "locationPrivacy": "Rien n'est téléchargé.Votre position ne quitte jamais le téléphone.",
+  "locationOpenDeviceSettings": "Ouvrir les paramètres de l'appareil",
+  "locationOpenAppSettings": "Ouvrir les paramètres de l'application",
+  "locationFinding": "Vous trouver…",
+  "locationAllow": "Autoriser la localisation",
+  "locationTryAgain": "Réessayer",
+  "locationNotNow": "Pas maintenant",
+  "locationContinueWithout": "Continuer sans cela",
+  "locationAskTitle": "Nous avons besoin de votre emplacement pour une chose : la lumière du soleil.",
+  "locationAskBody": "Le rendement solaire change énormément selon la latitude et la saison.Sans cela, nous devinerions votre puissance.",
+  "locationGrantedTitle": "Compris.",
+  "locationGrantedBody": "Vos chiffres solaires utilisent désormais le soleil là où vous vous trouvez réellement.",
+  "locationApproximateDetail": "Votre téléphone nous a donné une position approximative, ce qui est tout ce dont un modèle solaire a besoin - la latitude aux quelques kilomètres les plus proches est bien plus fine que la prévision elle-même.",
+  "locationDeniedTitle": "Pas de problème - tout fonctionne toujours.",
+  "locationDeniedBody": "Le système solaire revient à un niveau typique.jour de saison intermédiaire, qui est à peu près correct la majeure partie de l'année et conservateur en hiver.",
+  "locationDeniedDetail": "Vous pouvez activer la localisation plus tard à partir des paramètres, et le numéro s'accentuera au moment où vous le ferez.",
+  "locationBlockedTitle": "La localisation est bloquée pour cette application.",
+  "locationBlockedBody": "Votre téléphone n'affichera plus la boîte de dialogue d'autorisation - elle doit être modifiée dans les paramètres.",
+  "locationBlockedDetail": "Continuez sans elle si vous préférez.Solar revient à une journée typique de saison intermédiaire et tout le reste n'est pas affecté.",
+  "locationServiceOffTitle": "Les services de localisation sont désactivés.",
+  "locationServiceOffBody": "Il s'agit d'un commutateur à l'échelle de l'appareil, pas d'une autorisation d'application - aucune application ne peut voir où vous êtes jusqu'à ce qu'elle soit réactivée.",
+  "locationServiceOffDetail": "Continuez sans cela si vous préférez.Solar revient à une journée typique de mi-saison.",
+  "locationNoFixTitle": "Impossible de trouver une solution.",
+  "locationNoFixBody": "L'autorisation est accordée, mais votre téléphone n'a aucune position pour le moment - généralement à l'intérieur, sous terre ou lors d'un démarrage à froid.",
+  "locationNoFixDetail": "Réessayez ou continuez : nous le récupérerons la prochaine fois que vous ouvrirez l'application quelque part avec une vue sur le ciel.",
+  "keepMyNumberLive": "Démarrer mon essai gratuit",
+  "@keepMyNumberLive": {
+    "description": "Primary button to the paywall. Shared by the explain and tune screens. It fires before the store has been asked about eligibility, so a user who has already spent their trial — or a build whose products carry no introductory offer — reads an offer the till then refuses. That is a deliberate trade for the tap-through; the paywall itself never claims a trial the store has not confirmed. Walk it back to 'Keep this number live' if it ever needs to be honest at this distance."
+  },
+  "explainTitle": "L'arithmétique",
+  "explainSubtitle": "Nous montrons notre travail.Vous le vérifieriez de toute façon.",
+  "explainEstimates": "Ce sont des estimations de votre configuration.Enregistrez vos remplissages et cela devient spécifique à vous : six fourgons sur dix sont à moins de 8 % au cinquième remplissage, et cinq sur six après six semaines.",
+  "@explainEstimates": {
+    "description": "Both numbers come from the P5 backtest. Do not round them in our favour when translating."
+  },
+  "explainWhyThisOne": "POURQUOI CELUI-CI",
+  "explainBinding": "Chacun d'entre eux divise une capacité par un taux.{binding} donne la plus petite réponse, c'est donc votre limite.",
+  "@explainBinding": {
+    "description": "The walkthrough when one resource clearly binds.",
+    "placeholders": {
+      "binding": {
+        "type": "String",
+        "example": "Grey water"
+      }
+    }
+  },
+  "explainCloseCall": "Chacun de ces éléments divise une capacité par un taux.{names} atterrissent dans la marge les uns des autres, nous ne prétendrons donc pas savoir lequel vous frappez en premier.L'enregistrement de quelques remplissages les sépare.",
+  "@explainCloseCall": {
+    "description": "The walkthrough when two or more constraints sit inside the uncertainty band.",
+    "placeholders": {
+      "names": {
+        "type": "String",
+        "example": "grey water and power"
+      }
+    }
+  },
+  "explainHeadroom": "Vient ensuite {resource} à {duration} — {days} jours de marge que vous n'utilisez pas.",
+  "@explainHeadroom": {
+    "description": "Appended after explainBinding when there is a runner-up. days is pre-formatted by Dart, not by ICU.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "power"
+      },
+      "duration": {
+        "type": "String",
+        "example": "6d 4h"
+      },
+      "days": {
+        "type": "String",
+        "example": "2.5"
+      }
+    }
+  },
+  "explainListAnd": "{items} et {last}",
+  "@explainListAnd": {
+    "description": "Joins the last item of a list of resource names onto the rest.",
+    "placeholders": {
+      "items": {
+        "type": "String",
+        "example": "grey water, propane"
+      },
+      "last": {
+        "type": "String",
+        "example": "power"
+      }
+    }
+  },
+  "explainResourceSemantic": "{label}, {days}, {confidence}.{cap}.{rate}",
+  "@explainResourceSemantic": {
+    "description": "What a screen reader announces for one resource card.",
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Grey water"
+      },
+      "days": {
+        "type": "String",
+        "example": "≈ 3.2 days"
+      },
+      "confidence": {
+        "type": "String",
+        "example": "measured"
+      },
+      "cap": {
+        "type": "String",
+        "example": "60 L capacity"
+      },
+      "rate": {
+        "type": "String",
+        "example": "19 L / day"
+      }
+    }
+  },
+  "explainBetween": "entre {low} et {high}",
+  "@explainBetween": {
+    "description": "The uncertainty band under a bounded resource.",
+    "placeholders": {
+      "low": {
+        "type": "String",
+        "example": "2.8 days"
+      },
+      "high": {
+        "type": "String",
+        "example": "3.6 days"
+      }
+    }
+  },
+  "revealYourAutonomy": "VOUS POUVEZ RESTER OUT",
+  "@revealYourAutonomy": {
+    "description": "Eyebrow above the hero number when the user never guessed."
+  },
+  "revealYouSaid": "VOUS AVEZ DIT {guess}",
+  "@revealYouSaid": {
+    "description": "Takes the eyebrow's place when the user guessed on the summary screen. Already upper-cased by the caller.",
+    "placeholders": {
+      "guess": {
+        "type": "String",
+        "example": "A WEEK"
+      }
+    }
+  },
+  "revealHeroSemantic": "Vous pouvez rester dehors {duration}",
+  "@revealHeroSemantic": {
+    "description": "What a screen reader announces for the reveal's hero number. Always the settled value, never a frame of the count-up.",
+    "placeholders": {
+      "duration": {
+        "type": "String",
+        "example": "3d 18h"
+      }
+    }
+  },
+  "revealGapMore": "C'est {delta} plus que vous ne le pensiez.",
+  "@revealGapMore": {
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "revealGapLess": "C'est{delta} de moins que vous ne le pensiez.",
+  "@revealGapLess": {
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "revealGapAtLeastMore": "C'est au moins {delta} de plus que vous ne le pensiez.",
+  "@revealGapAtLeastMore": {
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "revealGapAtLeastLess": "C'est au moins {delta} de moins que vous ne le pensiez.",
+  "@revealGapAtLeastLess": {
+    "description": "Four flat variants rather than one nested ICU select: the qualifier and the direction are grammatical, and a translator needs the whole sentence.",
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "horizonUntil": "Vous êtes bon jusqu'à {weekday}.",
+  "@horizonUntil": {
+    "description": "The reveal's payoff line: the hero duration said as a date, which is the form somebody repeats to the person in the passenger seat. Shown only when every forecast day up to that weekday is real — see autonomyHorizon. The horizonToday*/horizonTomorrow* siblings cover the near case, where a weekday would be absurd, and horizonBeyond covers the case past the forecast horizon, where naming a day at all would be inventing one.",
+    "placeholders": {
+      "weekday": {
+        "type": "String"
+      }
+    }
+  },
+  "horizonTodayMorning": "Vous êtes à sec ce matin.",
+  "horizonTodayAfternoon": "Vous êtes à sec cet après-midi.",
+  "horizonTodayEvening": "Vous êtes à sec ce soir.",
+  "@horizonTodayEvening": {
+    "description": "Part of the day, never a clock time. Each resource carries an uncertainty band, so '8 PM' would claim a precision the model does not have. Eight flat keys rather than one ICU message with two nested selects, for the same reason revealGap* is four flat keys: a translator needs the whole sentence."
+  },
+  "horizonTodayNight": "Vous êtes à sec ce soir.",
+  "horizonTomorrowMorning": "Vous êtes à sec demain matin.",
+  "horizonTomorrowAfternoon": "Vous êtes à sec demain après-midi.",
+  "horizonTomorrowEvening": "Vous êtes à sec demain soir.",
+  "horizonTomorrowNight": "Vous êtes à sec demain soir.",
+  "horizonBeyond": "Pendant une semaine.Nous l'affinerons au fur et à mesure que les prévisions arrivent.",
+  "revealSharpenSolar": "Aiguiser mon énergie solaire",
+  "revealSkip": "Passer au résultat",
+  "@revealSkip": {
+    "description": "Screen-reader label for the tap-anywhere skip while the reveal animation is running."
+  },
+  "revealWhatWouldFixIt": "Qu'est-ce qui me donnerait plus de temps ?",
+  "revealWhatWouldFixItHint": "Déplacez votre construction et regardez le numéro suivre",
+  "tuneTitle": "Qu'est-ce qui vous donnerait plus de temps ?",
+  "tuneSubtitle": "Déplacez n'importe quoi.Le numéro suit.",
+  "tuneDisclaimer": "Rien ici ne change votre construction - c'est le même exercice arithmétique contre une camionnette que vous pourriez avoir.",
+  "tuneHowWeGotThis": "Comment nous avons obtenu cela",
+  "tuneFreshWater": "Eau douce",
+  "tuneGreyWater": "Eau grise",
+  "tuneGreyTank": "Réservoir gris",
+  "tunePropaneBottles": "Bouteilles de propane",
+  "tuneSolar": "Solaire",
+  "tuneBattery": "Batterie",
+  "tuneWatts": "{value} W",
+  "@tuneWatts": {
+    "description": "A solar array size. The unit is SI and does not change, but its placement can.",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "tuneAmpHours": "{value} Ah",
+  "@tuneAmpHours": {
+    "description": "A battery bank size.",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "600"
+      }
+    }
+  },
+  "confirmedTitle": "Vous y êtes. L'essai a commencé.",
+  "confirmedTrialEndsPrefix": "Votre essai se termine le",
+  "@confirmedTrialEndsPrefix": {
+    "description": "First span of a rich-text sentence; the bold date follows it, then confirmedRemindSuffix. Keep the trailing space."
+  },
+  "confirmedRemindSuffix": ".Annulez à tout moment dans les paramètres d'abonnement de votre magasin.",
+  "@confirmedRemindSuffix": {
+    "description": "Closes the sentence begun by confirmedTrialEndsPrefix, after the bold end date. Must not promise a reminder: the app sends no lifecycle notifications."
+  },
+  "confirmedLogFirstPrefix": "Une chose à faire en premier : enregistrez votre niveau d'eau actuel.C'est ce qui transforme notre estimation en",
+  "@confirmedLogFirstPrefix": {
+    "description": "First span of a rich-text sentence; confirmedYour is emphasised, then confirmedNumberSuffix. Keep the trailing space."
+  },
+  "confirmedYour": "votre",
+  "@confirmedYour": {
+    "description": "The emphasised word in the middle of confirmedLogFirstPrefix … confirmedNumberSuffix."
+  },
+  "confirmedNumberSuffix": "numéro.",
+  "@confirmedNumberSuffix": {
+    "description": "Closes the sentence begun by confirmedLogFirstPrefix. Keep the leading space."
+  },
+  "confirmedLogMyLevels": "Enregistrer mes niveaux",
+  "confirmedLater": "Je le ferai plus tard",
+  "logActionFillWater": "Rempli d'eau douce",
+  "logActionDumpGrey": "Versé en gris",
+  "logActionFillPropane": "Rempli de propane",
+  "logActionShorePower": "À quai",
+  "logConfirmFillWater": "Eau douceenregistré.",
+  "logConfirmDumpGrey": "Dump gris enregistré.",
+  "logConfirmFillPropane": "Propane enregistré.",
+  "logConfirmShorePower": "Alimentation à quai enregistrée.",
+  "logFullHintWater": "rempli jusqu'en haut",
+  "logFullHintGrey": "complètement vidé",
+  "logFullHintPropane": "bouteilles pleines",
+  "logFullHintPower": "batterie pleine",
+  "logModeFilledUp": "Remplie",
+  "logModeEmptied": "Vidé",
+  "logModeAdded": "Ajouté",
+  "logModeDumped": "Vangé",
+  "logModeTankReads": "Le réservoir lit",
+  "logIt": "Logit",
+  "logStepLess": "Moins",
+  "logStepMore": "Plus",
+  "logExactTitle": "Montant exact",
+  "@logExactTitle": {
+    "description": "Title of the small dialog that lets a number off a pump be typed instead of stepped to."
+  },
+  "logExactHint": "Entrez un montant exact",
+  "@logExactHint": {
+    "description": "Hint on the tappable amount readout that opens the exact-amount dialog."
+  },
+  "logExactRange": "Entrez un nombre compris entre {min} et {max}",
+  "@logExactRange": {
+    "description": "Validation message under the exact-amount field, shown when what was typed is not a number or is outside what the control beside it can reach. Both bounds are already formatted with their unit.",
+    "placeholders": {
+      "min": {
+        "type": "String",
+        "example": "0 L"
+      },
+      "max": {
+        "type": "String",
+        "example": "100 L"
+      }
+    }
+  },
+  "logLevelSemantic": "{action} niveau",
+  "@logLevelSemantic": {
+    "description": "Screen reader label for the tank-level slider on the log sheet.",
+    "placeholders": {
+      "action": {
+        "type": "String",
+        "example": "Filled fresh water"
+      }
+    }
+  },
+  "logPercentSemantic": "{percent} pour cent",
+  "@logPercentSemantic": {
+    "description": "Screen reader value for the tank-level slider. Spelled out, because a screen reader reads '%' as 'percent sign'.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "logAmountSemantic": "{action},{amount}",
+  "@logAmountSemantic": {
+    "description": "Live-region label announcing the stepper's current amount.",
+    "placeholders": {
+      "action": {
+        "type": "String",
+        "example": "Filled fresh water"
+      },
+      "amount": {
+        "type": "String",
+        "example": "20 L"
+      }
+    }
+  },
+  "modelShiftEyebrow": "MODÈLE MATURED",
+  "modelShiftLead": "Votre {noun} réel est de",
+  "@modelShiftLead": {
+    "description": "First span of the D4 card sentence. Ends in a space: the next span is the emphasised rate.",
+    "placeholders": {
+      "noun": {
+        "type": "String",
+        "example": "water use"
+      }
+    }
+  },
+  "modelShiftRate": "{rate}/jour",
+  "@modelShiftRate": {
+    "placeholders": {
+      "rate": {
+        "type": "String",
+        "example": "9 L"
+      }
+    }
+  },
+  "modelShiftMiddle": ", pas le {prior} que nous avons supposé.Votre numéro",
+  "@modelShiftMiddle": {
+    "description": "Middle span of the D4 card sentence, between the two emphasised figures.",
+    "placeholders": {
+      "prior": {
+        "type": "String",
+        "example": "12 L"
+      }
+    }
+  },
+  "modelShiftGain": "vient d'avoir {days} jours {direction}",
+  "@modelShiftGain": {
+    "placeholders": {
+      "days": {
+        "type": "String",
+        "example": "2"
+      },
+      "direction": {
+        "type": "String",
+        "example": "longer"
+      }
+    }
+  },
+  "modelShiftLonger": "plus long",
+  "modelShiftShorter": "plus court",
+  "modelShiftBody": "Nous avons suffisamment de données.Passer des estimations à votre consommation réelle.",
+  "modelShiftNounWater": "consommation d'eau",
+  "modelShiftNounGrey": "production d'eau grise",
+  "modelShiftNounPower": "consommation d'énergie",
+  "modelShiftNounPropane": "consommation de propane",
+  "analyticsTitle": "Aidez à améliorer l'application",
+  "analyticsBody": "Désactivé par défaut.L'activer envoie les écrans que vous avez atteint et approximativement jusqu'où votre configuration vous mène, en bandes plutôt qu'en chiffres exacts.Jamais votre position, jamais vos journaux, jamais rien qui puisse vous identifier ou identifier votre camionnette.Vous pouvez le désactiver à tout moment.",
+  "buildTitle": "Votre build",
+  "buildSubtitle": "Déplacez n'importe quoi.Le numéro suit.",
+  "buildFreshWater": "Eau douce",
+  "buildGreyWater": "Eau grise",
+  "buildBattery": "Batterie",
+  "buildSolar": "Solaire",
+  "buildAmpHours": "{value} Ah",
+  "@buildAmpHours": {
+    "description": "Battery capacity readout beside the what-if slider.",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "buildWatts": "{value} W",
+  "@buildWatts": {
+    "description": "Solar array readout beside the what-if slider.",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "600"
+      }
+    }
+  },
+  "buildCrew": "Crew",
+  "buildCrewSolo": "Solo",
+  "buildCrewTwo": "Deux",
+  "buildCrewTwoKids": "Deux + enfants",
+  "buildSave": "Enregistrer dans ma version",
+  "buildDiscard": "Rejeter",
+  "buildShare": "Partager ma configuration",
+  "shareEmpty": "Déterminer la durée de vie de ma camionnette hors réseau.",
+  "@shareEmpty": {
+    "description": "The share text before there is a model — no number, no claim."
+  },
+  "shareFresh": "{amount} frais",
+  "@shareFresh": {
+    "description": "One segment of the shared setup line, e.g. '100 L fresh'.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "100 L"
+      }
+    }
+  },
+  "shareGrey": "{amount}gris",
+  "@shareGrey": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "45 L"
+      }
+    }
+  },
+  "shareSolar": "{watts} W solaire",
+  "@shareSolar": {
+    "placeholders": {
+      "watts": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "buildOfflineMaps": "Cartes et stockage hors ligne",
+  "buildSubscription": "Abonnement",
+  "buildDiagnostics": "Diagnostics",
+  "notifyHeading": "NOTIFICATIONS",
+  "notifyVanLabel": "Votre fourgon",
+  "notifyVanDetail": "Réservoirs, électricité et prévisions — seulement lorsque quelque chose est sur le point de changer ce que vous pouvez faire.Cela a fonctionné sur ce téléphone, ils arrivent donc sans signal.",
+  "notifySilent": "Off.Nous ne vous informerons de rien.",
+  "notifyQuietHours": "Rien n'est jamais envoyé entre {from} :00 et {until} :00, et jamais plus de {cap} par semaine.Éteignez les deux et nous ne disons rien du tout.",
+  "@notifyQuietHours": {
+    "description": "The quiet-hours and weekly-cap promise. The hours are already zero-padded by the caller.",
+    "placeholders": {
+      "from": {
+        "type": "String",
+        "example": "21"
+      },
+      "until": {
+        "type": "String",
+        "example": "08"
+      },
+      "cap": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "notifyOngoingLabel": "Gardez le numéro à l'ombre",
+  "notifyOngoingDetail": "Une notification silencieuse et permanente indiquant combien de temps il vous reste.Cela ne fait jamais de bruit et ne compte jamais dans le plafond hebdomadaire.",
+  "notifyObserveLabel": "Laissez l'application remarquer où je me trouve",
+  "notifyObserveDetail": "Une position corrigée à chaque fois que vous ouvrez l'application, utilisée pour déterminer les jours où vous avez conduit.Rien n'est envoyé nulle part.",
+  "notifyOffWhat": "Les notifications sont désactivées pour Vantera.",
+  "@notifyOffWhat": {
+    "description": "The honest state under the switches once the OS has declined or been revoked: Android drops every notification silently, so a switch that cannot work says so rather than pretending."
+  },
+  "notifyOffKnown": "Rien n'arrivera jusqu'à ce que vous les réactiviez - tout le reste dans l'application n'est pas affecté.",
+  "@notifyOffKnown": {
+    "description": "The still-known half of the same state, per InlineErrorCard's rule that an error states what keeps working."
+  },
+  "notifyOpenSettings": "Ouvrir les paramètres de notification",
+  "@notifyOpenSettings": {
+    "description": "Button on the same state line. Opens this app's notification settings (Android) or its settings page (iOS), via the plugin's own cross-platform API."
+  },
+  "whatIfWouldBe": "SERAIT",
+  "whatIfNoChange": "Ne le déplace pas - {resource} s'épuise toujours en premier.",
+  "@whatIfNoChange": {
+    "description": "Shown when a slider has been moved and the total did not change, which is the model's whole thesis landing: only the binding resource can move the number. Without this the screen reads as a broken slider.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Fresh water"
+      }
+    }
+  },
+  "whatIfLimit": "{resource} estla limite · {days}",
+  "@whatIfLimit": {
+    "description": "Under the what-if number: which resource runs out first, and how long it lasts.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Fresh water"
+      },
+      "days": {
+        "type": "String",
+        "example": "3.2 days"
+      }
+    }
+  },
+  "factCost": "Coût",
+  "factAccess": "Accès",
+  "factFitting": "Raccord",
+  "factWaterPressure": "Pression de l'eau",
+  "factOperator": "Opérateur",
+  "factHeightBarrier": "Hauteur de la barrière",
+  "factNotKnown": "Inconnu",
+  "disagreementTitle": "Rapports en désaccord",
+  "disagreementCount": "{count} ×{verdict}",
+  "@disagreementCount": {
+    "description": "One tally in the disagreement panel, e.g. \"3 × blocked\".",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "verdict": {
+        "type": "String",
+        "example": "blocked"
+      }
+    }
+  },
+  "disagreementBodyNoConsensus": "{counts}.Rien ici n’est réglé.",
+  "@disagreementBodyNoConsensus": {
+    "description": "The disagreement body when no verdict leads at all — the variant with a verdict used to render '…the most recent report said .' around an empty string.",
+    "placeholders": {
+      "counts": {
+        "type": "String",
+        "example": "3 × working, 2 × blocked"
+      }
+    }
+  },
+  "disagreementBody": "{counts}.Rien ici n'est réglé - le rapport le plus récent disait {verdict}.",
+  "@disagreementBody": {
+    "description": "Body of the disagreement panel. The counts are the joined tallies from disagreementCount.",
+    "placeholders": {
+      "counts": {
+        "type": "String",
+        "example": "3 × working, 2 × blocked"
+      },
+      "verdict": {
+        "type": "String",
+        "example": "blocked"
+      }
+    }
+  },
+  "verdictWorking": "working",
+  "verdictBlocked": "bloqué",
+  "verdictClosed": "fermé définitivement",
+  "verdictPriceChanged": "prix modifié",
+  "verdictBarrierWrong": "hauteur de la barrière incorrecte",
+  "verdictMoved": "déplacé",
+  "verdictBroken": "cassé",
+  "reportSheetTitle": "Qu'est-ce qui ne va pas ?",
+  "reportSheetNoteHint": "Autre chose ?(facultatif)",
+  "reportSheetTakePhoto": "Prendre une photo",
+  "@reportSheetTakePhoto": {
+    "description": "Camera half of the attachment offer, replacing the single 'Add a photo' button that always launched the camera — a photo of the barrier is often already on the phone."
+  },
+  "reportSheetChoosePhoto": "Choisir dans la bibliothèque",
+  "@reportSheetChoosePhoto": {
+    "description": "The other half of the same offer: attach an existing photo instead of taking one."
+  },
+  "photoDeniedTitle": "L'accès est désactivé",
+  "@photoDeniedTitle": {
+    "description": "Dialog heading when the camera or photo-library permission has been declined or revoked. Generic on purpose: the same dialog covers both permissions."
+  },
+  "photoDeniedBody": "Vantera a besoin d'un accès pour joindre une photo à votre rapport.Vous pouvez l'activer dans les paramètres de votre téléphone pour cette application — les photos restent sur ce téléphone.",
+  "@photoDeniedBody": {
+    "description": "Body of the same dialog. States what the permission is for and repeats the privacy promise the consent line above the picker made, because a denial followed by silence reads as the app being broken."
+  },
+  "reportSheetPhotoAttached": "Photo ci-jointe · supprimer",
+  "reportSheetSubmit": "Envoyer le rapport",
+  "reportSheetPhotoRejected": "Photo non utilisable : {reason}",
+  "@reportSheetPhotoRejected": {
+    "placeholders": {
+      "reason": {
+        "type": "String",
+        "example": "too large"
+      }
+    }
+  },
+  "reportSheetThanks": "Rapporté — merci",
+  "reportSheetRateLimited": "Cela fait beaucoup de rapports.Réessayez sous peu.",
+  "detailOwnPhotoNote": "Votre photo.Stocké sur ce téléphone, non partagé.",
+  "detailPhotoMissing": "Your photo for this stop is no longer on this phone. Take a new one below to attach it again.",
+  "directions": "Directions",
+  "details": "Détails",
+  "detailConfirm": "Confirmer",
+  "detailConfirmed": "Confirmé",
+  "detailReportProblem": "Signaler un problème",
+  "detailConfirmThanks": "Confirmé — merci",
+  "detailConfirmFailed": "Cela n'a pas été enregistré.Réessayez.",
+  "detailLoadFailedTitle": "Impossible de charger cet arrêt",
+  "detailLoadFailedBody": "La lecture a échoué : l'arrêt est peut-être toujours sur ce téléphone.Revenez en arrière et réessayez.",
+  "detailConfirmRateLimited": "Cela fait beaucoup de confirmations.Réessayez sous peu.",
+  "noMapsApp": "Aucune application de cartes — {coordinate}",
+  "@noMapsApp": {
+    "placeholders": {
+      "coordinate": {
+        "type": "String",
+        "example": "48.8584, 2.2945"
+      }
+    }
+  },
+  "noMapsAppCopied": "Aucune application de cartes — {coordinate} copié",
+  "@noMapsAppCopied": {
+    "placeholders": {
+      "coordinate": {
+        "type": "String",
+        "example": "48.8584, 2.2945"
+      }
+    }
+  },
+  "detailAttribution": "Données © Contributeurs OpenStreetMap, ODbL.Les rapports de la communauté proviennent de personnes qui se sont tenues ici.",
+  "detailMissingTitle": "Arrêt non téléchargé",
+  "detailMissingBody": "Cet arrêt ne se trouve dans aucune région sur ce téléphone.Téléchargez la région dans laquelle il se trouve et il sera ici, sans signal.",
+  "nearestWater": "Eau douce la plus proche",
+  "nearestGrey": "Dépotoir gris le plus proche",
+  "nearestPropane": "Propane le plus proche",
+  "nearestHookup": "Raccordement le plus proche",
+  "nearestNoLocation": "Ajoutez votre emplacement pour voir les arrêts près de chez vous",
+  "nearestNoStops": "Aucun arrêt mis en cache pour cette zone pour l'instant",
+  "nearestBest": "{name} ·{minutes} min de détour",
+  "@nearestBest": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Aire de Périgueux"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "listEmptyNoLocationTitle": "Aucun emplacement pour l'instant",
+  "listEmptyNoLocationBody": "Les arrêts sont classés en fonction de la distance à laquelle ils vous éloignent de votre itinéraire, vous devez donc savoir où vous vous trouvez.",
+  "listEmptyNoTilesTitle": "Aucune carte dans cette version",
+  "listEmptyNoTilesBody": "Cette version n'a pas de source de tuile configurée, les arrêts peuvent donc être répertoriés mais pas dessinés.Le classement fonctionne toujours.",
+  "listEmptyNoDataTitle": "Rien téléchargé ici",
+  "listSemanticDetour": "{minutes} détour d'une minute",
+  "@listSemanticDetour": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "listSemanticEstimated": "estimé",
+  "listSemanticKilometres": "{km} kilomètres",
+  "@listSemanticKilometres": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "listSemanticDistance": "{distance} loin",
+  "@listSemanticDistance": {
+    "description": "Spoken distance for a list row. The placeholder carries the value already formatted in the user's units, so the words stay unit-free.",
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "listSemanticBlocked": "rapporté bloqué",
+  "minutesShort": "{minutes} min",
+  "@minutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "kilometresShort": "{km}km",
+  "@kilometresShort": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "kilometresApprox": "~{km} km",
+  "@kilometresApprox": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "freshnessBlocked": "Rapporté bloqué {ago}",
+  "@freshnessBlocked": {
+    "placeholders": {
+      "ago": {
+        "type": "String",
+        "example": "3 days ago"
+      }
+    }
+  },
+  "freshnessVans": "{count, plural, =1{Confirmé par 1 fourgon · {ago}} other{Confirmé par {count} fourgons · dernier {ago}}}",
+  "@freshnessVans": {
+    "description": "Total confirmations plus how recent the last one is. Deliberately not 'this week': the data is a lifetime count and a last-confirmed date, so a weekly claim was unverifiable and routinely false.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "ago": {
+        "type": "String",
+        "example": "3 days ago"
+      }
+    }
+  },
+  "freshnessConfirmed": "Dernier confirmé{ago}",
+  "@freshnessConfirmed": {
+    "placeholders": {
+      "ago": {
+        "type": "String",
+        "example": "3 days ago"
+      }
+    }
+  },
+  "agoMonths": "{count} mois il y a",
+  "@agoMonths": {
+    "description": "Deliberately not pluralised: the branch that produces it only runs at 60 days and above, so the count is never 1.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoWeeks": "{count} semaines il y a",
+  "@agoWeeks": {
+    "description": "Deliberately not pluralised: the branch that produces it only runs at 14 days and above, so the count is never 1.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoDays": "{count, plural, =1{il y a 1 jour} other{__PH_il y a 2__ jours}}",
+  "@agoDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoHours": "__PH_il y a 0__ h",
+  "@agoHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoJustNow": "à l'instant",
+  "cardDetour": "{minutes} min de détour",
+  "@cardDetour": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "cardDetourEstimated": "~{minutes} min de détour, estimé",
+  "@cardDetourEstimated": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "chipPotableWater": "Eau potable",
+  "chipBlack": "Noir",
+  "chipLpg": "GPL",
+  "chipShorePower": "Prise de quai",
+  "chipHeightLimit": "{height}limite",
+  "@chipHeightLimit": {
+    "description": "The height arrives already formatted in the user's units by Formats.height, e.g. \"2.1 m\" or \"6′10″ (2.1 m)\".",
+    "placeholders": {
+      "height": {
+        "type": "String",
+        "example": "2.1 m"
+      }
+    }
+  },
+  "chipHeightUnknown": "Hauteur inconnue",
+  "back": "Retour",
+  "forecastTitle": "7 prochains jours",
+  "forecastPlanEyebrow": "LE PLAN",
+  "forecastEmpty": "Aucun plan ne peut encore être dessiné - enregistrez un niveau ou deux et revenez.",
+  "@forecastEmpty": {
+    "description": "Shown when the simulation has no days to plan. Modest, not alarming: nothing is broken."
+  },
+  "forecastLive": "Prévisions en direct.",
+  "forecastLiveKnown": "Mise à jour {age}.",
+  "@forecastLiveKnown": {
+    "placeholders": {
+      "age": {
+        "type": "String",
+        "example": "2 hours ago"
+      }
+    }
+  },
+  "forecastCached": "En cacheprévisions.",
+  "forecastCachedKnown": "Dernière mise à jour {age} — aucune connexion depuis.",
+  "@forecastCachedKnown": {
+    "placeholders": {
+      "age": {
+        "type": "String",
+        "example": "2 hours ago"
+      }
+    }
+  },
+  "forecastClimatology": "Aucune prévision pour une partie de cette semaine.",
+  "forecastClimatologyKnown": "Utilisation de la moyenne saisonnière de l'endroit où vous vous trouvez.",
+  "today": "Aujourd'hui",
+  "tomorrow": "Demain",
+  "forecastDaySemantic": "{when}, limité par {limitedBy}, {remaining} gauche, {weather}",
+  "@forecastDaySemantic": {
+    "description": "What a screen reader announces for one row of the seven-day plan.",
+    "placeholders": {
+      "when": {
+        "type": "String",
+        "example": "Today"
+      },
+      "limitedBy": {
+        "type": "String",
+        "example": "fresh water"
+      },
+      "remaining": {
+        "type": "String",
+        "example": "3d 18h"
+      },
+      "weather": {
+        "type": "String",
+        "example": "4.2 sun-h · 12 °C · forecast"
+      }
+    }
+  },
+  "forecastBand": "{low}–{high}",
+  "@forecastBand": {
+    "description": "The confidence band under a day's figure. En dash, not a hyphen.",
+    "placeholders": {
+      "low": {
+        "type": "String",
+        "example": "2d"
+      },
+      "high": {
+        "type": "String",
+        "example": "4d"
+      }
+    }
+  },
+  "forecastActions": "{actions}.",
+  "@forecastActions": {
+    "description": "The stops the simulation forced on a day, already joined and capitalised.",
+    "placeholders": {
+      "actions": {
+        "type": "String",
+        "example": "Fill water, dump grey"
+      }
+    }
+  },
+  "weatherTypicalSun": "soleil typique",
+  "weatherSunHours": "{value}soleil-h",
+  "@weatherSunHours": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "4.2"
+      }
+    }
+  },
+  "weatherCelsius": "{value} °C",
+  "@weatherCelsius": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "12"
+      }
+    }
+  },
+  "rungForecast": "prévisions",
+  "rungCached": "mis en cache",
+  "rungSeasonal": "saisonnier",
+  "rungNoData": "aucune donnée",
+  "spokenFreshWater": "eau douce",
+  "spokenGreyWater": "eau grise",
+  "spokenPower": "électricité",
+  "spokenPropane": "propane",
+  "spokenBattery": "lela batterie",
+  "whyRunsOutFirst": "{resource} s'épuise en premier ce jour-là.",
+  "@whyRunsOutFirst": {
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Fresh water"
+      }
+    }
+  },
+  "whyRange": "Entre {low} et {high} à ce rythme — {basis}.",
+  "@whyRange": {
+    "placeholders": {
+      "low": {
+        "type": "String",
+        "example": "2d"
+      },
+      "high": {
+        "type": "String",
+        "example": "4d"
+      },
+      "basis": {
+        "type": "String",
+        "example": "day 3 of the forecast"
+      }
+    }
+  },
+  "whyBasisToday": "la météo d'aujourd'hui est la plus connue",
+  "whyBasisDay": "jour {day} de la prévision",
+  "@whyBasisDay": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "caveatAssumingFull": "En supposant que les réservoirs sont pleins – rien n'a encore été enregistré pour {resources}.Enregistrez un niveau et ce plan devient une mesure au lieu d'une hypothèse.",
+  "@caveatAssumingFull": {
+    "placeholders": {
+      "resources": {
+        "type": "String",
+        "example": "fresh water and propane"
+      }
+    }
+  },
+  "caveatList": "{items} et {last}",
+  "@caveatList": {
+    "description": "Joins the last item of a list onto the comma-separated rest.",
+    "placeholders": {
+      "items": {
+        "type": "String",
+        "example": "fresh water, grey water"
+      },
+      "last": {
+        "type": "String",
+        "example": "propane"
+      }
+    }
+  },
+  "diagnosticsTitle": "Diagnostics",
+  "clockSkewWhat": "L'horloge de votre téléphone a changé.",
+  "clockSkewKnown": "Certains de vos journaux sont datés du {duration} dans le futur, donc les heures dans l'application peuvent être erronées jusqu'à ce qu'elle rattrape son retard.Vos niveaux et totaux ne sont pas affectés.",
+  "@clockSkewKnown": {
+    "placeholders": {
+      "duration": {
+        "type": "String",
+        "example": "2 days"
+      }
+    }
+  },
+  "durationDays": "{count} jours",
+  "@durationDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "durationHours": "{count} heures",
+  "@durationHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "diagnosticsRecentErrors": "ERREURS RÉCENTES",
+  "diagnosticsNoErrors": "Rien ne s'est mal passé cette session.",
+  "diagnosticsBreadcrumbs": "BREADCRUMBS",
+  "diagnosticsNoBreadcrumbs": "Rien enregistré pour l'instant.",
+  "diagnosticsExport": "Exporter l'offre groupée de support",
+  "diagnosticsExportHint": "Ouvre le partagefeuille avec un fichier de rapport.Il ne contient aucune donnée de localisation.",
+  "diagnosticsExportNoDb": "Rien à exporter : la base de données n'a pas pu être ouverte lors de ce lancement.",
+  "diagnosticsExportFailed": "Impossible de créer le bundle.Réessayez.",
+  "diagnosticsBundleNote": "Le bundle répertorie les décomptes, les versions et les messages d'erreur.Il ne contient jamais vos positions, le contenu de votre journal ou votre e-mail.",
+  "recent": "RECENT",
+  "last14Days": "14 DERNIERS JOURS",
+  "yourLog": "Votre journal",
+  "worksOffline": "fonctionne hors ligne · se synchronise plus tard",
+  "opensAmountEntry": "Ouvre l'entrée du montant",
+  "filterAll": "Tout",
+  "filterFresh": "Fresh",
+  "logEmptyFilteredTitle": "Rien ici pour l'instant",
+  "logEmptyTitle": "Aucune entrée pour l'instant",
+  "logEmptyFilteredBody": "Rien n'est enregistré pour cette ressource.D'autres ressources peuvent avoir des entrées.",
+  "logEmptyBody": "Votre numéro est une estimation de votre configuration jusqu'à ce que vous enregistriez un remplissage ou un vidage.Le premier est celui qui apprend le plus au modèle.",
+  "logLoadFailedWhat": "Votre journal n'a pas pu être chargé.",
+  "logLoadFailedKnown": "Vos entrées sont toujours enregistrées sur ce téléphone — redémarrez l'application pour réessayer.",
+  "logReads": "lit {amount}",
+  "@logReads": {
+    "description": "An absolute tank reading in the history list, as opposed to a +/- delta.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "60 L"
+      }
+    }
+  },
+  "logWaitingToSync": "en attente de synchronisation",
+  "@logWaitingToSync": {
+    "description": "Spoken part of a history row's label when the entry has not synced yet. The visual is a bare dot, so this is the only place the state is said."
+  },
+  "logRowFresh": "Eau fraîche",
+  "logRowGrey": "Griseau",
+  "logRowPropane": "Propane",
+  "logRowPower": "Power",
+  "undoFailed": "Impossible de restaurer cette entrée.",
+  "recentUnavailable": "Impossible de charger les entrées récentes.Ils sont toujours enregistrés sur ce téléphone.",
+  "resourceNoEntries": "Aucune entrée pour cette ressource pour l'instant.",
+  "resourceMissingTitle": "Non installé",
+  "@resourceMissingTitle": {
+    "description": "Empty state of the resource detail screen when the van profile has no such system — a grey tank set to 'None' still produces a model entry, and rendering it offered a dump action against capacity zero."
+  },
+  "resourceMissingBody": "Aucun système {resource} n'est configuré pour cette camionnette, il n'y a donc rien ici à mesurer.",
+  "@resourceMissingBody": {
+    "description": "Body of the same state. {resource} is the resource in words ('grey water'), lowercase mid-sentence via resourceWord."
+  },
+  "percentAccurate": "{percent} % de précision",
+  "@percentAccurate": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "modelAccurateSemantic": "modèle {percent} pour cent de précision",
+  "@modelAccurateSemantic": {
+    "description": "Spoken version of percentAccurate. Words rather than the % sign, which some screen readers skip.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "vsEstimate": "{delta} % par rapport à l'est.",
+  "@vsEstimate": {
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "+12"
+      }
+    }
+  },
+  "chartCaptionMeasured": "Les barres sont ce que vous avez utilisé.La ligne pointillée est ce que nous avons estimé.",
+  "chartCaptionEstimated": "Rien n'est encore enregistré dans cette fenêtre — la ligne pointillée est notre estimation pour votre configuration.",
+  "confidenceEstimated": "estimée à partir de votre configuration",
+  "confidenceLearning": "apprentissage à partir de vos journaux",
+  "confidenceMeasured": "mesuré à partir de votrebûches",
+  "unitSpokenLitres": "litres",
+  "unitSpokenGallons": "gallons",
+  "unitSpokenKilograms": "kilogrammes",
+  "unitSpokenPounds": "livres",
+  "unitSpokenWattHours": "wattheures",
+  "breakdownShowers": "douches",
+  "breakdownDishes": "vaisselle",
+  "breakdownDrinkingCooking": "boire +cuisine",
+  "breakdownHygiene": "hygiène",
+  "breakdownDog": "chien",
+  "breakdownShowerDishesHygiene": "douche + vaisselle + hygiène",
+  "breakdownCaptured": "capturé",
+  "breakdownGenerated": "généré",
+  "breakdownLoad": "charge",
+  "breakdownSolar": "solaire",
+  "breakdownAlternator": "alternateur",
+  "breakdownFridge": "réfrigérateur",
+  "breakdownDevices": "appareils",
+  "breakdownWaterPump": "pompe à eau",
+  "breakdownHeaterFan": "ventilateur de chauffage",
+  "breakdownInverterIdle": "onduleurinactif",
+  "breakdownParasitic": "parasite",
+  "breakdownCooking": "cuisson",
+  "breakdownHeating": "chauffage",
+  "downloadsLoadFailedWhat": "Vos téléchargements n'ont pas pu être répertoriés.",
+  "downloadsLoadFailedKnown": "Les cartes elles-mêmes sont toujours sur ce téléphone.",
+  "deleteRegionFailed": "Impossible de supprimer ce téléchargement.Il est toujours sur ce téléphone.",
+  "nearestUnavailable": "Impossible de vérifier les arrêts à proximité",
+  "stopsLoadFailed": "Impossible de charger les arrêts.Vos téléchargements sont toujours sur ce téléphone.",
+  "reportSheetFailed": "Impossible d'envoyer le rapport.Votre note et votre photo sont toujours là. Réessayez.",
+  "reportSheetPhotoFailed": "Impossible de joindre la photo.",
+  "verdictOther": "un changement",
+  "photoConsent": "Les photos sont stockées sur ce téléphone uniquement.Les informations de localisation et de caméra sont supprimées avant que la photo ne soit enregistrée, et rien n'est téléchargé ou montré à quelqu'un d'autre.",
+  "@photoConsent": {
+    "description": "Shown before the photo picker opens. Must stay in sync with the NSCameraUsageDescription / NSPhotoLibraryUsageDescription copy in ios/Runner/Info.plist — a system dialog that contradicts this primer is what makes people tap Don't Allow."
+  },
+  "dwellPromptArrived": "Installé. Une vérification rapide du réservoir rend désormais les prochains jours plus précis.",
+  "dwellPromptDeparted": "En déplacement.Ce que vous avez utilisé pendant que vous étiez garé est la chose la plus utile que vous puissiez nous dire.",
+  "dwellPromptLogLevels": "Niveaux de journalisation",
+  "dwellPromptLogFillDump": "Enregistrer un remplissage ou un vidage",
+  "dwellPromptNotNow": "Pas maintenant",
+  "dwellPromptStopAsking": "Arrêtez de demander",
+  "dwellStopTitle": "Arrêtez ces enregistrements ?",
+  "dwellStopBody": "L'application cessera de remarquer lorsque vous êtes garé et ne suggérera plus de vous connecter.Vous pouvez le réactiver à tout moment à partir des paramètres de notification de l'onglet Créer.",
+  "dwellStopCancel": "Conservez-les",
+  "dwellStopDone": "Les enregistrements sont désactivés.Réactivez-les à tout moment à partir de l'onglet Construire.",
+  "dwellStopFailed": "Impossible de sauvegarder cela.Les enregistrements sont toujours en cours.",
+  "verdictCloseCall": "{list} s'épuisent ensemble.",
+  "@verdictCloseCall": {
+    "description": "The verdict headline when two or more resources are inside the uncertainty band. {list} is already sentence-cased by the caller.",
+    "placeholders": {
+      "list": {
+        "type": "String",
+        "example": "Grey water and power"
+      }
+    }
+  },
+  "verdictCloseCallDetail": "Ils se situent dans la marge de cette estimation - enregistrez quelques remplissages et nous pouvons les distinguer.",
+  "verdictGrey": "L'eau grise s'écoule en premier.",
+  "verdictWater": "L'eau douce s'écoule en premier.",
+  "verdictPower": "L'électricité s'épuise en premier.",
+  "verdictPropane": "Le propane s'épuise en premier.d'abord.",
+  "verdictNotPower": "Pas d'alimentation.La plupart des gens se trompent.",
+  "@verdictNotPower": {
+    "description": "Second line under the grey and fresh-water verdicts. The product thesis in one sentence."
+  },
+  "verdictPowerHeadroom": "Votre réservoir gris a {days} jours d'espace libre que vous n'utilisez pas.",
+  "@verdictPowerHeadroom": {
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "example": "4"
+      }
+    }
+  },
+  "verdictPowerNoHeadroom": "Rien d'autre ne vous retient.",
+  "@verdictPowerNoHeadroom": {
+    "description": "Replaces verdictPowerHeadroom when grey or power is unbounded, so there is no headroom figure to quote."
+  },
+  "verdictPropaneDetail": "Pas l'eau - vos réservoirs durent plus longtemps que vos bouteilles.",
+  "stripNow": "Maintenant",
+  "@stripNow": {
+    "description": "Visible label on the outlook strip’s first column."
+  },
+  "stripDaySemantic": "{when}, limité par {resource}",
+  "@stripDaySemantic": {
+    "description": "What a screen reader announces for one column of the outlook strip.",
+    "placeholders": {
+      "when": {
+        "type": "String",
+        "example": "Today"
+      },
+      "resource": {
+        "type": "String",
+        "example": "fresh water"
+      }
+    }
+  },
+  "stripFlipTail": ".{resource} devient votre limite à la place.",
+  "@stripFlipTail": {
+    "description": "The outlook strip’s flip sentence, after the bolded weekday. Leading punctuation is deliberate.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Power"
+      }
+    }
+  },
+  "stripFlipTailBecause": "— {because}.{resource} devient votre limite à la place.",
+  "@stripFlipTailBecause": {
+    "description": "stripFlipTail with the model’s reason for the flip.",
+    "placeholders": {
+      "because": {
+        "type": "String",
+        "example": "cloud cover drops solar to 40%"
+      },
+      "resource": {
+        "type": "String",
+        "example": "Power"
+      }
+    }
+  },
+  "tabHome": "HOME",
+  "tabLog": "LOG",
+  "tabMap": "MAP",
+  "tabBuild": "BUILD",
+  "pillOnline": "ONLINE",
+  "pillOffline": "OFFLINE",
+  "listEmptyFilteredTitle": "Aucun arrêt ne correspond à vos filtres",
+  "listEmptyFilteredBody": "{count, plural, =1{1 arrêt est téléchargé ici, mais vos filtres se cachentit.} other{{count} arrêts sont téléchargés ici, mais vos filtres les cachent tous.}}",
+  "@listEmptyFilteredBody": {
+    "description": "Distinct from listEmptyNoData: telling someone to download a region they already downloaded is advice that cannot work.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "listClearFilters": "Effacer les filtres",
+  "mapRecentre": "Centrer sur ma camionnette",
+  "gateDiagnostics": "Diagnostics et assistance",
+  "resourceLogCta": "Journal {resource}",
+  "@resourceLogCta": {
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "fresh water"
+      }
+    }
+  },
+  "logActionDumpBlack": "Dumped black",
+  "logConfirmDumpBlack": "Dépotoir noir enregistré.",
+  "logFullHintBlack": "vidé complètement",
+  "logRowBlack": "Eau noire",
+  "logWhenEyebrow": "QUAND",
+  "logWhenNow": "Tout à l'heure",
+  "logWhenHint": "Changer quand cela s'est produit",
+  "logWhenFuture": "Choisissez une heure dans le passé - une entrée ne peut pas avoir eu lieu plus tard que maintenant.",
+  "logWhenSemantic": "C'est arrivé {when}",
+  "@logWhenSemantic": {
+    "placeholders": {
+      "when": {
+        "type": "String",
+        "example": "Just now"
+      }
+    }
+  },
+  "recoveryVaultTitle": "Débutfresh",
+  "@recoveryVaultTitle": {},
+  "recoveryVaultBody": "Cet appareil n'a pas pu déverrouiller la base de données précédente, une nouvelle a donc été démarrée.Rien n'a été supprimé : l'ancien fichier a été conservé dans le stockage de l'application sous le nom vantera.sqlite.orphaned, et l'assistance peut vous expliquer comment le récupérer.",
+  "provenanceManual": "you logged this",
+  "@provenanceManual": {
+    "description": "Provenance label for a log row the user entered by hand. Surfaced in observation details."
+  },
+  "provenanceInferred": "inferred by the app",
+  "@provenanceInferred": {
+    "description": "Provenance label for a log row the app inferred between two absolute readings."
+  },
+  "provenanceSensor": "read from a sensor",
+  "@provenanceSensor": {
+    "description": "Provenance label for a log row read from a sensor."
+  },
+  "trialExpiredTitle": "Your trial has ended",
+  "trialExpiredBody": "See plans to keep your number live.",
+  "storePurchaseSucceededButNotSaved": "Purchase succeeded but wasn't saved. Restore to finish.",
+  "periodWeek": "week",
+  "periodLifetime": "lifetime",
+  "shareBattery": "{capacity} battery",
+  "batteryChemName": "{chem}",
+  "explainListSeparator": ", ",
+  "mapSemantic": "Map of nearby stops. The stop list beside the map has the same stops as text."
+}

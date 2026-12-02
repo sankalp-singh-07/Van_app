@@ -1,0 +1,2459 @@
+{
+  "@@locale": "ja",
+  "appTitle": "Vantera",
+  "@appTitle": {
+    "description": "The product name, as shown in the task switcher."
+  },
+  "autonomyEyebrow": "オフグリッド",
+  "@autonomyEyebrow": {
+    "description": "Small tracked label above the hero number on the dashboard. Deliberately not 'AUTONOMY': that is RV-trade jargon the app never defines, and the eyebrow's whole job is to say what the number underneath it counts."
+  },
+  "lastUpdated": "一時停止 · 最終更新日 {date}",
+  "@lastUpdated": {
+    "description": "Shown on the home gate card, under the blurred hero. The date is when the model last had real evidence, never today. Leads with 'paused' because 'last updated 9 Aug' on its own reads as a stale app rather than a withheld feature.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "9 Aug"
+      }
+    }
+  },
+  "notUpdating": "一時停止",
+  "@notUpdating": {
+    "description": "Replaces lastUpdated when nothing has ever been logged, so there is no date to name."
+  },
+  "logCtaEmpty": "まだ何も記録されていません。充填を記録するまでの推定。",
+  "logCount": "{count, plural, =1{1 件のエントリが記録されました · モデルの精度が向上しました} other{{count} 個のエントリが記録されました · モデルの精度が向上しました}}",
+  "@logCount": {
+    "description": "Under the log button on the dashboard.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "logAFillOrDump": "充填またはダンプを記録しました",
+  "sevenDayPlan": "7 日間の計画",
+  "sevenDayPlanHint": "完全な計画を開きます",
+  "solarUnavailable": "太陽予報利用できません。",
+  "solarUnavailableKnown": "セットアップの通常の収量を使用します。",
+  "syncedNoForecast": "同期しました。太陽予報はまだ利用できません。",
+  "failureOffline": "{feature} オフラインでは利用できません。",
+  "@failureOffline": {
+    "description": "The 'what broke' sentence for an offline failure. {feature} is what the user was looking at, e.g. 'Solar forecast'. See failureWhat in l10n_bridges.dart.",
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "failureStorageFull": "携帯電話の容量が不足しているため、{feature} を保存できません。",
+  "@failureStorageFull": {
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "your log"
+      }
+    }
+  },
+  "failureClockSkew": "携帯電話の時計が変更されたため、{feature} が再計算されました。",
+  "@failureClockSkew": {
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "your autonomy"
+      }
+    }
+  },
+  "failurePermissionRevoked": "{feature} にはオフになっている権限が必要です。",
+  "@failurePermissionRevoked": {
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "failureDatabaseCorrupt": "{feature} couldn't be opened — restart the app, and contact support if it happens again.",
+  "@failureDatabaseCorrupt": {
+    "description": "The 'what broke' sentence when the database cannot be opened. Retrying cannot help, so render sites must pass onRetry:null.",
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "failureMigrationFailed": "{feature} couldn't be updated — restart the app, and contact support if it happens again.",
+  "@failureMigrationFailed": {
+    "description": "The 'what broke' sentence when a schema migration failed. Retrying cannot help, so render sites must pass onRetry:null.",
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "failureUnavailable": "{feature}利用できません。",
+  "@failureUnavailable": {
+    "description": "The fallback 'what broke' sentence for every other failure kind.",
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "retry": "再試行",
+  "online": "オンライン",
+  "offlineWith": "オフライン。{detail}",
+  "@offlineWith": {
+    "placeholders": {
+      "detail": {
+        "type": "String",
+        "example": "ALL SYNCED"
+      }
+    }
+  },
+  "allSynced": "すべて同期済み",
+  "toSync": "{count} TO SYNC",
+  "@toSync": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallSetUp": "{rig} — セットアップ",
+  "@paywallSetUp": {
+    "placeholders": {
+      "rig": {
+        "type": "String",
+        "example": "Sprinter"
+      }
+    }
+  },
+  "paywallWelcomeBack": "{count, plural, =1{おかえりなさい — あなたの 1 ログとモデルは、出発した場所にあります。} other{おかえり — {count} ログとモデルは、出発した場所にあります}}",
+  "@paywallWelcomeBack": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallHeadline": "あなたは今日 {duration} にいます。",
+  "@paywallHeadline": {
+    "description": "The '— today' is the whole argument for a subscription in two words: the number is a reading, not a fact about the van. paywallPromise directly beneath says what moves it.",
+    "placeholders": {
+      "duration": {
+        "type": "String",
+        "example": "3d 18h"
+      }
+    }
+  },
+  "paywallPromise": "それは天気や記録するたびに変化します。Vantera はそれを正しく保ち、空になる前に立ち寄るべき場所に名前を付けます。",
+  "@paywallPromise": {
+    "description": "The one line on this screen that says what is actually for sale, above the price rather than below it. Everything above it is the user's own number; everything below it is the offer. Every clause is a thing the app does on a screen the user can reach — no outcome claims, no statistics."
+  },
+  "gateEyebrow": "購読者限定",
+  "gateUnlock": "See plans →",
+  "gateKeepsYourData": "新規購読者は無料でお試しいただけます。いつでもキャンセルできます。どちらの場合でも、ログはこの携帯電話に残ります。",
+  "gateLogTitle": "ここで、その番号があなたのものになります。",
+  "@gateLogTitle": {
+    "description": "ProGate copy. Each gate names the thing being withheld in the user's terms — never 'premium feature' — and never implies anything was taken away, because nothing was."
+  },
+  "gateLogBody": "ログに記入したりダンプしたりするたびに、このバンのモデル、つまりシャワーや冷蔵庫がわかります。それらがなければ、他の人の平均値を使用することになります。",
+  "gateMapTitle": "水、ダンプ、プロパン、すでに走行している道路上。",
+  "gateMapBody": "停留所はバンが実際に通過するルートにフィルタリングされ、迂回路ごとにランク付けされ、携帯電話に保存されます。そのため、地図は信号のない谷でも機能します。",
+  "gateBuildTitle": "お金を使う前にバンを交換してください。",
+  "gateBuildBody": "タンク、バッテリー、またはタンクを移動してください。配列を計算して、その日の答えを見てください。実際の数字と同じ算術です。ワークショップで探すよりも、ここで見つけたほうが安いです。",
+  "gateForecastTitle": "在庫がなくなる日がわかります。事前に。",
+  "gateForecastBody": "7 日間の太陽、天気、自分の使用状況を時間ごとにシミュレートします。それは、その日、なくなったもの、最初に立ち寄るべき停留所の名前を示します。",
+  "gateHomeTitle": "あなたの番号、ライブです。",
+  "@gateHomeTitle": {
+    "description": "Home is gated too since ADR 0024, but ProGate renders the real dashboard blurred underneath — so this copy points at what is behind it rather than describing a feature in the abstract."
+  },
+  "gateHomeBody": "それは、ぼやけた後ろにあるあなたのバンです - あなたの戦車、バッテリー、あなたがいる場所の天気は毎日再計算されます。それは本当です。まだ動いていないだけです。",
+  "gateResourceTitle": "1 台の戦車に関するすべての物語。",
+  "gateResourceBody": "内容、実際に使用しているもの、当社の確信度、およびログに記録したすべての充填の傾向。",
+  "gateServiceTitle": "この停留所についてわかっていることすべて。",
+  "gateServiceBody": "必要なもの、費用、最後に誰かが機能していることを発見したのはいつなのか、実際にルートからどのくらい離れているか。",
+  "gateRegionsTitle": "信号のない場所で地図を取得します。",
+  "gateRegionsBody": "地域 (タイル、停留所、予測) をダウンロードすると、すべての画面が維持されます。フェリーの上とトラックの端で作業中。保存するものを選択し、その料金を確認します。",
+  "gateMyData": "私のデータをエクスポートまたは削除",
+  "@gateMyData": {
+    "description": "The way out of a gate that is not a purchase. Export and erasure are a right, not a feature: this is the only entrance to them a locked user can reach, because the other one is on the gated build tab. Never remove it, never bury it."
+  },
+  "accountTitle": "あなたのデータ",
+  "paywallClose": "閉じる",
+  "paywallCloseHint": "オファーを拒否します。アプリはユーザーに代わって処理を停止します。何も削除されず、引き続きすべてをエクスポートできます。",
+  "guessGapTitle": "あなたは {delta} でした。",
+  "@guessGapTitle": {
+    "description": "Paywall panel heading. The gap between what the user guessed on the summary screen, before seeing anything, and what the model actually returned. Absent when they guessed within half a day — someone who called it must not be told they cannot be trusted to.",
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "guessGap": "あなたは {guess} と推測しました。あなたは{actual}にいます。充填を記録するたびに、その差は縮まります。",
+  "@guessGap": {
+    "description": "Body of the same panel. Quotes the user's own prediction back, then the derived number, then the one thing that narrows the difference. Deliberately not smug: the gap is the product's reason to exist, not the user's mistake.",
+    "placeholders": {
+      "guess": {
+        "type": "String",
+        "example": "a week"
+      },
+      "actual": {
+        "type": "String",
+        "example": "3d 18h"
+      }
+    }
+  },
+  "tuneDiscoveryTitle": "これは自分で解決しました。",
+  "tuneDiscovery": "{control}、{value} で {duration} に移動します。",
+  "@tuneDiscovery": {
+    "description": "The one line on the paywall that is a fact rather than a promise: the what-if the user left on the previous screen, recomputed by the same function as the hero number. Absent when they moved nothing.",
+    "placeholders": {
+      "control": {
+        "type": "String",
+        "example": "Battery"
+      },
+      "value": {
+        "type": "String",
+        "example": "600 Ah"
+      },
+      "duration": {
+        "type": "String",
+        "example": "6d 4h"
+      }
+    }
+  },
+  "variantPersonal": "これはあなたのバンの番号であり、経験則ではありません。",
+  "variantLoss": "サブスクリプションがなければ、それはスクリーンショットであり、停止した日に凍結されます。どちらの方法でも、ログは自分のもののままです。",
+  "variantSocial": "フィルを記録するたびに鮮明になります。当社の平均は決して変わりません。",
+  "@variantSocial": {
+    "description": "The D3 arm. It used to read 'Vans like yours plan a week ahead with this' — social proof with no user count behind it, on an app that has never shipped, which is misleading content under both stores' guidelines and an FTC endorsement problem in the US. Same job, same slot, but a claim about the model rather than about a crowd, and one the conditioning backtests in packages/vantera_domain/test can actually stand behind. Put a crowd claim back only when there is a real number for it."
+  },
+  "calibrationFills": "{count, plural, =1{もう 1 回フィルすると、{resource} レートは推定ではなく測定できます} other{{count} さらにフィルすると、{resource} レートは推定ではなく測定できます}}",
+  "@calibrationFills": {
+    "description": "Makes the calibration visible while it happens — the rings already go dashed-to-solid and the band already narrows, but nothing said so. 'CAN BE', never 'WILL BE': passing the observation count makes measured possible, not certain, because the variance condition still has to be met. See LearnedRates.fillsUntilMeasured.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "resource": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallSeePlans": "価格を見る→",
+  "@paywallSeePlans": {
+    "description": "The sticky bar that appears once the offer scrolls off the top. Deliberately a scroll-to and not a second buy button: the auto-renew disclosure has to sit next to the control that commits, and a bar that charges the card with the terms three screens away is the placement both stores reject."
+  },
+  "trialTimelineEyebrow": "無料トライアルの仕組み",
+  "@trialTimelineEyebrow": {
+    "description": "It used to read 'WHEN YOU PAY' — the same three rows, titled as a warning at the exact moment someone is deciding. Same facts, same disclosure, framed as the reassurance it actually is."
+  },
+  "trialTodayWhen": "今日",
+  "trialTodayWhat": "{offer} が始まります。すべてのロックが解除され、料金はかかりません。",
+  "@trialTodayWhat": {
+    "description": "{offer} is the store's own introductory-offer string, never our own '7 days free' — trial length is configured per product and is routinely 3, 14 or 30 days.",
+    "placeholders": {
+      "offer": {
+        "type": "String"
+      }
+    }
+  },
+  "trialEndsWhen": "その後",
+  "trialEndsWhat": "キャンセルしない限り、上記の価格で更新されます — 設定を 2 回タップするだけです。",
+  "benefitsEyebrow": "得られるもの",
+  "benefitLearnsTitle": "平均的なものではなく、あなたのバンになります",
+  "benefitLearnsBody": "最初の入力は、他のどの入力よりも番号を動かします。シャワー、冷蔵庫、冬の見積もりを交換した後の満水のたび",
+  "@benefitLearnsBody": {
+    "description": "This row used to promise 'within a fortnight, the number is running on your consumption' — the app telling a seven-day trialist that its best feature arrives after the bill, and not even the whole truth: `planAssumesFull` means one entry is the single largest jump the number makes. Lead with that. Every body in this list is one clause: six rows of 30-word prose below the price is an argument nobody finishes reading."
+  },
+  "benefitLiveTitle": "常に続く数値",
+  "benefitLiveBody": "出発地ではなく、実際にいる場所の天気に基づいて毎日再計算",
+  "benefitPlanTitle": "それが起こるまでの1週間",
+  "benefitPlanBody": "7日間を時間ごとにシミュレーション:どの日が空になり、何が最初になくなる",
+  "benefitWaterTitle": "水、ゴミ捨て場、プロパンガスルート上",
+  "benefitWaterBody": "停留所がバンの所要時間にフィルタリングされ、迂回路別にランク付けされ、電話機に保存",
+  "benefitOfflineTitle": "信号なしでも動作",
+  "benefitOfflineBody": "地域をダウンロードすると、すべての画面がオフラインでもこの電話機で計算されます",
+  "planAnnual": "年次",
+  "planMonthly": "月次",
+  "bestValue": "最高VALUE",
+  "periodYear": "年",
+  "@periodYear": {
+    "description": "The unit word in '{price}/{unit}' composites (autoRenew, subscribeFor). Plan.period carries the store's canonical token — 'year', 'month', or raw ISO 8601 for anything else — and the word is chosen here at render, never in the billing layer, which has no locale."
+  },
+  "periodMonth": "月",
+  "@periodMonth": {
+    "description": "The month twin of periodYear."
+  },
+  "planPerYear": "{price} / 年",
+  "@planPerYear": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "$59.99"
+      }
+    }
+  },
+  "planPerMonth": "{price} / 月",
+  "@planPerMonth": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "$7.99"
+      }
+    }
+  },
+  "planIntroThen": "{offer}、その後は{price}",
+  "@planIntroThen": {
+    "description": "The intro-offer line. Both halves come from the store, never from the app.",
+    "placeholders": {
+      "offer": {
+        "type": "String",
+        "example": "7 days free"
+      },
+      "price": {
+        "type": "String",
+        "example": "$59.99 / year"
+      }
+    }
+  },
+  "planPerMonthBilledYearly": "{perMonth}/月、年単位で請求",
+  "@planPerMonthBilledYearly": {
+    "placeholders": {
+      "perMonth": {
+        "type": "String",
+        "example": "$5.00"
+      }
+    }
+  },
+  "planPerMonthSaving": "{perMonth}/月、年単位で請求 — 月単位",
+  "@planPerMonthSaving": {
+    "description": "The annual anchor. Both halves come from the store as numbers (Plan.amount), never from parsing a localised price string — see _savingPercent in offer.dart, which also refuses the claim when the two plans are in different currencies or the saving is under 5%. Falls back to planPerMonthBilledYearly whenever the comparison is not safe to make.",
+    "placeholders": {
+      "perMonth": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "autoRenewIntro": "{offer}、その後は{price}よりも{price}%少ない。キャンセルされるまで自動的に更新されます。更新の少なくとも 24 時間前までに、[設定] でいつでもキャンセルできます。",
+  "@autoRenewIntro": {
+    "description": "Required next to the purchase control by both stores, and required before the commitment by EU consumer law.",
+    "placeholders": {
+      "offer": {
+        "type": "String",
+        "example": "7 days free"
+      },
+      "price": {
+        "type": "String",
+        "example": "$59.99/year"
+      }
+    }
+  },
+  "autoRenew": "{price}。キャンセルされるまで自動的に更新されます。更新の少なくとも 24 時間前までに、[設定] でいつでもキャンセルできます。",
+  "@autoRenew": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "$59.99/year"
+      }
+    }
+  },
+  "checkingPrices": "ストアに価格を確認しています…",
+  "priceUnreachable": "ストアにアクセスできないため、請求される価格を表示できません。信号があるときにもう一度お試しください。",
+  "buying": "しばらくお待ちください…",
+  "checkingPrice": "価格を確認中です...",
+  "priceUnavailable": "価格が利用できません",
+  "priceUnavailableHint": "ストアが価格を確認するまで利用できません",
+  "startFree": "開始 {offer}",
+  "@startFree": {
+    "placeholders": {
+      "offer": {
+        "type": "String",
+        "example": "7 days free"
+      }
+    }
+  },
+  "subscribeFor": "購読 — {price}",
+  "@subscribeFor": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "$59.99/year"
+      }
+    }
+  },
+  "noChargeToday": "今日は無料です。設定でいつでもキャンセルできます。",
+  "restorePurchases": "購入内容を復元",
+  "restoring": "ストアに確認中…",
+  "terms": "利用規約",
+  "privacy": "プライバシー",
+  "couldNotOpen": "{url}を開けませんでした",
+  "@couldNotOpen": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "storeNoConnectionPurchase": "店舗とはつながりません。何も請求されませんでした。",
+  "storeFailedPurchase": "ストアはそれを完了できませんでした。何も請求されませんでした。",
+  "storePurchasePending": "購入は承認を待っています。承認されると、すべてのロックが自動的に解除されます。",
+  "@storePurchasePending": {
+    "description": "Ask-to-Buy or a step-up payment method: the store has the order but has not completed it. Must not say 'failed' — the charge may still land — and must not claim the purchase succeeded, because nothing is granted yet. The unlock happens by itself when the store answers."
+  },
+  "restored": "復元されました。これで準備は完了です。",
+  "nothingToRestore": "このストア アカウントには復元するものはありません。",
+  "storeNoConnectionRestore": "ストアに接続されていません。信号があるときにもう一度お試しください。",
+  "storeFailedRestore": "ストアでは確認できませんでした。すぐにもう一度お試しください。",
+  "trialEndsOn": "トライアルは終了します{date}。",
+  "@trialEndsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "15 August"
+      }
+    }
+  },
+  "sinceYouStarted": "開始以来",
+  "fillsLogged": "{count, plural, =1{フィルまたはダンプが記録されました} other{フィルとダンプが記録されました}}",
+  "@fillsLogged": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yourRealUse": "{resource} — 実際の用途、{confidence}",
+  "@yourRealUse": {
+    "description": "The resource label leads the sentence because it arrives capitalised ('Grey water') and localised elsewhere; it cannot be safely lowercased mid-sentence in every locale.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Grey water"
+      },
+      "confidence": {
+        "type": "String",
+        "example": "measured from your logs"
+      }
+    }
+  },
+  "perDay": "{amount}/日",
+  "@perDay": {
+    "description": "A rate readout: an already-formatted amount, per day.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "9 L"
+      }
+    }
+  },
+  "modelAccuracy": "モデルの精度、自分のログと比較して測定",
+  "nothingToDo": "続行する場合は何もする必要はありません。",
+  "planStartsOn": "{date} に計画が開始されます。続行する場合は何もする必要はありません。",
+  "@planStartsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "15 August"
+      }
+    }
+  },
+  "soundsGood": "良いですね",
+  "managePlan": "計画の管理",
+  "recoveryEyebrow": "何かが間違っています",
+  "recoveryTitle": "{app} を開始できませんでした。",
+  "@recoveryTitle": {
+    "placeholders": {
+      "app": {
+        "type": "String",
+        "example": "Vantera"
+      }
+    }
+  },
+  "recoveryBody": "ログはまだこの携帯電話にあります。アプリは現在開くことができません。以下のレポートを送信するのが最も早く返却される方法です。レポートには位置情報や駐車した場所に関する情報は含まれません。",
+  "recoverySendFailed": "Couldn't open the share sheet. Try again, or contact support.",
+  "recoverySend": "レポートを送信",
+  "recoveryStartOver": "最初からやり直す",
+  "recoveryStartOverWarning": "最初からやり直すと、すべてのログ、すべてのダウンロードされたリージョン、およびバンのセットアップが削除されます。元に戻すことはできず、サブスクリプションは影響を受けません。後でペイウォールから復元してください。",
+  "recoveryDeleting": "削除中…",
+  "recoveryConfirmDelete": "はい、すべてを削除して再起動してください",
+  "cancel": "キャンセル",
+  "recoveryDoneTitle": "完了",
+  "recoveryDoneBody": "{app}を完全に閉じて、再度開いてセットアップを完了してください。",
+  "@recoveryDoneBody": {
+    "placeholders": {
+      "app": {
+        "type": "String",
+        "example": "Vantera"
+      }
+    }
+  },
+  "ok": "OK",
+  "gaugeOpensDetail": "開く{resource} 詳細",
+  "@gaugeOpensDetail": {
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "fresh water"
+      }
+    }
+  },
+  "chartDayValue": "{weekday} {date}: {amount} {unit}",
+  "@chartDayValue": {
+    "placeholders": {
+      "weekday": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String",
+        "example": "litres"
+      }
+    }
+  },
+  "chartDayEmpty": "{weekday} {date}: 何も記録されません",
+  "@chartDayEmpty": {
+    "placeholders": {
+      "weekday": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "chartEstimatePerDay": "1 日あたりの推定 {amount} {unit}",
+  "@chartEstimatePerDay": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "chartEmpty": "毎日の使用グラフ。過去 {days} 日間は何も記録されていません。",
+  "@chartEmpty": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "chartSummary": "毎日使用するグラフ、{days} 日、そのうち {measured} が測定されました。",
+  "@chartSummary": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "measured": {
+        "type": "int"
+      }
+    }
+  },
+  "quickLog": "クイック ログ",
+  "backToActions": "アクション リストに戻る",
+  "undo": "元に戻す",
+  "logNotSaved": "保存されませんでした。何も記録されませんでした。もう一度お試しください。",
+  "entryDeleted": "エントリが削除されました。",
+  "deleteFailed": "それを削除できませんでした。それはまだログに残っています。",
+  "delete": "削除",
+  "keep": "Keep",
+  "keepIt": "Keep it",
+  "close": "Close",
+  "done": "Done",
+  "dismiss": "Dismiss",
+  "deleted": "削除しました。",
+  "routeNotFoundTitle": "そのリンクは機能しませんでした",
+  "routeNotFoundBody": "このバージョンのアプリにはない場所を指します。データには何も問題はありません。",
+  "routeNotFoundAction": "私のバンに行ってください",
+  "genericErrorTitle": "何か問題が発生しました",
+  "@genericErrorTitle": {
+    "description": "Heading of the brand-styled replacement for Flutter's default error box (ErrorWidget.builder). It can render anywhere a build failed, so it stays short and names no feature."
+  },
+  "genericErrorBody": "アプリのこの部分は動作を停止しました。通常、アプリを再起動すると問題は解決します。",
+  "@genericErrorBody": {
+    "description": "Body of the same error box. No stack trace, no error code: those are for the support bundle, not for a person staring at a broken screen."
+  },
+  "storeManageUnavailable": "ストアを開けませんでした。デバイスのアカウント設定からサブスクリプションを管理します。",
+  "mapLayersFailed": "地図は読み込まれましたが、停留所は読み込まれませんでした。",
+  "stopsNearYou": "近くの停留所",
+  "rankedByDetour": "距離ではなく、迂回路によってランク付けされました。",
+  "showMap": "地図を表示",
+  "showList": "リストを表示",
+  "downloadThisArea": "このエリアをダウンロード",
+  "water": "水",
+  "grey": "グレー",
+  "propane": "プロパン",
+  "power": "電力",
+  "filterOnRoute": "ルート上",
+  "filterFree": "無料",
+  "filterHideBlocked": "ブロックを非表示",
+  "downloadAreaTitle": "このエリアをダウンロード",
+  "downloadEstimating": "これにかかる費用を調べます。",
+  "downloadSize": "{size}について、このエリアの停留所と予測。",
+  "@downloadSize": {
+    "description": "Pre-download estimate. Deliberately no stop count: the count is only known once the download has run, and quoting the local table's count here read '0 stops' before every first download.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadNoPointSource": "このビルドにはストップ ソースが構成されていません。マップ タイルのみが保存され、予測が保存されます。",
+  "downloadKeepOpen": "この画面を開いたままにしてください。キャンセルすると、これまでに作成した内容が削除されます。",
+  "downloadStart": "ダウンロード",
+  "downloadCancel": "ダウンロードをキャンセル",
+  "downloadCancelConfirm": "Stop here? What has come down so far is removed.",
+  "downloadNeedsArea": "No area to download yet — pan the map or wait for your location.",
+  "downloadProgress": "{size} · {percent}%",
+  "@downloadProgress": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "downloadStageTiles": "マップ タイル…",
+  "downloadStagePoints": "停止…",
+  "downloadStageForecast": "予測…",
+  "downloadStageDone": "終了中…",
+  "downloadDone": "ダウンロードしました。{stops} の {size} は停止します。このエリアは信号がなくても動作します。",
+  "@downloadDone": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "stops": {
+        "type": "int"
+      }
+    }
+  },
+  "downloadFailed": "そのダウンロードは完了しませんでした。落ちたものはすべてストレージ画面に表示され、削除できます。",
+  "downloadsTitle": "ダウンロード",
+  "downloadsEmpty": "まだ何もダウンロードされていません。地図から地域をダウンロードすると、信号がなくても機能します。タイル、停留所、予測が一緒に表示されます。",
+  "onThisPhone": "この電話では",
+  "interrupted": "中断",
+  "regionCount": "{count, plural, =1{1地域} other{{count} 地域}}",
+  "@regionCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "stopCount": "{count, plural, =1{1 停留所} other{{count} 停留所}}",
+  "@stopCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "estimatedSize": "{size} 推定",
+  "@estimatedSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteRegion": "{name}",
+  "@deleteRegion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteRegionTitle": "{name} を削除しますか?",
+  "@deleteRegionTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteRegionBody": "{size} を解放します。このエリアでは、マップとそのストップがオフラインで機能しなくなります。",
+  "@deleteRegionBody": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "calibrationWithin": "サイズの見積もりは実際の {percent}% 以内です。",
+  "@calibrationWithin": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "calibrationUnder": "サイズの見積もりは {percent}% 外れています (過小評価)。",
+  "@calibrationUnder": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "calibrationOver": "サイズの見積もりは {percent}% 外れています(過大評価)。",
+  "@calibrationOver": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "accountHeading": "ACCOUNT",
+  "accountChecking": "アカウントを確認しています…",
+  "accountSignedIn": "サインインしました。ログは他のデバイスと同期しています。",
+  "accountNone": "アカウントがありません。すべてが機能し、すべてがこの携帯電話に残ります。2 台目のデバイスが必要な場合、またはこのデバイスを紛失した後に元に戻す場合にのみ、アカウントを追加します。",
+  "accountCreate": "アカウントを作成します",
+  "accountCreateDetail": "パスキー、Apple、Google、または電子メール リンク。パスワードはありません。",
+  "accountCreateUnavailable": "このバージョンではまだ利用できません。何もなくてもすべてが機能します。データはこの電話に保存されます。",
+  "accountSignOut": "サインアウト",
+  "accountSignOutDetail": "この電話にすべてのログが保存されます。",
+  "accountExport": "データをエクスポート",
+  "accountExportDetail": "このアプリが保持するすべての行が JSON として保持されます。",
+  "accountManage": "サブスクリプションを管理",
+  "accountManageDetail": "ストアを開きます。キャンセルはここではなくそこで行われます。",
+  "accountDelete": "すべて削除",
+  "accountDeleteDetail": "アカウントとすべてのローカル データ。最初にエクスポートします — これが最終です。",
+  "accountSignedInToast": "サインインしました。何も移動されませんでした。",
+  "accountOffline": "接続がありません。その間、データはここで安全に保たれており、何も変更されていません。",
+  "accountFailed": "完了しませんでした。何も変更されませんでした。",
+  "deleteAllTitle": "すべて削除しますか?",
+  "deleteAllBody": "すべてのログ、バンのプロフィール、アカウント。これを元に戻すことはできません。私たちの側で完了するまでに最大 30 日かかります。",
+  "coldTitle": "引っ越しまであと何日かかりますか?",
+  "coldBody": "ほとんどのバン居住者はそう推測します。もうすぐわかります。",
+  "coldCta": "バンをセットアップ",
+  "coldCtaHint": "3 つの質問、その後にあなたの番号",
+  "coldFootnote": "約 1 分 · アカウントなし、カードなし",
+  "onboardingContinue": "続行",
+  "onboardingBack": "戻る",
+  "onboardingReviewEyebrow": "レビュー",
+  "onboardingStepEyebrow": "ステップ {step} / {total}",
+  "@onboardingStepEyebrow": {
+    "description": "The tracked eyebrow beside the onboarding progress bar.",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingReviewSpoken": "回答を確認してください",
+  "onboardingStepSpoken": "{total} のステップ {step}",
+  "@onboardingStepSpoken": {
+    "description": "What a screen reader says for the eyebrow, unabbreviated.",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingAnnouncement": "{step}。{title}",
+  "@onboardingAnnouncement": {
+    "description": "Announced on arriving at an onboarding step, which a route swap alone leaves silent.",
+    "placeholders": {
+      "step": {
+        "type": "String",
+        "example": "Step 2 of 4"
+      },
+      "title": {
+        "type": "String",
+        "example": "Your systems"
+      }
+    }
+  },
+  "rigTitle": "どのバンですか？",
+  "rigSubtitle": "ベースとなる車両を選択してください。仕様はすでにわかっています。",
+  "rigSearchLabel": "メーカーまたはモデルでバンを検索",
+  "rigSearchHint": "検索バン",
+  "rigNoMatches": "その名前のバンはありません。以下に仕様を手動で入力します。ドア プレートに記載されている 4 つの数字は、工場出荷時のデータとして扱われます。",
+  "rigRowSemantic": "{name}、{sub}。{position}/{total}",
+  "@rigRowSemantic": {
+    "description": "One row of the rig picker. Position is spoken because the list is long and filtered.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Sprinter"
+      },
+      "sub": {
+        "type": "String",
+        "example": "Mercedes-Benz · 2018–"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "rigManualFigures": "あなたの数字 — V5C またはタイトルと照らし合わせて確認してください",
+  "rigFactoryData": "工場出荷時のデータから確認済み",
+  "rigPayloadLine": "ペイロードの {payload} · GVWR {gvwr}",
+  "@rigPayloadLine": {
+    "placeholders": {
+      "payload": {
+        "type": "String",
+        "example": "1,360 kg"
+      },
+      "gvwr": {
+        "type": "String",
+        "example": "3,500 kg"
+      }
+    }
+  },
+  "rigContinueHintDisabled": "まずバンを選択してください",
+  "rigContinueHint": "システムにアクセスします",
+  "rigFieldWheelbase": "ホイールベース(mm)",
+  "rigFieldRoof": "屋根高さ(mm)",
+  "rigFieldKerb": "車両重量 (kg)",
+  "rigFieldGvwr": "総重量(kg)",
+  "rigManualName": "私のバン",
+  "rigManualSub": "手動で入力した",
+  "rigUseTheseSpecs": "この仕様を使用してください",
+  "rigSpecsSaved": "仕様が保存されました。これ以降は工場出荷時のデータとして扱われます。",
+  "@rigSpecsSaved": {
+    "description": "Toast after the manual specs validate and save."
+  },
+  "rigErrorMissing": "{field} を入力してください。",
+  "@rigErrorMissing": {
+    "description": "A manual-spec field was left blank. {field} is one of the rigFieldName* values, lowercase mid-sentence.",
+    "placeholders": {
+      "field": {
+        "type": "String",
+        "example": "wheelbase"
+      }
+    }
+  },
+  "rigErrorRange": "{field} は {min} から {max} {unit} の間にある必要があります。",
+  "@rigErrorRange": {
+    "description": "A manual-spec value outside the plausible range for a van. Units are always mm or kg — spec-sheet figures, never converted.",
+    "placeholders": {
+      "field": {
+        "type": "String",
+        "example": "wheelbase"
+      },
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      },
+      "unit": {
+        "type": "String",
+        "example": "mm"
+      }
+    }
+  },
+  "rigErrorPayload": "GVWR は車両重量を超える必要があります。そうでない場合、ペイロードはゼロまたはマイナスになります。",
+  "rigFieldNameWheelbase": "ホイールベース",
+  "rigFieldNameRoof": "屋根の高さ",
+  "rigFieldNameKerb": "縁石重量",
+  "rigFieldNameGvwr": "GVWR",
+  "systemsTitle": "あなたのシステム",
+  "systemsSubtitle": "デフォルトは {rig} ビルドの一般的なものです。あなたに合わせて調整してください。",
+  "@systemsSubtitle": {
+    "placeholders": {
+      "rig": {
+        "type": "String",
+        "example": "Sprinter"
+      }
+    }
+  },
+  "systemsContinueHint": "誰が乗っているかに行きます",
+  "systemsUnitsLabel": "{units} 単位",
+  "@systemsUnitsLabel": {
+    "placeholders": {
+      "units": {
+        "type": "String",
+        "example": "Metric"
+      }
+    }
+  },
+  "systemsWeightTitle": "重量、すべてがいっぱい",
+  "systemsWeightValue": "{total}/{limit}",
+  "@systemsWeightValue": {
+    "placeholders": {
+      "total": {
+        "type": "String",
+        "example": "1,497 kg"
+      },
+      "limit": {
+        "type": "String",
+        "example": "1,360 kg"
+      }
+    }
+  },
+  "systemsWeightNote": "数値と一般的な換算値から推定されます。構築を妨げるものは何もありません。",
+  "systemsFreshWater": "淡水",
+  "systemsFreshWaterSemantic": "淡水容量",
+  "systemsGreyTank": "グレータンク",
+  "systemsGreyTankSemantic": "グレータンク容量",
+  "systemsGreyCassette": "カセット",
+  "systemsGreyBlack": "黒タンク",
+  "systemsGreyNone": "なし",
+  "systemsBattery": "レジャーバッテリー",
+  "systemsBatterySemantic": "レジャーバッテリー容量",
+  "systemsBatteryAh": "{ah} Ah",
+  "@systemsBatteryAh": {
+    "placeholders": {
+      "ah": {
+        "type": "String",
+        "example": "300"
+      }
+    }
+  },
+  "systemsBatteryAmpHours": "{ah}アンペア時間",
+  "@systemsBatteryAmpHours": {
+    "placeholders": {
+      "ah": {
+        "type": "String",
+        "example": "300"
+      }
+    }
+  },
+  "systemsChemLifepo4": "LiFePO₄",
+  "systemsChemAgm": "AGM",
+  "systemsChemLead": "鉛酸",
+  "systemsChemNoteLifepo4": "LiFePO₄はその約90%を提供します — {usable} ああ、使用可能です。",
+  "@systemsChemNoteLifepo4": {
+    "placeholders": {
+      "usable": {
+        "type": "String",
+        "example": "270"
+      }
+    }
+  },
+  "systemsChemNoteAgm": "AGMはその約50%を提供します — {usable} ああ、使用可能です。",
+  "@systemsChemNoteAgm": {
+    "placeholders": {
+      "usable": {
+        "type": "String",
+        "example": "150"
+      }
+    }
+  },
+  "systemsChemNoteLead": "鉛酸はあなたに提供します~50%、深いサイクルを嫌います。",
+  "systemsSolar": "太陽電池アレイ",
+  "systemsSolarSemantic": "太陽電池アレイのサイズ",
+  "systemsSolarW": "{watts} W",
+  "@systemsSolarW": {
+    "placeholders": {
+      "watts": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "systemsSolarWatts": "{watts} ワット",
+  "@systemsSolarWatts": {
+    "placeholders": {
+      "watts": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "systemsBottleCount": "{count, plural, =1{1 ボトル} other{{count} ボトル}}",
+  "@systemsBottleCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "systemsHeaterLabel": "ヒーター燃料",
+  "@systemsHeaterLabel": {
+    "description": "Caption above the diesel/propane picker inside the propane card. It sits there rather than in a card of its own because in cold weather the heater *is* most of the propane rate — the question is about how fast the bottles empty, not about the heater."
+  },
+  "systemsHeaterDiesel": "ディーゼル",
+  "systemsHeaterPropane": "プロパン",
+  "systemsHeaterNote": "ディーゼルヒーターはファンのために電力を消費しますが、ボトルに触れることはありません。",
+  "@systemsHeaterNote": {
+    "description": "States what changes and what does not, so the answer does not read as a discount on everything. The fan term stays in the power budget either way; only the propane burn moves."
+  },
+  "widgetPromptEyebrow": "YOUR NUMBER, OUTSIDE THE APP",
+  "@widgetPromptEyebrow": {
+    "description": "Shown once, after the first logged entry. The widget is the strongest retention surface the app has and nothing anywhere told users it existed."
+  },
+  "widgetPromptTitle": "Put it on your home screen.",
+  "widgetPromptIos": "ホーム画面を長押しし、「編集」、「ウィジェットの追加」の順にタップして、「Vantera」を検索します。",
+  "widgetPromptAndroid": "ホーム画面を長押しし、「ウィジェット」をタップして、Vantera を見つけます。",
+  "@widgetPromptAndroid": {
+    "description": "Instructions rather than a button on both platforms. iOS has no API to add a widget for the user at all; Android has one, but a half-supported one-tap path is worse than the same sentence on both."
+  },
+  "widgetPromptDismiss": "わかった",
+  "payoffEyebrow": "あなたの本当のレベル",
+  "@payoffEyebrow": {
+    "description": "Card shown while exactly one entry has been logged. The number it names is the seven-day plan's first day, not the hero — the hero runs from full capacity by design, so logging your levels does not move it."
+  },
+  "payoffChange": "{from} → {to}",
+  "@payoffChange": {
+    "placeholders": {
+      "from": {
+        "type": "String",
+        "example": "3d 18h"
+      },
+      "to": {
+        "type": "String",
+        "example": "1d 6h"
+      }
+    }
+  },
+  "payoffBody": "それが、満タンではなく、先ほど記録したレベルでの今日の計画です。残りはログに記録するまではまだいっぱいであるとみなされます。",
+  "@payoffBody": {
+    "description": "Says what changed and what is still assumed, in that order. The number usually goes *down* here, and that is the point — it is the app telling you that you have less than the estimate implied, which is the whole reason to log."
+  },
+  "heroDeltaYesterday": "昨日から",
+  "heroDeltaDaysAgo": "{days}日前から",
+  "@heroDeltaDaysAgo": {
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "heroDeltaGain": "+{hours}",
+  "@heroDeltaGain": {
+    "placeholders": {
+      "hours": {
+        "type": "String",
+        "example": "7h"
+      }
+    }
+  },
+  "heroDeltaLoss": "−{hours}",
+  "@heroDeltaLoss": {
+    "placeholders": {
+      "hours": {
+        "type": "String",
+        "example": "7h"
+      }
+    }
+  },
+  "heroDeltaBody": "{resource} が今日の決め手です。",
+  "@heroDeltaBody": {
+    "description": "Deliberately does not name a cause. Several inputs can move the number overnight — the forecast, an edit to the build, a sub-threshold change in the learned rate — and the app does not store enough to tell them apart. Naming the binding constraint is a fact; blaming the weather would be a guess.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Grey water"
+      }
+    }
+  },
+  "heroDeltaHint": "7日間のプランを開きます",
+  "crewTitle": "誰が乗っていますか？",
+  "crewSubtitle": "水と電力は人々と比例します。",
+  "crewSolo": "私だけ",
+  "crewDuo": "2人",
+  "crewKids": "2人+子供",
+  "crewDog": "+犬",
+  "crewDogLabel": "犬と旅行",
+  "crewContinueHint": "回答に進み、確認します",
+  "summaryTitle": "これを確認してください。",
+  "summarySubtitle": "変更するには何かをタップします。数値はこれくらいです。",
+  "summaryVan": "バン",
+  "summaryNotChosen": "選択されません",
+  "summaryGreyValue": "{size} · {type}",
+  "@summaryGreyValue": {
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "45 L"
+      },
+      "type": {
+        "type": "String",
+        "example": "cassette"
+      }
+    }
+  },
+  "summaryBattery": "バッテリー",
+  "summaryBatteryValue": "{ah} ああ · {chem}",
+  "@summaryBatteryValue": {
+    "placeholders": {
+      "ah": {
+        "type": "String",
+        "example": "300"
+      },
+      "chem": {
+        "type": "String",
+        "example": "LiFePO₄"
+      }
+    }
+  },
+  "summarySolar": "ソーラー",
+  "summaryPropaneValue": "{bottles} ×{size}",
+  "@summaryPropaneValue": {
+    "placeholders": {
+      "bottles": {
+        "type": "String",
+        "example": "2"
+      },
+      "size": {
+        "type": "String",
+        "example": "11 kg"
+      }
+    }
+  },
+  "summaryCrew": "乗組員",
+  "summaryWeightNote": "体重によって停電日数は変わりません。合法かどうかが変わります。",
+  "summaryRowSemantic": "{label}: {value}",
+  "@summaryRowSemantic": {
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Van"
+      },
+      "value": {
+        "type": "String",
+        "example": "Sprinter"
+      }
+    }
+  },
+  "summaryRowSemanticDetail": "{label}: {value}、{detail}",
+  "@summaryRowSemanticDetail": {
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Van"
+      },
+      "value": {
+        "type": "String",
+        "example": "Sprinter"
+      },
+      "detail": {
+        "type": "String",
+        "example": "Mercedes-Benz"
+      }
+    }
+  },
+  "summaryEdit": "編集",
+  "summaryGuessEyebrow": "お知らせする前に",
+  "summaryGuessQuestion": "余命は何日だと思いますか?",
+  "summaryGuessNote": "間違った答えはありません。まずはあなたの直感を知りたいだけです。",
+  "summaryGuessTwoDays": "2日",
+  "summaryGuessFourDays": "4日",
+  "summaryGuessWeek": "1週間",
+  "summaryGuessWeekOrMore": "1週間以上",
+  "summaryGuessWeekLabel": "A週",
+  "summaryGuessLongerLabel": "長い",
+  "summaryCtaDisabled": "上記の推測を選択してください",
+  "summaryCta": "番号を見せてください",
+  "summaryCompleteFailed": "保存されませんでした。もう一度お試しください。",
+  "@summaryCompleteFailed": {
+    "description": "Toast when finishing onboarding could not write the profile. Nothing is lost; the button works again."
+  },
+  "locationBackTooltip": "番号に戻る",
+  "locationPrivacy": "何もアップロードされていません。あなたの位置が携帯電話から離れることはありません。",
+  "locationOpenDeviceSettings": "デバイス設定を開く",
+  "locationOpenAppSettings": "アプリ設定を開く",
+  "locationFinding": "あなたを探しています…",
+  "locationAllow": "位置情報を許可",
+  "locationTryAgain": "もう一度お試しください",
+  "locationNotNow": "今はだめ",
+  "locationContinueWithout": "そのまま続行",
+  "locationAskTitle": "太陽光発電のためにあなたの位置情報が必要です。",
+  "locationAskBody": "太陽光発電量は緯度と季節によって大きく変化します。それがなければ、私たちはあなたの電力を推測することになります。",
+  "locationGrantedTitle": "わかりました。",
+  "locationGrantedBody": "あなたの太陽の数値は、あなたが実際にいる場所の太陽を使用するようになりました。",
+  "locationApproximateDetail": "あなたの携帯電話は、太陽モデルが必要とするおおよその位置を私たちに教えてくれました。これは、太陽モデルが必要とするすべてです - 最も近い数キロメートルまでの緯度は、予報自体よりもはるかに細かいです。",
+  "locationDeniedTitle": "問題ありません - すべてはまだ機能しています。",
+  "locationDeniedBody": "太陽は通常の状態に戻ります一年のほとんどがほぼ平年で、冬は控えめです。",
+  "locationDeniedDetail": "後で設定から位置情報をオンにできます。オンにした瞬間に数値が鮮明になります。",
+  "locationBlockedTitle": "このアプリでは位置情報がブロックされています。",
+  "locationBlockedBody": "携帯電話には許可ダイアログが再度表示されません。許可ダイアログは設定で変更する必要があります。",
+  "locationBlockedDetail": "必要に応じて、許可ダイアログなしで続行してください。太陽光発電は典型的な肩の季節の一日に戻り、他のすべては影響を受けません。",
+  "locationServiceOffTitle": "位置情報サービスはオフです。",
+  "locationServiceOffBody": "これはデバイス全体の切り替えであり、アプリの許可ではありません。オンに戻るまで、どのアプリもあなたの位置を確認できません。",
+  "locationServiceOffDetail": "必要に応じて、許可なしで続行してください。太陽光発電は、典型的な肩の季節に戻ります。",
+  "locationNoFixTitle": "修正できませんでした。",
+  "locationNoFixBody": "許可は得られましたが、現在、携帯電話の位置がありません。通常は屋内、地下、またはコールド スタートです。",
+  "locationNoFixDetail": "もう一度試すか、続行してください。次に空の見える場所でアプリを開いたときに取得します。",
+  "keepMyNumberLive": "無料トライアルを開始する",
+  "@keepMyNumberLive": {
+    "description": "Primary button to the paywall. Shared by the explain and tune screens. It fires before the store has been asked about eligibility, so a user who has already spent their trial — or a build whose products carry no introductory offer — reads an offer the till then refuses. That is a deliberate trade for the tap-through; the paywall itself never claims a trial the store has not confirmed. Walk it back to 'Keep this number live' if it ever needs to be honest at this distance."
+  },
+  "explainTitle": "算術",
+  "explainSubtitle": "私たちの仕事を紹介します。とにかく確認してください。",
+  "explainEstimates": "これらはセットアップからの推定値です。充填量を記録すると、これがあなたに特有のものになります。10 台中 6 台のバンは 5 回目の充填までに 8% 以内にあり、6 週間後には 6 台中 5 台になります。",
+  "@explainEstimates": {
+    "description": "Both numbers come from the P5 backtest. Do not round them in our favour when translating."
+  },
+  "explainWhyThisOne": "なぜこれなのか",
+  "explainBinding": "これらはそれぞれ、容量をレートで割ったものです。{binding} は最小の答えを与えるため、それが限界となります。",
+  "@explainBinding": {
+    "description": "The walkthrough when one resource clearly binds.",
+    "placeholders": {
+      "binding": {
+        "type": "String",
+        "example": "Grey water"
+      }
+    }
+  },
+  "explainCloseCall": "これらはそれぞれ、容量をレートで割ったものです。{names} はお互いのマージン内に着地するため、どちらが先に着地したかはわかりません。Logging a few fills separates them.",
+  "@explainCloseCall": {
+    "description": "The walkthrough when two or more constraints sit inside the uncertainty band.",
+    "placeholders": {
+      "names": {
+        "type": "String",
+        "example": "grey water and power"
+      }
+    }
+  },
+  "explainHeadroom": "Next is {resource} at {duration} — {days} days of headroom you are not using.",
+  "@explainHeadroom": {
+    "description": "Appended after explainBinding when there is a runner-up. days is pre-formatted by Dart, not by ICU.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "power"
+      },
+      "duration": {
+        "type": "String",
+        "example": "6d 4h"
+      },
+      "days": {
+        "type": "String",
+        "example": "2.5"
+      }
+    }
+  },
+  "explainListAnd": "{items} and {last}",
+  "@explainListAnd": {
+    "description": "Joins the last item of a list of resource names onto the rest.",
+    "placeholders": {
+      "items": {
+        "type": "String",
+        "example": "grey water, propane"
+      },
+      "last": {
+        "type": "String",
+        "example": "power"
+      }
+    }
+  },
+  "explainResourceSemantic": "{label}, {days}, {confidence}.{cap}。{rate}",
+  "@explainResourceSemantic": {
+    "description": "What a screen reader announces for one resource card.",
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Grey water"
+      },
+      "days": {
+        "type": "String",
+        "example": "≈ 3.2 days"
+      },
+      "confidence": {
+        "type": "String",
+        "example": "measured"
+      },
+      "cap": {
+        "type": "String",
+        "example": "60 L capacity"
+      },
+      "rate": {
+        "type": "String",
+        "example": "19 L / day"
+      }
+    }
+  },
+  "explainBetween": "between {low} and {high}",
+  "@explainBetween": {
+    "description": "The uncertainty band under a bounded resource.",
+    "placeholders": {
+      "low": {
+        "type": "String",
+        "example": "2.8 days"
+      },
+      "high": {
+        "type": "String",
+        "example": "3.6 days"
+      }
+    }
+  },
+  "revealYourAutonomy": "YOU CAN STAY OUT",
+  "@revealYourAutonomy": {
+    "description": "Eyebrow above the hero number when the user never guessed."
+  },
+  "revealYouSaid": "YOU SAID {guess}",
+  "@revealYouSaid": {
+    "description": "Takes the eyebrow's place when the user guessed on the summary screen. Already upper-cased by the caller.",
+    "placeholders": {
+      "guess": {
+        "type": "String",
+        "example": "A WEEK"
+      }
+    }
+  },
+  "revealHeroSemantic": "You can stay out {duration}",
+  "@revealHeroSemantic": {
+    "description": "What a screen reader announces for the reveal's hero number. Always the settled value, never a frame of the count-up.",
+    "placeholders": {
+      "duration": {
+        "type": "String",
+        "example": "3d 18h"
+      }
+    }
+  },
+  "revealGapMore": "That's {delta} more than you thought.",
+  "@revealGapMore": {
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "revealGapLess": "That's{delta} は思ったより少ないです。",
+  "@revealGapLess": {
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "revealGapAtLeastMore": "それは、思っていたより少なくとも {delta} 多いです。",
+  "@revealGapAtLeastMore": {
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "revealGapAtLeastLess": "それは、思っていたより少なくとも {delta} 少ないです。",
+  "@revealGapAtLeastLess": {
+    "description": "Four flat variants rather than one nested ICU select: the qualifier and the direction are grammatical, and a translator needs the whole sentence.",
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "horizonUntil": "{weekday} までは大丈夫です。",
+  "@horizonUntil": {
+    "description": "The reveal's payoff line: the hero duration said as a date, which is the form somebody repeats to the person in the passenger seat. Shown only when every forecast day up to that weekday is real — see autonomyHorizon. The horizonToday*/horizonTomorrow* siblings cover the near case, where a weekday would be absurd, and horizonBeyond covers the case past the forecast horizon, where naming a day at all would be inventing one.",
+    "placeholders": {
+      "weekday": {
+        "type": "String"
+      }
+    }
+  },
+  "horizonTodayMorning": "今朝は乾いています。",
+  "horizonTodayAfternoon": "今日の午後は乾いています。",
+  "horizonTodayEvening": "今晩は水がなくなりました。",
+  "@horizonTodayEvening": {
+    "description": "Part of the day, never a clock time. Each resource carries an uncertainty band, so '8 PM' would claim a precision the model does not have. Eight flat keys rather than one ICU message with two nested selects, for the same reason revealGap* is four flat keys: a translator needs the whole sentence."
+  },
+  "horizonTodayNight": "今夜は水がなくなりました。",
+  "horizonTomorrowMorning": "明日の朝は水がなくなりました。",
+  "horizonTomorrowAfternoon": "明日の午後は水がなくなりました。",
+  "horizonTomorrowEvening": "明日の夕方には水がなくなりました。",
+  "horizonTomorrowNight": "明日の夜は水がなくなりました。",
+  "horizonBeyond": "1 週間以上の外出です。予測が入ったら絞り込みます。",
+  "revealSharpenSolar": "ソーラーをシャープにします",
+  "revealSkip": "結果にスキップ",
+  "@revealSkip": {
+    "description": "Screen-reader label for the tap-anywhere skip while the reveal animation is running."
+  },
+  "revealWhatWouldFixIt": "より長くできるものは何ですか?",
+  "revealWhatWouldFixItHint": "ビルドを移動して、数字が続くのを見てください",
+  "tuneTitle": "より長くできるものは何ですか?",
+  "tuneSubtitle": "何でも移動してください。番号が続きます。",
+  "tuneDisclaimer": "ここではビルドを変更するものは何もありません。これは、あなたが持っているかもしれないバンに対する同じ算術実行です。",
+  "tuneHowWeGotThis": "これを入手した方法",
+  "tuneFreshWater": "淡水",
+  "tuneGreyWater": "灰色の水",
+  "tuneGreyTank": "灰色のタンク",
+  "tunePropaneBottles": "プロパンボトル",
+  "tuneSolar": "ソーラー",
+  "tuneBattery": "バッテリー",
+  "tuneWatts": "{value} W",
+  "@tuneWatts": {
+    "description": "A solar array size. The unit is SI and does not change, but its placement can.",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "tuneAmpHours": "{value} ああ",
+  "@tuneAmpHours": {
+    "description": "A battery bank size.",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "600"
+      }
+    }
+  },
+  "confirmedTitle": "もう参加中です。トライアルが開始されました。",
+  "confirmedTrialEndsPrefix": "トライアルは",
+  "@confirmedTrialEndsPrefix": {
+    "description": "First span of a rich-text sentence; the bold date follows it, then confirmedRemindSuffix. Keep the trailing space."
+  },
+  "confirmedRemindSuffix": "に終了します。ストアのサブスクリプション設定でいつでもキャンセルできます。",
+  "@confirmedRemindSuffix": {
+    "description": "Closes the sentence begun by confirmedTrialEndsPrefix, after the bold end date. Must not promise a reminder: the app sends no lifecycle notifications."
+  },
+  "confirmedLogFirstPrefix": "最初に行うべきことの 1 つは、現在の水位を記録することです。これにより、推定値が",
+  "@confirmedLogFirstPrefix": {
+    "description": "First span of a rich-text sentence; confirmedYour is emphasised, then confirmedNumberSuffix. Keep the trailing space."
+  },
+  "confirmedYour": "あなたの",
+  "@confirmedYour": {
+    "description": "The emphasised word in the middle of confirmedLogFirstPrefix … confirmedNumberSuffix."
+  },
+  "confirmedNumberSuffix": "数値に変わります。",
+  "@confirmedNumberSuffix": {
+    "description": "Closes the sentence begun by confirmedLogFirstPrefix. Keep the leading space."
+  },
+  "confirmedLogMyLevels": "レベルを記録",
+  "confirmedLater": "後で行います",
+  "logActionFillWater": "満水の淡水",
+  "logActionDumpGrey": "廃棄された灰色",
+  "logActionFillPropane": "補充されたプロパン",
+  "logActionShorePower": "陸上電源",
+  "logConfirmFillWater": "淡水記録されました。",
+  "logConfirmDumpGrey": "灰色のダンプが記録されました。",
+  "logConfirmFillPropane": "プロパンが記録されました。",
+  "logConfirmShorePower": "陸上電力が記録されました。",
+  "logFullHintWater": "先頭まで満たされました",
+  "logFullHintGrey": "完全に空になりました",
+  "logFullHintPropane": "ボトルが満杯",
+  "logFullHintPower": "バッテリーが満杯に戻りました",
+  "logModeFilledUp": "満タン",
+  "logModeEmptied": "空になった",
+  "logModeAdded": "追加",
+  "logModeDumped": "廃棄",
+  "logModeTankReads": "タンクの読み取り",
+  "logIt": "ログit",
+  "logStepLess": "少ない",
+  "logStepMore": "もっと",
+  "logExactTitle": "正確な金額",
+  "@logExactTitle": {
+    "description": "Title of the small dialog that lets a number off a pump be typed instead of stepped to."
+  },
+  "logExactHint": "正確な金額を入力してください",
+  "@logExactHint": {
+    "description": "Hint on the tappable amount readout that opens the exact-amount dialog."
+  },
+  "logExactRange": "{min}から{max}",
+  "@logExactRange": {
+    "description": "Validation message under the exact-amount field, shown when what was typed is not a number or is outside what the control beside it can reach. Both bounds are already formatted with their unit.",
+    "placeholders": {
+      "min": {
+        "type": "String",
+        "example": "0 L"
+      },
+      "max": {
+        "type": "String",
+        "example": "100 L"
+      }
+    }
+  },
+  "logLevelSemantic": "{action}レベル",
+  "@logLevelSemantic": {
+    "description": "Screen reader label for the tank-level slider on the log sheet.",
+    "placeholders": {
+      "action": {
+        "type": "String",
+        "example": "Filled fresh water"
+      }
+    }
+  },
+  "logPercentSemantic": "{percent}パーセント",
+  "@logPercentSemantic": {
+    "description": "Screen reader value for the tank-level slider. Spelled out, because a screen reader reads '%' as 'percent sign'.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "logAmountSemantic": "{action}、{amount}",
+  "@logAmountSemantic": {
+    "description": "Live-region label announcing the stepper's current amount.",
+    "placeholders": {
+      "action": {
+        "type": "String",
+        "example": "Filled fresh water"
+      },
+      "amount": {
+        "type": "String",
+        "example": "20 L"
+      }
+    }
+  },
+  "modelShiftEyebrow": "成熟したモデル",
+  "modelShiftLead": "実際の{noun}は",
+  "@modelShiftLead": {
+    "description": "First span of the D4 card sentence. Ends in a space: the next span is the emphasised rate.",
+    "placeholders": {
+      "noun": {
+        "type": "String",
+        "example": "water use"
+      }
+    }
+  },
+  "modelShiftRate": "{rate}/日です",
+  "@modelShiftRate": {
+    "placeholders": {
+      "rate": {
+        "type": "String",
+        "example": "9 L"
+      }
+    }
+  },
+  "modelShiftMiddle": "、私たちが想定していた{prior}ではありません。あなたの電話番号",
+  "@modelShiftMiddle": {
+    "description": "Middle span of the D4 card sentence, between the two emphasised figures.",
+    "placeholders": {
+      "prior": {
+        "type": "String",
+        "example": "12 L"
+      }
+    }
+  },
+  "modelShiftGain": "は {days} 日かかりました {direction}",
+  "@modelShiftGain": {
+    "placeholders": {
+      "days": {
+        "type": "String",
+        "example": "2"
+      },
+      "direction": {
+        "type": "String",
+        "example": "longer"
+      }
+    }
+  },
+  "modelShiftLonger": "長い",
+  "modelShiftShorter": "短い",
+  "modelShiftBody": "十分なデータがあります。推定値から実際の消費量に切り替えます。",
+  "modelShiftNounWater": "水の使用",
+  "modelShiftNounGrey": "雑排水の生産",
+  "modelShiftNounPower": "消費電力",
+  "modelShiftNounPropane": "プロパンの使用",
+  "analyticsTitle": "アプリの改善にご協力ください",
+  "analyticsBody": "デフォルトではオフ。これをオンにすると、どの画面に到達したか、およびセットアップでおおよそどのくらいの距離まで到達したかが、正確な数値ではなく帯で送信されます。あなたの位置、ログ、あなたやあなたのバンを特定するものは決してありません。いつでも再度オフにすることができます。",
+  "buildTitle": "ビルド",
+  "buildSubtitle": "何でも移動してください。番号が続きます。",
+  "buildFreshWater": "淡水",
+  "buildGreyWater": "灰色の水",
+  "buildBattery": "バッテリー",
+  "buildSolar": "ソーラー",
+  "buildAmpHours": "{value} Ah",
+  "@buildAmpHours": {
+    "description": "Battery capacity readout beside the what-if slider.",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "buildWatts": "{value} W",
+  "@buildWatts": {
+    "description": "Solar array readout beside the what-if slider.",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "600"
+      }
+    }
+  },
+  "buildCrew": "乗組員",
+  "buildCrewSolo": "ソロ",
+  "buildCrewTwo": "二人",
+  "buildCrewTwoKids": "二人+子供",
+  "buildSave": "ビルドに保存",
+  "buildDiscard": "破棄",
+  "buildShare": "セットアップを共有",
+  "shareEmpty": "私のバンがオフグリッドでどれくらい持続するかを調べています。",
+  "@shareEmpty": {
+    "description": "The share text before there is a model — no number, no claim."
+  },
+  "shareFresh": "{amount}新鮮",
+  "@shareFresh": {
+    "description": "One segment of the shared setup line, e.g. '100 L fresh'.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "100 L"
+      }
+    }
+  },
+  "shareGrey": "{amount}グレー",
+  "@shareGrey": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "45 L"
+      }
+    }
+  },
+  "shareSolar": "{watts} W ソーラー",
+  "@shareSolar": {
+    "placeholders": {
+      "watts": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "buildOfflineMaps": "オフライン マップとストレージ",
+  "buildSubscription": "サブスクリプション",
+  "buildDiagnostics": "診断",
+  "notifyHeading": "通知",
+  "notifyVanLabel": "あなたのバン",
+  "notifyVanDetail": "タンク、電力、予報 — 何かができることを変えようとしているときのみ。この電話で動作したため、電波が届かない状態で到着しました。",
+  "notifySilent": "オフ。何も通知されません。",
+  "notifyQuietHours": "{from}:00 から {until}:00 までは何も送信されず、1 週間に {cap} を超えることはありません。両方をオフにすると、何も表示されません。",
+  "@notifyQuietHours": {
+    "description": "The quiet-hours and weekly-cap promise. The hours are already zero-padded by the caller.",
+    "placeholders": {
+      "from": {
+        "type": "String",
+        "example": "21"
+      },
+      "until": {
+        "type": "String",
+        "example": "08"
+      },
+      "cap": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "notifyOngoingLabel": "番号を目立たないようにしてください",
+  "notifyOngoingDetail": "残り時間を示すサイレントで永続的な通知。音も鳴らず、週の上限にカウントされることもありません。",
+  "notifyObserveLabel": "アプリに私がどこにいるかを通知させます",
+  "notifyObserveDetail": "アプリを開くたびに 1 つの位置が修正され、運転した日を計算するために使用されます。どこにも何も送信されません。",
+  "notifyOffWhat": "Vantera の通知はオフになっています。",
+  "@notifyOffWhat": {
+    "description": "The honest state under the switches once the OS has declined or been revoked: Android drops every notification silently, so a switch that cannot work says so rather than pretending."
+  },
+  "notifyOffKnown": "オンに戻すまで何も届きません — アプリ内の他のすべては影響を受けません。",
+  "@notifyOffKnown": {
+    "description": "The still-known half of the same state, per InlineErrorCard's rule that an error states what keeps working."
+  },
+  "notifyOpenSettings": "通知設定を開きます",
+  "@notifyOpenSettings": {
+    "description": "Button on the same state line. Opens this app's notification settings (Android) or its settings page (iOS), via the plugin's own cross-platform API."
+  },
+  "whatIfWouldBe": "WOULD BE",
+  "whatIfNoChange": "移動しません — {resource} はまだ不足していますまず。",
+  "@whatIfNoChange": {
+    "description": "Shown when a slider has been moved and the total did not change, which is the model's whole thesis landing: only the binding resource can move the number. Without this the screen reads as a broken slider.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Fresh water"
+      }
+    }
+  },
+  "whatIfLimit": "{resource} が限界です · {days}",
+  "@whatIfLimit": {
+    "description": "Under the what-if number: which resource runs out first, and how long it lasts.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Fresh water"
+      },
+      "days": {
+        "type": "String",
+        "example": "3.2 days"
+      }
+    }
+  },
+  "factCost": "コスト",
+  "factAccess": "アクセス",
+  "factFitting": "フィッティング",
+  "factWaterPressure": "水圧",
+  "factOperator": "オペレーター",
+  "factHeightBarrier": "高さの壁",
+  "factNotKnown": "不明",
+  "disagreementTitle": "レポート同意しません",
+  "disagreementCount": "{count} × {verdict}",
+  "@disagreementCount": {
+    "description": "One tally in the disagreement panel, e.g. \"3 × blocked\".",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "verdict": {
+        "type": "String",
+        "example": "blocked"
+      }
+    }
+  },
+  "disagreementBodyNoConsensus": "{counts}。ここでは何も解決されていません。",
+  "@disagreementBodyNoConsensus": {
+    "description": "The disagreement body when no verdict leads at all — the variant with a verdict used to render '…the most recent report said .' around an empty string.",
+    "placeholders": {
+      "counts": {
+        "type": "String",
+        "example": "3 × working, 2 × blocked"
+      }
+    }
+  },
+  "disagreementBody": "{counts}。ここでは何も解決されていません。最新のレポートでは、{verdict}.",
+  "@disagreementBody": {
+    "description": "Body of the disagreement panel. The counts are the joined tallies from disagreementCount.",
+    "placeholders": {
+      "counts": {
+        "type": "String",
+        "example": "3 × working, 2 × blocked"
+      },
+      "verdict": {
+        "type": "String",
+        "example": "blocked"
+      }
+    }
+  },
+  "verdictWorking": "__作業中と書かれています。",
+  "verdictBlocked": "ブロックされています",
+  "verdictClosed": "永久閉鎖",
+  "verdictPriceChanged": "価格が変更されました",
+  "verdictBarrierWrong": "バリアの高さが間違っています",
+  "verdictMoved": "移動",
+  "verdictBroken": "破損",
+  "reportSheetTitle": "何か問題がありますか?",
+  "reportSheetNoteHint": "他に何かありますか?(オプション)",
+  "reportSheetTakePhoto": "写真を撮る",
+  "@reportSheetTakePhoto": {
+    "description": "Camera half of the attachment offer, replacing the single 'Add a photo' button that always launched the camera — a photo of the barrier is often already on the phone."
+  },
+  "reportSheetChoosePhoto": "ライブラリから選択",
+  "@reportSheetChoosePhoto": {
+    "description": "The other half of the same offer: attach an existing photo instead of taking one."
+  },
+  "photoDeniedTitle": "アクセスがオフになっています",
+  "@photoDeniedTitle": {
+    "description": "Dialog heading when the camera or photo-library permission has been declined or revoked. Generic on purpose: the same dialog covers both permissions."
+  },
+  "photoDeniedBody": "Vantera はレポートに写真を添付するためにアクセスする必要があります。このアプリの携帯電話の設定でオンにすることができます — 写真はこの携帯電話に残ります。",
+  "@photoDeniedBody": {
+    "description": "Body of the same dialog. States what the permission is for and repeats the privacy promise the consent line above the picker made, because a denial followed by silence reads as the app being broken."
+  },
+  "reportSheetPhotoAttached": "写真が添付されました · 削除",
+  "reportSheetSubmit": "レポートを送信",
+  "reportSheetPhotoRejected": "写真は使用できません: {reason}",
+  "@reportSheetPhotoRejected": {
+    "placeholders": {
+      "reason": {
+        "type": "String",
+        "example": "too large"
+      }
+    }
+  },
+  "reportSheetThanks": "報告されました — ありがとうございます",
+  "reportSheetRateLimited": "これはたくさんの報告です。しばらくしてからもう一度お試しください。",
+  "detailOwnPhotoNote": "あなたの写真。この電話に保存されており、共有されません。",
+  "detailPhotoMissing": "Your photo for this stop is no longer on this phone. Take a new one below to attach it again.",
+  "directions": "道順",
+  "details": "詳細",
+  "detailConfirm": "確認",
+  "detailConfirmed": "確認済み",
+  "detailReportProblem": "問題を報告",
+  "detailConfirmThanks": "確認済み — ありがとうございます",
+  "detailConfirmFailed": "保存されませんでした。もう一度お試しください。",
+  "detailLoadFailedTitle": "このストップを読み込めませんでした",
+  "detailLoadFailedBody": "読み取りに失敗しました — ストップはまだこの電話上にある可能性があります。戻ってもう一度お試しください。",
+  "detailConfirmRateLimited": "これは多くの確認事項です。しばらくしてからもう一度お試しください。",
+  "noMapsApp": "地図アプリなし — {coordinate}",
+  "@noMapsApp": {
+    "placeholders": {
+      "coordinate": {
+        "type": "String",
+        "example": "48.8584, 2.2945"
+      }
+    }
+  },
+  "noMapsAppCopied": "地図アプリなし — {coordinate} コピーされました",
+  "@noMapsAppCopied": {
+    "placeholders": {
+      "coordinate": {
+        "type": "String",
+        "example": "48.8584, 2.2945"
+      }
+    }
+  },
+  "detailAttribution": "データ © OpenStreetMap 貢献者、ODbL。コミュニティ レポートは、ここに立った人々からのものです。",
+  "detailMissingTitle": "停留所はダウンロードされていません",
+  "detailMissingBody": "この停留所は、この電話のどの地域にもありません。該当する地域をダウンロードすると、信号なしでここに表示されます。",
+  "nearestWater": "最寄りの淡水",
+  "nearestGrey": "最寄りのグレーダンプ",
+  "nearestPropane": "最寄りのプロパン",
+  "nearestHookup": "最寄りのフックアップ",
+  "nearestNoLocation": "現在地を追加して近くの停留所を表示",
+  "nearestNoStops": "このエリアにはまだ停留所がキャッシュされていません",
+  "nearestBest": "{name} ·{minutes}分迂回",
+  "@nearestBest": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Aire de Périgueux"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "listEmptyNoLocationTitle": "位置情報がまだありません",
+  "listEmptyNoLocationBody": "ストップはルートからどれだけ離れているかによってランク付けされるため、現在地を知る必要があります。",
+  "listEmptyNoTilesTitle": "このビルドにはマップがありません",
+  "listEmptyNoTilesBody": "このビルドにはタイル ソースが構成されていないため、ストップはリスト表示できますが、描画できません。ランキングはまだ機能しています。",
+  "listEmptyNoDataTitle": "ここには何もダウンロードされていません",
+  "listSemanticDetour": "{minutes} 分の迂回路",
+  "@listSemanticDetour": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "listSemanticEstimated": "推定",
+  "listSemanticKilometres": "{km} キロメートル離れた",
+  "@listSemanticKilometres": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "listSemanticDistance": "{distance} 離れた",
+  "@listSemanticDistance": {
+    "description": "Spoken distance for a list row. The placeholder carries the value already formatted in the user's units, so the words stay unit-free.",
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "listSemanticBlocked": "ブロック報告",
+  "minutesShort": "{minutes} 分",
+  "@minutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "kilometresShort": "{km}km",
+  "@kilometresShort": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "kilometresApprox": "~{km} km",
+  "@kilometresApprox": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "freshnessBlocked": "ブロックされたことを報告 {ago}",
+  "@freshnessBlocked": {
+    "placeholders": {
+      "ago": {
+        "type": "String",
+        "example": "3 days ago"
+      }
+    }
+  },
+  "freshnessVans": "{count, plural, =1{1 台のバンで確認 · {ago}} other{{count} 台のバンで確認 · 最後 {ago}}}",
+  "@freshnessVans": {
+    "description": "Total confirmations plus how recent the last one is. Deliberately not 'this week': the data is a lifetime count and a last-confirmed date, so a weekly claim was unverifiable and routinely false.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "ago": {
+        "type": "String",
+        "example": "3 days ago"
+      }
+    }
+  },
+  "freshnessConfirmed": "最後に確認{ago}",
+  "@freshnessConfirmed": {
+    "placeholders": {
+      "ago": {
+        "type": "String",
+        "example": "3 days ago"
+      }
+    }
+  },
+  "agoMonths": "{count} か月前",
+  "@agoMonths": {
+    "description": "Deliberately not pluralised: the branch that produces it only runs at 60 days and above, so the count is never 1.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoWeeks": "{count} 週間前",
+  "@agoWeeks": {
+    "description": "Deliberately not pluralised: the branch that produces it only runs at 14 days and above, so the count is never 1.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoDays": "{count, plural, =1{1 日前} other{{count} 日前}}",
+  "@agoDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoHours": "{count} 時間前",
+  "@agoHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoJustNow": "今",
+  "cardDetour": "{minutes} 分迂回",
+  "@cardDetour": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "cardDetourEstimated": "~{minutes} 分迂回、推定",
+  "@cardDetourEstimated": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "chipPotableWater": "飲料水",
+  "chipBlack": "黒",
+  "chipLpg": "LPG",
+  "chipShorePower": "陸上電力",
+  "chipHeightLimit": "{height}制限",
+  "@chipHeightLimit": {
+    "description": "The height arrives already formatted in the user's units by Formats.height, e.g. \"2.1 m\" or \"6′10″ (2.1 m)\".",
+    "placeholders": {
+      "height": {
+        "type": "String",
+        "example": "2.1 m"
+      }
+    }
+  },
+  "chipHeightUnknown": "身長不明",
+  "back": "戻る",
+  "forecastTitle": "次の7日間",
+  "forecastPlanEyebrow": "計画",
+  "forecastEmpty": "計画はまだ作成できません — 1、2レベルを記録してから戻ってください。",
+  "@forecastEmpty": {
+    "description": "Shown when the simulation has no days to plan. Modest, not alarming: nothing is broken."
+  },
+  "forecastLive": "ライブ予測.",
+  "forecastLiveKnown": "更新{age}.",
+  "@forecastLiveKnown": {
+    "placeholders": {
+      "age": {
+        "type": "String",
+        "example": "2 hours ago"
+      }
+    }
+  },
+  "forecastCached": "キャッシュされた予測.",
+  "forecastCachedKnown": "最終更新{age} — それ以来接続がありません。",
+  "@forecastCachedKnown": {
+    "placeholders": {
+      "age": {
+        "type": "String",
+        "example": "2 hours ago"
+      }
+    }
+  },
+  "forecastClimatology": "今週の一部の天気予報はありません。",
+  "forecastClimatologyKnown": "現在地の季節平均を使用しています。",
+  "today": "今日",
+  "tomorrow": "明日",
+  "forecastDaySemantic": "{when}、制限付き{limitedBy}、残り{remaining}、{weather}",
+  "@forecastDaySemantic": {
+    "description": "What a screen reader announces for one row of the seven-day plan.",
+    "placeholders": {
+      "when": {
+        "type": "String",
+        "example": "Today"
+      },
+      "limitedBy": {
+        "type": "String",
+        "example": "fresh water"
+      },
+      "remaining": {
+        "type": "String",
+        "example": "3d 18h"
+      },
+      "weather": {
+        "type": "String",
+        "example": "4.2 sun-h · 12 °C · forecast"
+      }
+    }
+  },
+  "forecastBand": "{low}–{high}",
+  "@forecastBand": {
+    "description": "The confidence band under a day's figure. En dash, not a hyphen.",
+    "placeholders": {
+      "low": {
+        "type": "String",
+        "example": "2d"
+      },
+      "high": {
+        "type": "String",
+        "example": "4d"
+      }
+    }
+  },
+  "forecastActions": "{actions}.",
+  "@forecastActions": {
+    "description": "The stops the simulation forced on a day, already joined and capitalised.",
+    "placeholders": {
+      "actions": {
+        "type": "String",
+        "example": "Fill water, dump grey"
+      }
+    }
+  },
+  "weatherTypicalSun": "典型的な太陽",
+  "weatherSunHours": "{value}sun-h",
+  "@weatherSunHours": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "4.2"
+      }
+    }
+  },
+  "weatherCelsius": "{value} °C",
+  "@weatherCelsius": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "12"
+      }
+    }
+  },
+  "rungForecast": "予測",
+  "rungCached": "キャッシュ",
+  "rungSeasonal": "季節",
+  "rungNoData": "データなし",
+  "spokenFreshWater": "淡水",
+  "spokenGreyWater": "雑水",
+  "spokenPower": "電力",
+  "spokenPropane": "プロパン",
+  "spokenBattery": "この日はバッテリー",
+  "whyRunsOutFirst": "{resource} が最初に切れます。",
+  "@whyRunsOutFirst": {
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Fresh water"
+      }
+    }
+  },
+  "whyRange": "このままでは {low} と {high} の間 — {basis}.",
+  "@whyRange": {
+    "placeholders": {
+      "low": {
+        "type": "String",
+        "example": "2d"
+      },
+      "high": {
+        "type": "String",
+        "example": "4d"
+      },
+      "basis": {
+        "type": "String",
+        "example": "day 3 of the forecast"
+      }
+    }
+  },
+  "whyBasisToday": "今日の天気が最もよく知られています",
+  "whyBasisDay": "予報の{day}日",
+  "@whyBasisDay": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "caveatAssumingFull": "タンクが満タンであると仮定すると、{resources}にはまだ何も記録されていません。レベルをログに記録すると、この計画は仮定ではなく測定値になります。",
+  "@caveatAssumingFull": {
+    "placeholders": {
+      "resources": {
+        "type": "String",
+        "example": "fresh water and propane"
+      }
+    }
+  },
+  "caveatList": "{items} および {last}",
+  "@caveatList": {
+    "description": "Joins the last item of a list onto the comma-separated rest.",
+    "placeholders": {
+      "items": {
+        "type": "String",
+        "example": "fresh water, grey water"
+      },
+      "last": {
+        "type": "String",
+        "example": "propane"
+      }
+    }
+  },
+  "diagnosticsTitle": "診断",
+  "clockSkewWhat": "携帯電話の時計が移動しました。",
+  "clockSkewKnown": "ログの一部は将来 {duration} の日付になっているため、それに追いつくまでアプリ内の時刻が間違っている可能性があります。レベルと合計は影響を受けません。",
+  "@clockSkewKnown": {
+    "placeholders": {
+      "duration": {
+        "type": "String",
+        "example": "2 days"
+      }
+    }
+  },
+  "durationDays": "{count} 日",
+  "@durationDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "durationHours": "{count} 時間",
+  "@durationHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "diagnosticsRecentErrors": "最近のエラー",
+  "diagnosticsNoErrors": "このセッションでは何も問題は発生していません。",
+  "diagnosticsBreadcrumbs": "BREADCRUMBS",
+  "diagnosticsNoBreadcrumbs": "まだ何も記録されていません。",
+  "diagnosticsExport": "エクスポートのサポートBundle",
+  "diagnosticsExportHint": "レポート ファイルを含む共有シートを開きます。位置データが含まれていません。",
+  "diagnosticsExportNoDb": "エクスポートするものはありません — この起動時にデータベースを開けませんでした。",
+  "diagnosticsExportFailed": "バンドルを構築できませんでした。もう一度お試しください。",
+  "diagnosticsBundleNote": "このバンドルには、数、バージョン、エラー メッセージがリストされています。これには、あなたの位置、ログの内容、または電子メールが含まれることはありません。",
+  "recent": "RECENT",
+  "last14Days": "過去 14 日間",
+  "yourLog": "あなたのログ",
+  "worksOffline": "オフラインで動作します · 後で同期します",
+  "opensAmountEntry": "金額エントリを開きます",
+  "filterAll": "すべて",
+  "filterFresh": "新鮮",
+  "logEmptyFilteredTitle": "ここにはまだ何もありません",
+  "logEmptyTitle": "エントリはまだありません",
+  "logEmptyFilteredBody": "このリソースについては何も記録されていません。他のリソースにはエントリがある場合があります。",
+  "logEmptyBody": "この数値は、セットアップからフィルまたはダンプを記録するまでの推定値です。最初の 1 つは、モデルに最も多くのことを教えるものです。",
+  "logLoadFailedWhat": "ログを読み込むことができませんでした。",
+  "logLoadFailedKnown": "エントリはまだこの電話に保存されています — アプリを再起動して、もう一度試してください。",
+  "logReads": "reads {amount}",
+  "@logReads": {
+    "description": "An absolute tank reading in the history list, as opposed to a +/- delta.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "60 L"
+      }
+    }
+  },
+  "logWaitingToSync": "同期を待っています",
+  "@logWaitingToSync": {
+    "description": "Spoken part of a history row's label when the entry has not synced yet. The visual is a bare dot, so this is the only place the state is said."
+  },
+  "logRowFresh": "淡水",
+  "logRowGrey": "グレー水",
+  "logRowPropane": "プロパン",
+  "logRowPower": "電源",
+  "undoFailed": "そのエントリを復元できませんでした。",
+  "recentUnavailable": "最近のエントリをロードできませんでした。これらはまだこの電話に保存されています。",
+  "resourceNoEntries": "このリソースにはまだエントリがありません。",
+  "resourceMissingTitle": "適合していません",
+  "@resourceMissingTitle": {
+    "description": "Empty state of the resource detail screen when the van profile has no such system — a grey tank set to 'None' still produces a model entry, and rendering it offered a dump action against capacity zero."
+  },
+  "resourceMissingBody": "このバンには {resource} システムがセットアップされていないため、ここで測定できるものはありません。",
+  "@resourceMissingBody": {
+    "description": "Body of the same state. {resource} is the resource in words ('grey water'), lowercase mid-sentence via resourceWord."
+  },
+  "percentAccurate": "{percent}% の精度",
+  "@percentAccurate": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "modelAccurateSemantic": "モデルの精度は{percent}パーセントです",
+  "@modelAccurateSemantic": {
+    "description": "Spoken version of percentAccurate. Words rather than the % sign, which some screen readers skip.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "vsEstimate": "{delta}% 対推定",
+  "@vsEstimate": {
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "+12"
+      }
+    }
+  },
+  "chartCaptionMeasured": "バーはあなたが使ったものです。破線は私たちが推定したものです。",
+  "chartCaptionEstimated": "このウィンドウにはまだ何も記録されていません。点線はセットアップの推定値です。",
+  "confidenceEstimated": "設定から推定",
+  "confidenceLearning": "ログから学ぶ",
+  "confidenceMeasured": "ログから測定",
+  "unitSpokenLitres": "リットル",
+  "unitSpokenGallons": "ガロン",
+  "unitSpokenKilograms": "キログラム",
+  "unitSpokenPounds": "ポンド",
+  "unitSpokenWattHours": "ワット時",
+  "breakdownShowers": "シャワー",
+  "breakdownDishes": "食器",
+  "breakdownDrinkingCooking": "飲むこと＋料理すること",
+  "breakdownHygiene": "衛生",
+  "breakdownDog": "犬",
+  "breakdownShowerDishesHygiene": "シャワー + 食器 + 衛生",
+  "breakdownCaptured": "キャプチャ",
+  "breakdownGenerated": "生成",
+  "breakdownLoad": "ロード",
+  "breakdownSolar": "ソーラー",
+  "breakdownAlternator": "オルタネーター",
+  "breakdownFridge": "冷蔵庫",
+  "breakdownDevices": "デバイス",
+  "breakdownWaterPump": "ウォーターポンプ",
+  "breakdownHeaterFan": "ヒーターファン",
+  "breakdownInverterIdle": "インバーターidle",
+  "breakdownParasitic": "parasitic",
+  "breakdownCooking": "cooking",
+  "breakdownHeating": "heating",
+  "downloadsLoadFailedWhat": "ダウンロードをリストに表示できませんでした。",
+  "downloadsLoadFailedKnown": "マップ自体はまだこの電話にあります。",
+  "deleteRegionFailed": "そのダウンロードを削除できませんでした。この電話にはまだ残っています。",
+  "nearestUnavailable": "近くの停留所を確認できませんでした",
+  "stopsLoadFailed": "停留所を読み込めませんでした。ダウンロードはまだこの携帯電話にあります。",
+  "reportSheetFailed": "レポートを送信できませんでした。メモと写真はまだここにあります。もう一度お試しください。",
+  "reportSheetPhotoFailed": "写真を添付できませんでした。",
+  "verdictOther": "変更",
+  "photoConsent": "写真はこの携帯電話にのみ保存されます。位置情報とカメラ情報は写真が保存される前に削除され、アップロードされたり他の人に表示されたりすることはありません。",
+  "@photoConsent": {
+    "description": "Shown before the photo picker opens. Must stay in sync with the NSCameraUsageDescription / NSPhotoLibraryUsageDescription copy in ios/Runner/Info.plist — a system dialog that contradicts this primer is what makes people tap Don't Allow."
+  },
+  "dwellPromptArrived": "落ち着きました。タンクの簡単なチェックにより、今後数日間の正確性が向上しました。",
+  "dwellPromptDeparted": "再び移動中。駐車中に使用した内容が、私たちに教えていただける中で最も役立つ情報です。",
+  "dwellPromptLogLevels": "ログ レベル",
+  "dwellPromptLogFillDump": "フィルまたはダンプをログに記録",
+  "dwellPromptNotNow": "今は不要",
+  "dwellPromptStopAsking": "質問をやめてください",
+  "dwellStopTitle": "これらのチェックインを停止しますか?",
+  "dwellStopBody": "アプリは、駐車したことを認識しなくなり、再度ログを記録することを提案しなくなります。[ビルド] タブの通知設定からいつでもオンに戻すことができます。",
+  "dwellStopCancel": "そのままにしておきます",
+  "dwellStopDone": "チェックインはオフになっています。[ビルド] タブでいつでもオンに戻すことができます。",
+  "dwellStopFailed": "保存できませんでした。チェックインはまだ続いています。",
+  "verdictCloseCall": "{list} は一緒になくなります。",
+  "@verdictCloseCall": {
+    "description": "The verdict headline when two or more resources are inside the uncertainty band. {list} is already sentence-cased by the caller.",
+    "placeholders": {
+      "list": {
+        "type": "String",
+        "example": "Grey water and power"
+      }
+    }
+  },
+  "verdictCloseCallDetail": "これらはこの推定値の範囲内です — いくつかの充填を記録すると、それらを区別できます。",
+  "verdictGrey": "灰色の水が最初になくなります。",
+  "verdictWater": "真水が最初になくなります。",
+  "verdictPower": "電力が最初になくなります。",
+  "verdictPropane": "プロパンがなくなりますまず。",
+  "verdictNotPower": "電源ではありません。ほとんどの人はこれを誤解します。",
+  "@verdictNotPower": {
+    "description": "Second line under the grey and fresh-water verdicts. The product thesis in one sentence."
+  },
+  "verdictPowerHeadroom": "灰色のタンクには、使用していない{days}日分の余裕があります。",
+  "@verdictPowerHeadroom": {
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "example": "4"
+      }
+    }
+  },
+  "verdictPowerNoHeadroom": "他に妨げるものはありません。",
+  "@verdictPowerNoHeadroom": {
+    "description": "Replaces verdictPowerHeadroom when grey or power is unbounded, so there is no headroom figure to quote."
+  },
+  "verdictPropaneDetail": "水ではありません。タンクはボトルよりも長持ちします。",
+  "stripNow": "現在",
+  "@stripNow": {
+    "description": "Visible label on the outlook strip’s first column."
+  },
+  "stripDaySemantic": "{when}、{resource}",
+  "@stripDaySemantic": {
+    "description": "What a screen reader announces for one column of the outlook strip.",
+    "placeholders": {
+      "when": {
+        "type": "String",
+        "example": "Today"
+      },
+      "resource": {
+        "type": "String",
+        "example": "fresh water"
+      }
+    }
+  },
+  "stripFlipTail": "によって制限されています。代わりに、{resource} が制限になります。",
+  "@stripFlipTail": {
+    "description": "The outlook strip’s flip sentence, after the bolded weekday. Leading punctuation is deliberate.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Power"
+      }
+    }
+  },
+  "stripFlipTailBecause": "— {because}。代わりに、{resource} が制限になります。",
+  "@stripFlipTailBecause": {
+    "description": "stripFlipTail with the model’s reason for the flip.",
+    "placeholders": {
+      "because": {
+        "type": "String",
+        "example": "cloud cover drops solar to 40%"
+      },
+      "resource": {
+        "type": "String",
+        "example": "Power"
+      }
+    }
+  },
+  "tabHome": "HOME",
+  "tabLog": "LOG",
+  "tabMap": "MAP",
+  "tabBuild": "BUILD",
+  "pillOnline": "ONLINE",
+  "pillOffline": "OFFLINE",
+  "listEmptyFilteredTitle": "フィルターに一致するストップはありません",
+  "listEmptyFilteredBody": "{count, plural, =1{この付近で 1 ストップがダウンロードされていますが、フィルターは非表示になります} other{{count} 個のストップがここにダウンロードされていますが、フィルターによりすべてが非表示になります。}}",
+  "@listEmptyFilteredBody": {
+    "description": "Distinct from listEmptyNoData: telling someone to download a region they already downloaded is advice that cannot work.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "listClearFilters": "フィルターをクリア",
+  "mapRecentre": "私のバンの中心",
+  "gateDiagnostics": "診断とサポート",
+  "resourceLogCta": "ログ {resource}",
+  "@resourceLogCta": {
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "fresh water"
+      }
+    }
+  },
+  "logActionDumpBlack": "黒でダンプ",
+  "logConfirmDumpBlack": "黒いダンプが記録されました。",
+  "logFullHintBlack": "完全に空になりました",
+  "logRowBlack": "黒い水",
+  "logWhenEyebrow": "いつ",
+  "logWhenNow": "今",
+  "logWhenHint": "これが起こった時期を変更してください",
+  "logWhenFuture": "過去の時刻を選択してください — エントリは今より遅く発生することはできません。",
+  "logWhenSemantic": "発生{when}",
+  "@logWhenSemantic": {
+    "placeholders": {
+      "when": {
+        "type": "String",
+        "example": "Just now"
+      }
+    }
+  },
+  "recoveryVaultTitle": "開始fresh",
+  "@recoveryVaultTitle": {},
+  "recoveryVaultBody": "このデバイスは以前のデータベースのロックを解除できなかったため、新しいデータベースが開始されました。何も削除されませんでした。古いファイルは vantera.sqlite.orphaned としてアプリのストレージ内に保存されており、サポートはそれを回復する方法について相談できます。",
+  "provenanceManual": "you logged this",
+  "@provenanceManual": {
+    "description": "Provenance label for a log row the user entered by hand. Surfaced in observation details."
+  },
+  "provenanceInferred": "inferred by the app",
+  "@provenanceInferred": {
+    "description": "Provenance label for a log row the app inferred between two absolute readings."
+  },
+  "provenanceSensor": "read from a sensor",
+  "@provenanceSensor": {
+    "description": "Provenance label for a log row read from a sensor."
+  },
+  "trialExpiredTitle": "Your trial has ended",
+  "trialExpiredBody": "See plans to keep your number live.",
+  "storePurchaseSucceededButNotSaved": "Purchase succeeded but wasn't saved. Restore to finish.",
+  "periodWeek": "week",
+  "periodLifetime": "lifetime",
+  "shareBattery": "{capacity} battery",
+  "batteryChemName": "{chem}",
+  "explainListSeparator": "、",
+  "mapSemantic": "Map of nearby stops. The stop list beside the map has the same stops as text."
+}

@@ -1,0 +1,2459 @@
+{
+  "@@locale": "zh",
+  "appTitle": "Vantera",
+  "@appTitle": {
+    "description": "The product name, as shown in the task switcher."
+  },
+  "autonomyEyebrow": "离网时长",
+  "@autonomyEyebrow": {
+    "description": "Small tracked label above the hero number on the dashboard. Deliberately not 'AUTONOMY': that is RV-trade jargon the app never defines, and the eyebrow's whole job is to say what the number underneath it counts."
+  },
+  "lastUpdated": "paused·上次更新{date}",
+  "@lastUpdated": {
+    "description": "Shown on the home gate card, under the blurred hero. The date is when the model last had real evidence, never today. Leads with 'paused' because 'last updated 9 Aug' on its own reads as a stale app rather than a withheld feature.",
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "9 Aug"
+      }
+    }
+  },
+  "notUpdating": "已暂停",
+  "@notUpdating": {
+    "description": "Replaces lastUpdated when nothing has ever been logged, so there is no date to name."
+  },
+  "logCtaEmpty": "尚未记录任何内容。直到您记录填充为止的估计。",
+  "logCount": "{count, plural, =1{已记录 1 个条目·提高模型精度} other{{count} 个已记录条目·提高模型精度}}",
+  "@logCount": {
+    "description": "Under the log button on the dashboard.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "logAFillOrDump": "记录填充或转储",
+  "sevenDayPlan": "七天计划",
+  "sevenDayPlanHint": "打开完整计划",
+  "solarUnavailable": "太阳能预报不可用.",
+  "solarUnavailableKnown": "使用您设置的典型产量.",
+  "syncedNoForecast": "已同步。太阳能预报仍然不可用。",
+  "failureOffline": "{feature} 无法离线使用。",
+  "@failureOffline": {
+    "description": "The 'what broke' sentence for an offline failure. {feature} is what the user was looking at, e.g. 'Solar forecast'. See failureWhat in l10n_bridges.dart.",
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "failureStorageFull": "您的手机空间不足，因此无法保存 {feature}。",
+  "@failureStorageFull": {
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "your log"
+      }
+    }
+  },
+  "failureClockSkew": "您手机的时钟已更改，因此 {feature} 已重新计算。",
+  "@failureClockSkew": {
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "your autonomy"
+      }
+    }
+  },
+  "failurePermissionRevoked": "{feature} 需要已关闭的权限。",
+  "@failurePermissionRevoked": {
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "failureDatabaseCorrupt": "{feature} couldn't be opened — restart the app, and contact support if it happens again.",
+  "@failureDatabaseCorrupt": {
+    "description": "The 'what broke' sentence when the database cannot be opened. Retrying cannot help, so render sites must pass onRetry:null.",
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "failureMigrationFailed": "{feature} couldn't be updated — restart the app, and contact support if it happens again.",
+  "@failureMigrationFailed": {
+    "description": "The 'what broke' sentence when a schema migration failed. Retrying cannot help, so render sites must pass onRetry:null.",
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "failureUnavailable": "{feature}不可用.",
+  "@failureUnavailable": {
+    "description": "The fallback 'what broke' sentence for every other failure kind.",
+    "placeholders": {
+      "feature": {
+        "type": "String",
+        "example": "Solar forecast"
+      }
+    }
+  },
+  "retry": "重试",
+  "online": "在线",
+  "offlineWith": "离线。{detail}",
+  "@offlineWith": {
+    "placeholders": {
+      "detail": {
+        "type": "String",
+        "example": "ALL SYNCED"
+      }
+    }
+  },
+  "allSynced": "全部已同步",
+  "toSync": "{count} 至同步",
+  "@toSync": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallSetUp": "{rig} — 设置",
+  "@paywallSetUp": {
+    "placeholders": {
+      "rig": {
+        "type": "String",
+        "example": "Sprinter"
+      }
+    }
+  },
+  "paywallWelcomeBack": "{count, plural, =1{欢迎回来 — 您的 1 条日志和您的模型位于您离开的位置。} other{欢迎回来 — 您的 {count} 日志和您的模型位于您离开的位置他们。}}",
+  "@paywallWelcomeBack": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paywallHeadline": "你今天在{duration}。",
+  "@paywallHeadline": {
+    "description": "The '— today' is the whole argument for a subscription in two words: the number is a reading, not a fact about the van. paywallPromise directly beneath says what moves it.",
+    "placeholders": {
+      "duration": {
+        "type": "String",
+        "example": "3d 18h"
+      }
+    }
+  },
+  "paywallPromise": "它随着天气和你记录的每次填充而变化。Vantera 保持了正确的做法，并在耗尽之前指定了停止位置。",
+  "@paywallPromise": {
+    "description": "The one line on this screen that says what is actually for sale, above the price rather than below it. Everything above it is the user's own number; everything below it is the offer. Every clause is a thing the app does on a screen the user can reach — no outcome claims, no statistics."
+  },
+  "gateEyebrow": "仅限订阅者",
+  "gateUnlock": "See plans →",
+  "gateKeepsYourData": "新订阅者免费试用。随时取消——无论哪种方式，你的日志都会保留在这部手机上。",
+  "gateLogTitle": "这就是你的号码。",
+  "@gateLogTitle": {
+    "description": "ProGate copy. Each gate names the thing being withheld in the user's terms — never 'premium feature' — and never implies anything was taken away, because nothing was."
+  },
+  "gateLogBody": "你记录的每次填充和倾倒都会教会这辆货车的模型——你的淋浴、你的冰箱。如果没有它们，我们将使用其他人的平均值。",
+  "gateMapTitle": "水、垃圾场和丙烷，在您已经行驶的道路上。",
+  "gateMapBody": "根据您的货车实际行驶的站点进行过滤，并按绕道排名，保存到手机中 - 因此地图在没有信号的山谷中仍然可以使用。",
+  "gateBuildTitle": "在花钱之前更换货车。",
+  "gateBuildBody": "移动油箱、电池或阵列并观察日子答案——与你的实时数字相同的算术。在这里比在研讨会上更便宜。",
+  "gateForecastTitle": "知道你用完的那一天。提前.",
+  "gateForecastBody": "七天的阳光、天气和你自己的使用情况，逐小时模拟。它列出了日子、用完的东西以及首先要停的地方。",
+  "gateHomeTitle": "你的电话号码，实时。",
+  "@gateHomeTitle": {
+    "description": "Home is gated too since ADR 0024, but ProGate renders the real dashboard blurred underneath — so this copy points at what is behind it rather than describing a feature in the abstract."
+  },
+  "gateHomeBody": "那是你的货车背后的模糊——你的坦克，你的电池，你所在的天气，每天都会重新计算。这是真实的；它只是还没有运行。",
+  "gateResourceTitle": "一辆坦克的整个故事。",
+  "gateResourceBody": "它包含什么，您实际使用什么，我们有多确定，以及您记录的每个填充的趋势。",
+  "gateServiceTitle": "关于此站点的所有信息。",
+  "gateServiceBody": "它需要什么，花费多少钱，当有人最后发现它工作时，以及它与您的路线到底有多远。",
+  "gateRegionsTitle": "在没有信号的地方绘制地图。",
+  "gateRegionsBody": "下载一个区域 - 平铺，停靠点和预报 - 每个屏幕都保持工作在渡轮上和轨道的远端。您选择存储的内容，然后查看其费用。",
+  "gateMyData": "导出或删除我的数据",
+  "@gateMyData": {
+    "description": "The way out of a gate that is not a purchase. Export and erasure are a right, not a feature: this is the only entrance to them a locked user can reach, because the other one is on the gated build tab. Never remove it, never bury it."
+  },
+  "accountTitle": "您的数据",
+  "paywallClose": "关闭",
+  "paywallCloseHint": "取消报价。该应用程序不再为您解决问题；没有删除任何内容，您仍然可以导出所有内容。",
+  "guessGapTitle": "您被 {delta} 淘汰了。",
+  "@guessGapTitle": {
+    "description": "Paywall panel heading. The gap between what the user guessed on the summary screen, before seeing anything, and what the model actually returned. Absent when they guessed within half a day — someone who called it must not be told they cannot be trusted to.",
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "guessGap": "您猜对了 {guess}。您现在在 {actual}。每次您记录填充时，这个差距都会缩小。",
+  "@guessGap": {
+    "description": "Body of the same panel. Quotes the user's own prediction back, then the derived number, then the one thing that narrows the difference. Deliberately not smug: the gap is the product's reason to exist, not the user's mistake.",
+    "placeholders": {
+      "guess": {
+        "type": "String",
+        "example": "a week"
+      },
+      "actual": {
+        "type": "String",
+        "example": "3d 18h"
+      }
+    }
+  },
+  "tuneDiscoveryTitle": "您自己解决了这个问题。",
+  "tuneDiscovery": "{control}在{value}带您到{duration}.",
+  "@tuneDiscovery": {
+    "description": "The one line on the paywall that is a fact rather than a promise: the what-if the user left on the previous screen, recomputed by the same function as the hero number. Absent when they moved nothing.",
+    "placeholders": {
+      "control": {
+        "type": "String",
+        "example": "Battery"
+      },
+      "value": {
+        "type": "String",
+        "example": "600 Ah"
+      },
+      "duration": {
+        "type": "String",
+        "example": "6d 4h"
+      }
+    }
+  },
+  "variantPersonal": "这是您的货车号码，而不是经验法则。",
+  "variantLoss": "如果没有订阅，它只是一个屏幕截图 - 在您停止的那天冻结。无论哪种方式，您的日志都属于您。",
+  "variantSocial": "每次您记录填充时，它都会变得更加清晰。我们的平均值永远不会。",
+  "@variantSocial": {
+    "description": "The D3 arm. It used to read 'Vans like yours plan a week ahead with this' — social proof with no user count behind it, on an app that has never shipped, which is misleading content under both stores' guidelines and an FTC endorsement problem in the US. Same job, same slot, but a claim about the model rather than about a crowd, and one the conditioning backtests in packages/vantera_domain/test can actually stand behind. Put a crowd claim back only when there is a real number for it."
+  },
+  "calibrationFills": "{count, plural, =1{再填充一次，您的 {resource} 费率可以测量，而不是估计} other{{count} 更多填充，您的 {resource} 费率可以测量，而不是估计}}",
+  "@calibrationFills": {
+    "description": "Makes the calibration visible while it happens — the rings already go dashed-to-solid and the band already narrows, but nothing said so. 'CAN BE', never 'WILL BE': passing the observation count makes measured possible, not certain, because the variance condition still has to be met. See LearnedRates.fillsUntilMeasured.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "resource": {
+        "type": "String"
+      }
+    }
+  },
+  "paywallSeePlans": "查看价格→",
+  "@paywallSeePlans": {
+    "description": "The sticky bar that appears once the offer scrolls off the top. Deliberately a scroll-to and not a second buy button: the auto-renew disclosure has to sit next to the control that commits, and a bar that charges the card with the terms three screens away is the placement both stores reject."
+  },
+  "trialTimelineEyebrow": "免费试用如何运作",
+  "@trialTimelineEyebrow": {
+    "description": "It used to read 'WHEN YOU PAY' — the same three rows, titled as a warning at the exact moment someone is deciding. Same facts, same disclosure, framed as the reassurance it actually is."
+  },
+  "trialTodayWhen": "今天",
+  "trialTodayWhat": "{offer} 现在开始。一切都会解锁，并且您无需付费。",
+  "@trialTodayWhat": {
+    "description": "{offer} is the store's own introductory-offer string, never our own '7 days free' — trial length is configured per product and is routinely 3, 14 or 30 days.",
+    "placeholders": {
+      "offer": {
+        "type": "String"
+      }
+    }
+  },
+  "trialEndsWhen": "然后",
+  "trialEndsWhat": "除非您取消，否则它将按上述价格续订 - 在“设置”中轻按两次。",
+  "benefitsEyebrow": "您将获得什么",
+  "benefitLearnsTitle": "它将成为您的货车，而不是普通的货车",
+  "benefitLearnsBody": "您的第一个条目移动的数字比其他任何条目都多；每次填充后，它会交换我们对您的淋浴、冰箱和冬天的估计",
+  "@benefitLearnsBody": {
+    "description": "This row used to promise 'within a fortnight, the number is running on your consumption' — the app telling a seven-day trialist that its best feature arrives after the bill, and not even the whole truth: `planAssumesFull` means one entry is the single largest jump the number makes. Lead with that. Every body in this list is one clause: six rows of 30-word prose below the price is an argument nobody finishes reading."
+  },
+  "benefitLiveTitle": "一个保持不变的数字",
+  "benefitLiveBody": "每天根据您实际所在的天气重新计算，而不是您出发的",
+  "benefitPlanTitle": "发生之前的一周",
+  "benefitPlanBody": "每小时模拟七天：哪一天您会干涸，什么首先耗尽",
+  "benefitWaterTitle": "您的水、垃圾和丙烷路线",
+  "benefitWaterBody": "停靠点过滤到您的货车所经过的地方，按绕道排名，保存到手机",
+  "benefitOfflineTitle": "在没有信号的情况下工作",
+  "benefitOfflineBody": "下载一个区域，每个屏幕仍然在该手机上离线计算",
+  "planAnnual": "年度",
+  "planMonthly": "每月",
+  "bestValue": "最佳VALUE",
+  "periodYear": "年",
+  "@periodYear": {
+    "description": "The unit word in '{price}/{unit}' composites (autoRenew, subscribeFor). Plan.period carries the store's canonical token — 'year', 'month', or raw ISO 8601 for anything else — and the word is chosen here at render, never in the billing layer, which has no locale."
+  },
+  "periodMonth": "月",
+  "@periodMonth": {
+    "description": "The month twin of periodYear."
+  },
+  "planPerYear": "{price} /年",
+  "@planPerYear": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "$59.99"
+      }
+    }
+  },
+  "planPerMonth": "{price} / 月",
+  "@planPerMonth": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "$7.99"
+      }
+    }
+  },
+  "planIntroThen": "{offer}，然后 {price}",
+  "@planIntroThen": {
+    "description": "The intro-offer line. Both halves come from the store, never from the app.",
+    "placeholders": {
+      "offer": {
+        "type": "String",
+        "example": "7 days free"
+      },
+      "price": {
+        "type": "String",
+        "example": "$59.99 / year"
+      }
+    }
+  },
+  "planPerMonthBilledYearly": "{perMonth}/月，按年计费",
+  "@planPerMonthBilledYearly": {
+    "placeholders": {
+      "perMonth": {
+        "type": "String",
+        "example": "$5.00"
+      }
+    }
+  },
+  "planPerMonthSaving": "{perMonth}/月，按年计费 — 比每月",
+  "@planPerMonthSaving": {
+    "description": "The annual anchor. Both halves come from the store as numbers (Plan.amount), never from parsing a localised price string — see _savingPercent in offer.dart, which also refuses the claim when the two plans are in different currencies or the saving is under 5%. Falls back to planPerMonthBilledYearly whenever the comparison is not safe to make.",
+    "placeholders": {
+      "perMonth": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "autoRenewIntro": "{offer} 少 {price}%，然后 {price}。自动续订直至取消。可以随时在“设置”中取消，至少在续订前 24 小时内取消。",
+  "@autoRenewIntro": {
+    "description": "Required next to the purchase control by both stores, and required before the commitment by EU consumer law.",
+    "placeholders": {
+      "offer": {
+        "type": "String",
+        "example": "7 days free"
+      },
+      "price": {
+        "type": "String",
+        "example": "$59.99/year"
+      }
+    }
+  },
+  "autoRenew": "{price}。自动续订直至取消。可以随时在“设置”中取消，至少在续订前 24 小时内取消。",
+  "@autoRenew": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "$59.99/year"
+      }
+    }
+  },
+  "checkingPrices": "与商店检查价格...",
+  "priceUnreachable": "无法联系到商店，因此我们无法向您显示将收取的价格。有信号时重试。",
+  "buying": "稍等...",
+  "checkingPrice": "检查价格...",
+  "priceUnavailable": "价格不可用",
+  "priceUnavailableHint": "在商店确认价格之前不可用",
+  "startFree": "开始{offer}",
+  "@startFree": {
+    "placeholders": {
+      "offer": {
+        "type": "String",
+        "example": "7 days free"
+      }
+    }
+  },
+  "subscribeFor": "订阅 — {price}",
+  "@subscribeFor": {
+    "placeholders": {
+      "price": {
+        "type": "String",
+        "example": "$59.99/year"
+      }
+    }
+  },
+  "noChargeToday": "今天不收费。在“设置”中随时取消。",
+  "restorePurchases": "恢复购买",
+  "restoring": "与商店核实...",
+  "terms": "条款",
+  "privacy": "隐私",
+  "couldNotOpen": "无法打开{url}",
+  "@couldNotOpen": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "storeNoConnectionPurchase": "与商店没有连接。没有收取任何费用。",
+  "storeFailedPurchase": "商店无法完成该操作。未收取任何费用。",
+  "storePurchasePending": "您的购买正在等待批准。一旦获得批准，一切都会自动解锁。",
+  "@storePurchasePending": {
+    "description": "Ask-to-Buy or a step-up payment method: the store has the order but has not completed it. Must not say 'failed' — the charge may still land — and must not claim the purchase succeeded, because nothing is granted yet. The unlock happens by itself when the store answers."
+  },
+  "restored": "已恢复。一切就绪。",
+  "nothingToRestore": "此商店帐户上没有任何可恢复的内容。",
+  "storeNoConnectionRestore": "没有与商店的连接。有信号时重试。",
+  "storeFailedRestore": "商店无法检查。请稍后重试。",
+  "trialEndsOn": "您的试用结束{date}.",
+  "@trialEndsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "15 August"
+      }
+    }
+  },
+  "sinceYouStarted": "自您开始",
+  "fillsLogged": "{count, plural, =1{填充或转储记录} other{填充和转储记录}}",
+  "@fillsLogged": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "yourRealUse": "{resource} — 您的实际用途，{confidence}",
+  "@yourRealUse": {
+    "description": "The resource label leads the sentence because it arrives capitalised ('Grey water') and localised elsewhere; it cannot be safely lowercased mid-sentence in every locale.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Grey water"
+      },
+      "confidence": {
+        "type": "String",
+        "example": "measured from your logs"
+      }
+    }
+  },
+  "perDay": "{amount}/天",
+  "@perDay": {
+    "description": "A rate readout: an already-formatted amount, per day.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "9 L"
+      }
+    }
+  },
+  "modelAccuracy": "模型准确度，根据您自己的日志测量",
+  "nothingToDo": "如果您想继续，则无需执行任何操作。",
+  "planStartsOn": "您的计划于 {date} 开始。如果您想继续，则无需执行任何操作。",
+  "@planStartsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String",
+        "example": "15 August"
+      }
+    }
+  },
+  "soundsGood": "听起来不错",
+  "managePlan": "管理计划",
+  "recoveryEyebrow": "有问题",
+  "recoveryTitle": "{app}无法启动。",
+  "@recoveryTitle": {
+    "placeholders": {
+      "app": {
+        "type": "String",
+        "example": "Vantera"
+      }
+    }
+  },
+  "recoveryBody": "您的日志仍在这部手机上 - 应用程序现在无法打开。发送下面的报告是找回他们的最快方法，它不包含位置数据，也不包含任何有关您停车位置的信息。",
+  "recoverySendFailed": "Couldn't open the share sheet. Try again, or contact support.",
+  "recoverySend": "发送报告",
+  "recoveryStartOver": "重新开始",
+  "recoveryStartOverWarning": "重新开始会删除每个日志、每个下载的区域和您的货车设置。它无法撤消，并且您的订阅不受影响 - 之后从付费专区恢复它。",
+  "recoveryDeleting": "删除…",
+  "recoveryConfirmDelete": "是的，删除所有内容并重新启动",
+  "cancel": "取消",
+  "recoveryDoneTitle": "完成",
+  "recoveryDoneBody": "完全关闭{app}并再次打开它以完成设置。",
+  "@recoveryDoneBody": {
+    "placeholders": {
+      "app": {
+        "type": "String",
+        "example": "Vantera"
+      }
+    }
+  },
+  "ok": "OK",
+  "gaugeOpensDetail": "打开{resource} 详细信息",
+  "@gaugeOpensDetail": {
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "fresh water"
+      }
+    }
+  },
+  "chartDayValue": "{weekday} {date}：{amount} {unit}",
+  "@chartDayValue": {
+    "placeholders": {
+      "weekday": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String",
+        "example": "litres"
+      }
+    }
+  },
+  "chartDayEmpty": "{weekday} {date}：没有记录",
+  "@chartDayEmpty": {
+    "placeholders": {
+      "weekday": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "chartEstimatePerDay": "估计每天{amount} {unit}",
+  "@chartEstimatePerDay": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "chartEmpty": "日常使用图表。过去 {days} 天没有记录任何内容。",
+  "@chartEmpty": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "chartSummary": "每日使用图表，{days} 天，测量了 {measured} 个。",
+  "@chartSummary": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      },
+      "measured": {
+        "type": "int"
+      }
+    }
+  },
+  "quickLog": "快速日志",
+  "backToActions": "返回操作列表",
+  "undo": "撤消",
+  "logNotSaved": "没有保存。未记录任何内容 — 再试一次。",
+  "entryDeleted": "条目已删除。",
+  "deleteFailed": "无法删除它。它仍在您的日志中。",
+  "delete": "Delete",
+  "keep": "Keep",
+  "keepIt": "Keep it",
+  "close": "Close",
+  "done": "Done",
+  "dismiss": "Dismiss",
+  "deleted": "Deleted.",
+  "routeNotFoundTitle": "该链接不起作用",
+  "routeNotFoundBody": "它指向此版本的应用程序没有的地方。您的数据没有任何问题。",
+  "routeNotFoundAction": "去我的货车",
+  "genericErrorTitle": "出了点问题",
+  "@genericErrorTitle": {
+    "description": "Heading of the brand-styled replacement for Flutter's default error box (ErrorWidget.builder). It can render anywhere a build failed, so it stays short and names no feature."
+  },
+  "genericErrorBody": "应用程序的这一部分停止工作。重新启动应用程序通常可以解决该问题。",
+  "@genericErrorBody": {
+    "description": "Body of the same error box. No stack trace, no error code: those are for the support bundle, not for a person staring at a broken screen."
+  },
+  "storeManageUnavailable": "无法打开商店。从设备的帐户设置管理您的订阅。",
+  "mapLayersFailed": "地图已加载，但其停靠点未加载。",
+  "stopsNearYou": "您附近的停靠点",
+  "rankedByDetour": "按绕道而不是距离排名。",
+  "showMap": "显示地图",
+  "showList": "显示列表",
+  "downloadThisArea": "下载此区域",
+  "water": "水",
+  "grey": "灰色",
+  "propane": "丙烷",
+  "power": "电力",
+  "filterOnRoute": "在路线",
+  "filterFree": "免费",
+  "filterHideBlocked": "隐藏被封锁",
+  "downloadAreaTitle": "下载此区域",
+  "downloadEstimating": "计算出这将花费你多少费用.",
+  "downloadSize": "关于{size}，包括该区域的站点和预测.",
+  "@downloadSize": {
+    "description": "Pre-download estimate. Deliberately no stop count: the count is only known once the download has run, and quoting the local table's count here read '0 stops' before every first download.",
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "downloadNoPointSource": "此版本没有配置停止源 - 仅地图图块，并且将保存预测。",
+  "downloadKeepOpen": "保持此屏幕打开。取消将删除迄今为止已删除的内容。",
+  "downloadStart": "下载",
+  "downloadCancel": "取消下载",
+  "downloadCancelConfirm": "Stop here? What has come down so far is removed.",
+  "downloadNeedsArea": "No area to download yet — pan the map or wait for your location.",
+  "downloadProgress": "{size}·{percent}%",
+  "@downloadProgress": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "downloadStageTiles": "地图图块…",
+  "downloadStagePoints": "停止…",
+  "downloadStageForecast": "预测…",
+  "downloadStageDone": "正在完成…",
+  "downloadDone": "已下载。{size} 为 {stops} 站 — 该区域目前无信号。",
+  "@downloadDone": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      },
+      "stops": {
+        "type": "int"
+      }
+    }
+  },
+  "downloadFailed": "该下载未完成。无论下来的内容都在存储屏幕上，可以删除。",
+  "downloadsTitle": "下载",
+  "downloadsEmpty": "尚未下载任何内容。从地图上下载一个区域，它可以在没有信号的情况下工作 - 图块、停靠点和天气预报一起工作。",
+  "onThisPhone": "在此手机上",
+  "interrupted": "Interrupted",
+  "regionCount": "{count, plural, =1{1 区域} other{{count} 区域}}",
+  "@regionCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "stopCount": "{count, plural, =1{1 停止}other{{count} 停止}}",
+  "@stopCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "estimatedSize": "{size} est.",
+  "@estimatedSize": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteRegion": "删除 {name}",
+  "@deleteRegion": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteRegionTitle": "删除 {name}?",
+  "@deleteRegionTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteRegionBody": "释放 {size}。地图及其站点在此区域停止离线工作。",
+  "@deleteRegionBody": {
+    "placeholders": {
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "calibrationWithin": "尺寸估计值与实际尺寸相差 {percent}% 以内。",
+  "@calibrationWithin": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "calibrationUnder": "尺寸估计值已偏离 {percent}%（低估）。",
+  "@calibrationUnder": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "calibrationOver": "尺寸估计值已偏离 {percent}%（高估）。",
+  "@calibrationOver": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "accountHeading": "ACCOUNT",
+  "accountChecking": "检查您的帐户…",
+  "accountSignedIn": "已登录。您的日志同步到其他设备。",
+  "accountNone": "没有帐户。一切正常，一切都保留在这部手机上。仅当您想要第二台设备或丢失这台设备后想找回时，才添加一台。",
+  "accountCreate": "创建帐户",
+  "accountCreateDetail": "密码、Apple、Google 或电子邮件链接。没有密码。",
+  "accountCreateUnavailable": "此版本尚不可用。一切都无需任何操作 - 您的数据存储在这部手机上。",
+  "accountSignOut": "注销",
+  "accountSignOutDetail": "保留此手机上的所有日志。",
+  "accountExport": "导出我的数据",
+  "accountExportDetail": "此应用程序保存的每一行，作为 JSON.",
+  "accountManage": "管理订阅",
+  "accountManageDetail": "打开商店。取消是在那里完成的，而不是在这里。",
+  "accountDelete": "删除所有内容",
+  "accountDeleteDetail": "帐户和所有本地数据。首先导出 - 这是最终版本。",
+  "accountSignedInToast": "已登录。没有任何内容被移动。",
+  "accountOffline": "没有连接。与此同时，您的数据在这里是安全的，没有任何改变。",
+  "accountFailed": "那没有完成。什么都没有改变。",
+  "deleteAllTitle": "删除所有内容？",
+  "deleteAllBody": "每条日志，你的货车资料和你的帐户。此操作无法撤消，我们这边最多需要 30 天才能完成。",
+  "coldTitle": "您需要多少天才能搬家？",
+  "coldBody": "大多数货车居民都在猜测。你即将知道.",
+  "coldCta": "设置我的货车",
+  "coldCtaHint": "三个问题，然后你的号码",
+  "coldFootnote": "大约一分钟·没有帐户，没有卡",
+  "onboardingContinue": "继续",
+  "onboardingBack": "返回",
+  "onboardingReviewEyebrow": "回顾",
+  "onboardingStepEyebrow": "第{step} / {total}",
+  "@onboardingStepEyebrow": {
+    "description": "The tracked eyebrow beside the onboarding progress bar.",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingReviewSpoken": "查看您的答案",
+  "onboardingStepSpoken": "{total}",
+  "@onboardingStepSpoken": {
+    "description": "What a screen reader says for the eyebrow, unabbreviated.",
+    "placeholders": {
+      "step": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "onboardingAnnouncement": "{step}的第{step}步。{title}",
+  "@onboardingAnnouncement": {
+    "description": "Announced on arriving at an onboarding step, which a route swap alone leaves silent.",
+    "placeholders": {
+      "step": {
+        "type": "String",
+        "example": "Step 2 of 4"
+      },
+      "title": {
+        "type": "String",
+        "example": "Your systems"
+      }
+    }
+  },
+  "rigTitle": "哪辆货车？",
+  "rigSubtitle": "选择您的基本车辆 - 我们已经知道其规格。",
+  "rigSearchLabel": "按品牌或型号搜索货车",
+  "rigSearchHint": "搜索货车",
+  "rigNoMatches": "没有该名称的货车。在下面手动输入其规格 - 门板上的四个数字，我们将它们视为工厂数据。",
+  "rigRowSemantic": "{name}、{sub}。{position} 的 {total}",
+  "@rigRowSemantic": {
+    "description": "One row of the rig picker. Position is spoken because the list is long and filtered.",
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Sprinter"
+      },
+      "sub": {
+        "type": "String",
+        "example": "Mercedes-Benz · 2018–"
+      },
+      "position": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "rigManualFigures": "您的数据 — 根据您的 V5C 或标题检查",
+  "rigFactoryData": "从工厂数据确认",
+  "rigPayloadLine": "__有效负载的 PH_0__ · GVWR {gvwr}",
+  "@rigPayloadLine": {
+    "placeholders": {
+      "payload": {
+        "type": "String",
+        "example": "1,360 kg"
+      },
+      "gvwr": {
+        "type": "String",
+        "example": "3,500 kg"
+      }
+    }
+  },
+  "rigContinueHintDisabled": "首先选择一辆货车",
+  "rigContinueHint": "转到您的系统",
+  "rigFieldWheelbase": "轴距(毫米)",
+  "rigFieldRoof": "车顶高度(毫米)",
+  "rigFieldKerb": "路缘重量(公斤)",
+  "rigFieldGvwr": "GVWR（公斤）",
+  "rigManualName": "我的货车",
+  "rigManualSub": "手动输入",
+  "rigUseTheseSpecs": "使用这些规格",
+  "rigSpecsSaved": "保存的规格-从这里开始视为工厂数据。",
+  "@rigSpecsSaved": {
+    "description": "Toast after the manual specs validate and save."
+  },
+  "rigErrorMissing": "输入{field}.",
+  "@rigErrorMissing": {
+    "description": "A manual-spec field was left blank. {field} is one of the rigFieldName* values, lowercase mid-sentence.",
+    "placeholders": {
+      "field": {
+        "type": "String",
+        "example": "wheelbase"
+      }
+    }
+  },
+  "rigErrorRange": "{field}应在{min}和{max}之间{unit}.",
+  "@rigErrorRange": {
+    "description": "A manual-spec value outside the plausible range for a van. Units are always mm or kg — spec-sheet figures, never converted.",
+    "placeholders": {
+      "field": {
+        "type": "String",
+        "example": "wheelbase"
+      },
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      },
+      "unit": {
+        "type": "String",
+        "example": "mm"
+      }
+    }
+  },
+  "rigErrorPayload": "GVWR 必须大于整备质量，否则有效负载为零或负值。",
+  "rigFieldNameWheelbase": "轮距",
+  "rigFieldNameRoof": "车顶高度",
+  "rigFieldNameKerb": "路缘重量",
+  "rigFieldNameGvwr": "GVWR",
+  "systemsTitle": "您的系统",
+  "systemsSubtitle": "默认值是 {rig} 构建的典型值。根据您的情况进行调整。",
+  "@systemsSubtitle": {
+    "placeholders": {
+      "rig": {
+        "type": "String",
+        "example": "Sprinter"
+      }
+    }
+  },
+  "systemsContinueHint": "转到船上人员",
+  "systemsUnitsLabel": "{units}单位",
+  "@systemsUnitsLabel": {
+    "placeholders": {
+      "units": {
+        "type": "String",
+        "example": "Metric"
+      }
+    }
+  },
+  "systemsWeightTitle": "重量，一切齐全",
+  "systemsWeightValue": "{total} of {limit}",
+  "@systemsWeightValue": {
+    "placeholders": {
+      "total": {
+        "type": "String",
+        "example": "1,497 kg"
+      },
+      "limit": {
+        "type": "String",
+        "example": "1,360 kg"
+      }
+    }
+  },
+  "systemsWeightNote": "根据您的数字加上典型的换算估算。这里没有什么可以阻止你建造它。",
+  "systemsFreshWater": "淡水",
+  "systemsFreshWaterSemantic": "淡水容量",
+  "systemsGreyTank": "灰罐",
+  "systemsGreyTankSemantic": "灰罐容量",
+  "systemsGreyCassette": "卡带",
+  "systemsGreyBlack": "黑罐",
+  "systemsGreyNone": "无",
+  "systemsBattery": "休闲电池",
+  "systemsBatterySemantic": "休闲电池容量",
+  "systemsBatteryAh": "{ah} Ah",
+  "@systemsBatteryAh": {
+    "placeholders": {
+      "ah": {
+        "type": "String",
+        "example": "300"
+      }
+    }
+  },
+  "systemsBatteryAmpHours": "{ah}安培小时",
+  "@systemsBatteryAmpHours": {
+    "placeholders": {
+      "ah": {
+        "type": "String",
+        "example": "300"
+      }
+    }
+  },
+  "systemsChemLifepo4": "LiFePO₄",
+  "systemsChemAgm": "AGM",
+  "systemsChemLead": "铅酸",
+  "systemsChemNoteLifepo4": "LiFePO₄为您提供〜90％的- {usable} Ah可用。",
+  "@systemsChemNoteLifepo4": {
+    "placeholders": {
+      "usable": {
+        "type": "String",
+        "example": "270"
+      }
+    }
+  },
+  "systemsChemNoteAgm": "AGM为您提供〜50％的- {usable} Ah可用。",
+  "@systemsChemNoteAgm": {
+    "placeholders": {
+      "usable": {
+        "type": "String",
+        "example": "150"
+      }
+    }
+  },
+  "systemsChemNoteLead": "铅酸为您提供〜50％，并且讨厌深循环。",
+  "systemsSolar": "太阳能阵列",
+  "systemsSolarSemantic": "太阳能阵列尺寸",
+  "systemsSolarW": "{watts} W",
+  "@systemsSolarW": {
+    "placeholders": {
+      "watts": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "systemsSolarWatts": "{watts}瓦",
+  "@systemsSolarWatts": {
+    "placeholders": {
+      "watts": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "systemsBottleCount": "{count, plural, =1{1 瓶} other{{count} 瓶}}",
+  "@systemsBottleCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "systemsHeaterLabel": "加热器燃料",
+  "@systemsHeaterLabel": {
+    "description": "Caption above the diesel/propane picker inside the propane card. It sits there rather than in a card of its own because in cold weather the heater *is* most of the propane rate — the question is about how fast the bottles empty, not about the heater."
+  },
+  "systemsHeaterDiesel": "柴油",
+  "systemsHeaterPropane": "丙烷",
+  "systemsHeaterNote": "柴油加热器仍然为其风扇供电 - 它只是永远不会接触您的瓶子。",
+  "@systemsHeaterNote": {
+    "description": "States what changes and what does not, so the answer does not read as a discount on everything. The fan term stays in the power budget either way; only the propane burn moves."
+  },
+  "widgetPromptEyebrow": "您的号码，在APP",
+  "@widgetPromptEyebrow": {
+    "description": "Shown once, after the first logged entry. The widget is the strongest retention surface the app has and nothing anywhere told users it existed."
+  },
+  "widgetPromptTitle": "将其放在主屏幕上。",
+  "widgetPromptIos": "触摸并按住主屏幕，点击编辑，然后添加小部件 - 并搜索 Vantera。",
+  "widgetPromptAndroid": "触摸并按住主屏幕，点击小部件，然后找到 Vantera。",
+  "@widgetPromptAndroid": {
+    "description": "Instructions rather than a button on both platforms. iOS has no API to add a widget for the user at all; Android has one, but a half-supported one-tap path is worse than the same sentence on both."
+  },
+  "widgetPromptDismiss": "知道了",
+  "payoffEyebrow": "您的真实水平",
+  "@payoffEyebrow": {
+    "description": "Card shown while exactly one entry has been logged. The number it names is the seven-day plan's first day, not the hero — the hero runs from full capacity by design, so logging your levels does not move it."
+  },
+  "payoffChange": "{from} →{to}",
+  "@payoffChange": {
+    "placeholders": {
+      "from": {
+        "type": "String",
+        "example": "3d 18h"
+      },
+      "to": {
+        "type": "String",
+        "example": "1d 6h"
+      }
+    }
+  },
+  "payoffBody": "这是今天您刚刚记录的水平的计划，而不是满箱的计划。其余的仍然假设已满，直到您记录它们为止。",
+  "@payoffBody": {
+    "description": "Says what changed and what is still assumed, in that order. The number usually goes *down* here, and that is the point — it is the app telling you that you have less than the estimate implied, which is the whole reason to log."
+  },
+  "heroDeltaYesterday": "自昨天起",
+  "heroDeltaDaysAgo": "自{days}天前",
+  "@heroDeltaDaysAgo": {
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "example": "2"
+      }
+    }
+  },
+  "heroDeltaGain": "+{hours}",
+  "@heroDeltaGain": {
+    "placeholders": {
+      "hours": {
+        "type": "String",
+        "example": "7h"
+      }
+    }
+  },
+  "heroDeltaLoss": "−{hours}",
+  "@heroDeltaLoss": {
+    "placeholders": {
+      "hours": {
+        "type": "String",
+        "example": "7h"
+      }
+    }
+  },
+  "heroDeltaBody": "{resource}是今天决定的。",
+  "@heroDeltaBody": {
+    "description": "Deliberately does not name a cause. Several inputs can move the number overnight — the forecast, an edit to the build, a sub-threshold change in the learned rate — and the app does not store enough to tell them apart. Naming the binding constraint is a fact; blaming the weather would be a guess.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Grey water"
+      }
+    }
+  },
+  "heroDeltaHint": "打开你的7天plan",
+  "crewTitle": "谁在船上？",
+  "crewSubtitle": "与人一起的水和电力秤。",
+  "crewSolo": "只有我",
+  "crewDuo": "我们两个",
+  "crewKids": "两个+孩子",
+  "crewDog": "+狗",
+  "crewDogLabel": "带着狗旅行",
+  "crewContinueHint": "转到你的答案，检查",
+  "summaryTitle": "检查一遍.",
+  "summarySubtitle": "点击任何内容来更改它。这个数字就只有这个了.",
+  "summaryVan": "Van",
+  "summaryNotChosen": "未选",
+  "summaryGreyValue": "{size} · {type}",
+  "@summaryGreyValue": {
+    "placeholders": {
+      "size": {
+        "type": "String",
+        "example": "45 L"
+      },
+      "type": {
+        "type": "String",
+        "example": "cassette"
+      }
+    }
+  },
+  "summaryBattery": "电池",
+  "summaryBatteryValue": "{ah} 啊· {chem}",
+  "@summaryBatteryValue": {
+    "placeholders": {
+      "ah": {
+        "type": "String",
+        "example": "300"
+      },
+      "chem": {
+        "type": "String",
+        "example": "LiFePO₄"
+      }
+    }
+  },
+  "summarySolar": "太阳能",
+  "summaryPropaneValue": "{bottles} ×{size}",
+  "@summaryPropaneValue": {
+    "placeholders": {
+      "bottles": {
+        "type": "String",
+        "example": "2"
+      },
+      "size": {
+        "type": "String",
+        "example": "11 kg"
+      }
+    }
+  },
+  "summaryCrew": "Crew",
+  "summaryWeightNote": "体重不会改变你离网的日子——它会改变你是否合法。",
+  "summaryRowSemantic": "{label}：{value}",
+  "@summaryRowSemantic": {
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Van"
+      },
+      "value": {
+        "type": "String",
+        "example": "Sprinter"
+      }
+    }
+  },
+  "summaryRowSemanticDetail": "{label}：{value}，{detail}",
+  "@summaryRowSemanticDetail": {
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Van"
+      },
+      "value": {
+        "type": "String",
+        "example": "Sprinter"
+      },
+      "detail": {
+        "type": "String",
+        "example": "Mercedes-Benz"
+      }
+    }
+  },
+  "summaryEdit": "编辑",
+  "summaryGuessEyebrow": "在我们告诉你之前",
+  "summaryGuessQuestion": "你认为你能坚持多少天？",
+  "summaryGuessNote": "没有错误的答案 - 我们只是首先想要你的直觉。",
+  "summaryGuessTwoDays": "2天",
+  "summaryGuessFourDays": "4天",
+  "summaryGuessWeek": "一周",
+  "summaryGuessWeekOrMore": "一周或更长",
+  "summaryGuessWeekLabel": "A周",
+  "summaryGuessLongerLabel": "更长",
+  "summaryCtaDisabled": "在上面选择一个猜测",
+  "summaryCta": "显示数字",
+  "summaryCompleteFailed": "没有保存。再试一次。",
+  "@summaryCompleteFailed": {
+    "description": "Toast when finishing onboarding could not write the profile. Nothing is lost; the button works again."
+  },
+  "locationBackTooltip": "返回您的号码",
+  "locationPrivacy": "没有上传任何内容。您的位置永远不会离开手机。",
+  "locationOpenDeviceSettings": "打开设备设置",
+  "locationOpenAppSettings": "打开应用程序设置",
+  "locationFinding": "找到您...",
+  "locationAllow": "允许位置",
+  "locationTryAgain": "重试",
+  "locationNotNow": "现在不行",
+  "locationContinueWithout": "没有它继续",
+  "locationAskTitle": "我们需要你的位置做一件事：阳光。",
+  "locationAskBody": "太阳能发电量因纬度和季节而发生巨大变化。如果没有它，我们就会猜测你的功率。",
+  "locationGrantedTitle": "明白了。",
+  "locationGrantedBody": "你的太阳能数据现在使用的是你实际所在位置的太阳。",
+  "locationApproximateDetail": "你的手机给了我们一个大概的位置，这就是太阳能模型所需要的——精确到几公里的纬度比预测本身要精确得多。",
+  "locationDeniedTitle": "没问题——一切仍然有效。",
+  "locationDeniedBody": "太阳能回落到典型的平季一天，一年中的大部分时间大致正确，冬季保守。",
+  "locationDeniedDetail": "您可以稍后从设置中打开位置，并且数字会在您打开时锐化。",
+  "locationBlockedTitle": "此应用程序的位置已被阻止。",
+  "locationBlockedBody": "您的手机将不会再次显示权限对话框 - 必须在“设置”中更改它。",
+  "locationBlockedDetail": "如果您愿意，可以继续不使用它。太阳能恢复到典型的平季日，其他一切都不受影响。",
+  "locationServiceOffTitle": "位置服务关闭。",
+  "locationServiceOffBody": "这是一个设备范围的开关，而不是应用程序权限 - 没有应用程序可以看到你在哪里，直到它重新打开。",
+  "locationServiceOffDetail": "如果你愿意，可以在没有它的情况下继续。太阳能回落到典型的平季日。",
+  "locationNoFixTitle": "无法修复。",
+  "locationNoFixBody": "已授予许可，但您的手机现在没有位置 - 通常是在室内、地下或冷启动。",
+  "locationNoFixDetail": "再试一次，或继续：下次您在可以看到天空的地方打开应用程序时，我们会捡起它。",
+  "keepMyNumberLive": "开始我的免费试用",
+  "@keepMyNumberLive": {
+    "description": "Primary button to the paywall. Shared by the explain and tune screens. It fires before the store has been asked about eligibility, so a user who has already spent their trial — or a build whose products carry no introductory offer — reads an offer the till then refuses. That is a deliberate trade for the tap-through; the paywall itself never claims a trial the store has not confirmed. Walk it back to 'Keep this number live' if it ever needs to be honest at this distance."
+  },
+  "explainTitle": "算术",
+  "explainSubtitle": "我们展示我们的作品。无论如何，您都会检查它。",
+  "explainEstimates": "这些是根据您的设置进行的估计。记录你的填充情况，这对你来说是特定的——到第五次填充时，十分之六的货车在 8% 以内，六周后六分之五的货车。",
+  "@explainEstimates": {
+    "description": "Both numbers come from the P5 backtest. Do not round them in our favour when translating."
+  },
+  "explainWhyThisOne": "为什么这个",
+  "explainBinding": "每一个都将容量除以费率。{binding} 给出最小的答案，因此它是您的极限。",
+  "@explainBinding": {
+    "description": "The walkthrough when one resource clearly binds.",
+    "placeholders": {
+      "binding": {
+        "type": "String",
+        "example": "Grey water"
+      }
+    }
+  },
+  "explainCloseCall": "其中每一个都将容量除以速率。{names} 落在彼此的边缘内，因此我们不会假装知道您先击中了哪一个。记录几次填充会将它们分开。",
+  "@explainCloseCall": {
+    "description": "The walkthrough when two or more constraints sit inside the uncertainty band.",
+    "placeholders": {
+      "names": {
+        "type": "String",
+        "example": "grey water and power"
+      }
+    }
+  },
+  "explainHeadroom": "接下来是 {resource}，在 {duration} — {days} 天您未使用的净空空间。",
+  "@explainHeadroom": {
+    "description": "Appended after explainBinding when there is a runner-up. days is pre-formatted by Dart, not by ICU.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "power"
+      },
+      "duration": {
+        "type": "String",
+        "example": "6d 4h"
+      },
+      "days": {
+        "type": "String",
+        "example": "2.5"
+      }
+    }
+  },
+  "explainListAnd": "{items} 和 {last}",
+  "@explainListAnd": {
+    "description": "Joins the last item of a list of resource names onto the rest.",
+    "placeholders": {
+      "items": {
+        "type": "String",
+        "example": "grey water, propane"
+      },
+      "last": {
+        "type": "String",
+        "example": "power"
+      }
+    }
+  },
+  "explainResourceSemantic": "{label}、{days}、{confidence}。{cap}。{rate}",
+  "@explainResourceSemantic": {
+    "description": "What a screen reader announces for one resource card.",
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Grey water"
+      },
+      "days": {
+        "type": "String",
+        "example": "≈ 3.2 days"
+      },
+      "confidence": {
+        "type": "String",
+        "example": "measured"
+      },
+      "cap": {
+        "type": "String",
+        "example": "60 L capacity"
+      },
+      "rate": {
+        "type": "String",
+        "example": "19 L / day"
+      }
+    }
+  },
+  "explainBetween": "在{low}和{high}",
+  "@explainBetween": {
+    "description": "The uncertainty band under a bounded resource.",
+    "placeholders": {
+      "low": {
+        "type": "String",
+        "example": "2.8 days"
+      },
+      "high": {
+        "type": "String",
+        "example": "3.6 days"
+      }
+    }
+  },
+  "revealYourAutonomy": "之间__您可以留在外面",
+  "@revealYourAutonomy": {
+    "description": "Eyebrow above the hero number when the user never guessed."
+  },
+  "revealYouSaid": "您说过{guess}",
+  "@revealYouSaid": {
+    "description": "Takes the eyebrow's place when the user guessed on the summary screen. Already upper-cased by the caller.",
+    "placeholders": {
+      "guess": {
+        "type": "String",
+        "example": "A WEEK"
+      }
+    }
+  },
+  "revealHeroSemantic": "您可以留在外面{duration}",
+  "@revealHeroSemantic": {
+    "description": "What a screen reader announces for the reveal's hero number. Always the settled value, never a frame of the count-up.",
+    "placeholders": {
+      "duration": {
+        "type": "String",
+        "example": "3d 18h"
+      }
+    }
+  },
+  "revealGapMore": "比您想象的多{delta}。",
+  "@revealGapMore": {
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "revealGapLess": "就是{delta} 比您想象的少。",
+  "@revealGapLess": {
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "revealGapAtLeastMore": "这至少比您想象的多 {delta}。",
+  "@revealGapAtLeastMore": {
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "revealGapAtLeastLess": "这至少比您想象的少 {delta}。",
+  "@revealGapAtLeastLess": {
+    "description": "Four flat variants rather than one nested ICU select: the qualifier and the direction are grammatical, and a translator needs the whole sentence.",
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "3d 6h"
+      }
+    }
+  },
+  "horizonUntil": "您在 {weekday} 之前一切都很好。",
+  "@horizonUntil": {
+    "description": "The reveal's payoff line: the hero duration said as a date, which is the form somebody repeats to the person in the passenger seat. Shown only when every forecast day up to that weekday is real — see autonomyHorizon. The horizonToday*/horizonTomorrow* siblings cover the near case, where a weekday would be absurd, and horizonBeyond covers the case past the forecast horizon, where naming a day at all would be inventing one.",
+    "placeholders": {
+      "weekday": {
+        "type": "String"
+      }
+    }
+  },
+  "horizonTodayMorning": "您今天早上跑干了。",
+  "horizonTodayAfternoon": "您今天下午跑干了。",
+  "horizonTodayEvening": "今晚你会干涸。",
+  "@horizonTodayEvening": {
+    "description": "Part of the day, never a clock time. Each resource carries an uncertainty band, so '8 PM' would claim a precision the model does not have. Eight flat keys rather than one ICU message with two nested selects, for the same reason revealGap* is four flat keys: a translator needs the whole sentence."
+  },
+  "horizonTodayNight": "今晚你会干干。",
+  "horizonTomorrowMorning": "明天早上会干干。",
+  "horizonTomorrowAfternoon": "明天下午会干干。",
+  "horizonTomorrowEvening": "明天晚上会干干。",
+  "horizonTomorrowNight": "明天晚上会干干。",
+  "horizonBeyond": "一个多星期了。当预测到来时，我们会缩小范围。",
+  "revealSharpenSolar": "增强我的太阳能",
+  "revealSkip": "跳到结果",
+  "@revealSkip": {
+    "description": "Screen-reader label for the tap-anywhere skip while the reveal animation is running."
+  },
+  "revealWhatWouldFixIt": "什么会给我更长的时间？",
+  "revealWhatWouldFixItHint": "移动你的构建并观察接下来的数字",
+  "tuneTitle": "什么会给你更长的时间？",
+  "tuneSubtitle": "移动任何东西。数字如下：",
+  "tuneDisclaimer": "这里没有任何东西会改变你的构建——它与你可能拥有的货车的算术运算相同。",
+  "tuneHowWeGotThis": "我们是如何得到这个",
+  "tuneFreshWater": "淡水",
+  "tuneGreyWater": "灰水",
+  "tuneGreyTank": "灰罐",
+  "tunePropaneBottles": "丙烷瓶",
+  "tuneSolar": "太阳能",
+  "tuneBattery": "电池",
+  "tuneWatts": "{value} W",
+  "@tuneWatts": {
+    "description": "A solar array size. The unit is SI and does not change, but its placement can.",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "tuneAmpHours": "{value} 啊",
+  "@tuneAmpHours": {
+    "description": "A battery bank size.",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "600"
+      }
+    }
+  },
+  "confirmedTitle": "您已加入。审判已开始。",
+  "confirmedTrialEndsPrefix": "您的审判于",
+  "@confirmedTrialEndsPrefix": {
+    "description": "First span of a rich-text sentence; the bold date follows it, then confirmedRemindSuffix. Keep the trailing space."
+  },
+  "confirmedRemindSuffix": "结束。可以随时在商店的订阅设置中取消。",
+  "@confirmedRemindSuffix": {
+    "description": "Closes the sentence begun by confirmedTrialEndsPrefix, after the bold end date. Must not promise a reminder: the app sends no lifecycle notifications."
+  },
+  "confirmedLogFirstPrefix": "首先要做的一件事：记录当前的水位。这就是我们的估计变成",
+  "@confirmedLogFirstPrefix": {
+    "description": "First span of a rich-text sentence; confirmedYour is emphasised, then confirmedNumberSuffix. Keep the trailing space."
+  },
+  "confirmedYour": "你的",
+  "@confirmedYour": {
+    "description": "The emphasised word in the middle of confirmedLogFirstPrefix … confirmedNumberSuffix."
+  },
+  "confirmedNumberSuffix": "数字的原因。",
+  "@confirmedNumberSuffix": {
+    "description": "Closes the sentence begun by confirmedLogFirstPrefix. Keep the leading space."
+  },
+  "confirmedLogMyLevels": "记录我的水平",
+  "confirmedLater": "我稍后再做",
+  "logActionFillWater": "填充淡水",
+  "logActionDumpGrey": "倾倒灰色",
+  "logActionFillPropane": "加满丙烷",
+  "logActionShorePower": "岸电",
+  "logConfirmFillWater": "淡水记录.",
+  "logConfirmDumpGrey": "灰色转储记录.",
+  "logConfirmFillPropane": "丙烷记录.",
+  "logConfirmShorePower": "岸电记录.",
+  "logFullHintWater": "填充到顶部",
+  "logFullHintGrey": "完全清空",
+  "logFullHintPropane": "瓶子已满",
+  "logFullHintPower": "电池已满",
+  "logModeFilledUp": "已充满",
+  "logModeEmptied": "已清空",
+  "logModeAdded": "已添加",
+  "logModeDumped": "已转储",
+  "logModeTankReads": "水箱读取",
+  "logIt": "日志它",
+  "logStepLess": "更少",
+  "logStepMore": "更多",
+  "logExactTitle": "准确金额",
+  "@logExactTitle": {
+    "description": "Title of the small dialog that lets a number off a pump be typed instead of stepped to."
+  },
+  "logExactHint": "输入准确金额",
+  "@logExactHint": {
+    "description": "Hint on the tappable amount readout that opens the exact-amount dialog."
+  },
+  "logExactRange": "输入{min}和{max}",
+  "@logExactRange": {
+    "description": "Validation message under the exact-amount field, shown when what was typed is not a number or is outside what the control beside it can reach. Both bounds are already formatted with their unit.",
+    "placeholders": {
+      "min": {
+        "type": "String",
+        "example": "0 L"
+      },
+      "max": {
+        "type": "String",
+        "example": "100 L"
+      }
+    }
+  },
+  "logLevelSemantic": "{action}级别__",
+  "@logLevelSemantic": {
+    "description": "Screen reader label for the tank-level slider on the log sheet.",
+    "placeholders": {
+      "action": {
+        "type": "String",
+        "example": "Filled fresh water"
+      }
+    }
+  },
+  "logPercentSemantic": "{percent}百分比",
+  "@logPercentSemantic": {
+    "description": "Screen reader value for the tank-level slider. Spelled out, because a screen reader reads '%' as 'percent sign'.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "logAmountSemantic": "{action}之间的数字，{amount}",
+  "@logAmountSemantic": {
+    "description": "Live-region label announcing the stepper's current amount.",
+    "placeholders": {
+      "action": {
+        "type": "String",
+        "example": "Filled fresh water"
+      },
+      "amount": {
+        "type": "String",
+        "example": "20 L"
+      }
+    }
+  },
+  "modelShiftEyebrow": "模型成熟",
+  "modelShiftLead": "您的实际 {noun} 是",
+  "@modelShiftLead": {
+    "description": "First span of the D4 card sentence. Ends in a space: the next span is the emphasised rate.",
+    "placeholders": {
+      "noun": {
+        "type": "String",
+        "example": "water use"
+      }
+    }
+  },
+  "modelShiftRate": "{rate}/天",
+  "@modelShiftRate": {
+    "placeholders": {
+      "rate": {
+        "type": "String",
+        "example": "9 L"
+      }
+    }
+  },
+  "modelShiftMiddle": "，而不是我们假设的 {prior} 。您的号码",
+  "@modelShiftMiddle": {
+    "description": "Middle span of the D4 card sentence, between the two emphasised figures.",
+    "placeholders": {
+      "prior": {
+        "type": "String",
+        "example": "12 L"
+      }
+    }
+  },
+  "modelShiftGain": "刚刚有{days}天{direction}",
+  "@modelShiftGain": {
+    "placeholders": {
+      "days": {
+        "type": "String",
+        "example": "2"
+      },
+      "direction": {
+        "type": "String",
+        "example": "longer"
+      }
+    }
+  },
+  "modelShiftLonger": "更长",
+  "modelShiftShorter": "更短",
+  "modelShiftBody": "我们已经获得了足够的数据。从估计值切换到实际消耗量。",
+  "modelShiftNounWater": "用水",
+  "modelShiftNounGrey": "灰水生产",
+  "modelShiftNounPower": "功耗",
+  "modelShiftNounPropane": "丙烷使用",
+  "analyticsTitle": "帮助改进应用程序",
+  "analyticsBody": "默认关闭。打开它会发送您到达的屏幕以及您的设置使您大致走多远，以带状而不是精确的数字。绝不是您的位置，绝不是您的日志，绝不是任何可以识别您或您的货车的信息。您可以随时再次将其关闭。",
+  "buildTitle": "您的构建",
+  "buildSubtitle": "移动任何东西。数字如下：",
+  "buildFreshWater": "淡水",
+  "buildGreyWater": "灰水",
+  "buildBattery": "电池",
+  "buildSolar": "太阳能",
+  "buildAmpHours": "{value} Ah",
+  "@buildAmpHours": {
+    "description": "Battery capacity readout beside the what-if slider.",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "buildWatts": "{value} W",
+  "@buildWatts": {
+    "description": "Solar array readout beside the what-if slider.",
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "600"
+      }
+    }
+  },
+  "buildCrew": "Crew",
+  "buildCrewSolo": "独奏",
+  "buildCrewTwo": "两个",
+  "buildCrewTwoKids": "两个+孩子",
+  "buildSave": "保存到我的构建",
+  "buildDiscard": "丢弃",
+  "buildShare": "分享我的设置",
+  "shareEmpty": "计算我的货车离网能持续多久.",
+  "@shareEmpty": {
+    "description": "The share text before there is a model — no number, no claim."
+  },
+  "shareFresh": "{amount}新鲜",
+  "@shareFresh": {
+    "description": "One segment of the shared setup line, e.g. '100 L fresh'.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "100 L"
+      }
+    }
+  },
+  "shareGrey": "{amount}灰色",
+  "@shareGrey": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "45 L"
+      }
+    }
+  },
+  "shareSolar": "{watts} W太阳能",
+  "@shareSolar": {
+    "placeholders": {
+      "watts": {
+        "type": "String",
+        "example": "400"
+      }
+    }
+  },
+  "buildOfflineMaps": "离线地图和存储",
+  "buildSubscription": "订阅",
+  "buildDiagnostics": "诊断",
+  "notifyHeading": "通知",
+  "notifyVanLabel": "你的货车",
+  "notifyVanDetail": "油箱、电力和预报——仅当某些事情即将改变你能做的事情时。在这部手机上锻炼，所以他们到达时没有信号。",
+  "notifySilent": "关闭。我们不会通知您任何信息。",
+  "notifyQuietHours": "在 {from}:00 和 {until}:00 之间不会发送任何内容，并且一周内不会超过 {cap}。将两者都关闭，我们什么也不说。",
+  "@notifyQuietHours": {
+    "description": "The quiet-hours and weekly-cap promise. The hours are already zero-padded by the caller.",
+    "placeholders": {
+      "from": {
+        "type": "String",
+        "example": "21"
+      },
+      "until": {
+        "type": "String",
+        "example": "08"
+      },
+      "cap": {
+        "type": "int",
+        "example": "5"
+      }
+    }
+  },
+  "notifyOngoingLabel": "将号码放在阴影中",
+  "notifyOngoingDetail": "一个无声的永久通知，显示您还剩下多长时间。它永远不会发出声音，也不会计入每周上限。",
+  "notifyObserveLabel": "让应用程序注意到我在哪里",
+  "notifyObserveDetail": "每次打开应用程序时都会修复一个位置，用于计算出您开车的日期。没有任何内容发送到任何地方。",
+  "notifyOffWhat": "Vantera 的通知已关闭。",
+  "@notifyOffWhat": {
+    "description": "The honest state under the switches once the OS has declined or been revoked: Android drops every notification silently, so a switch that cannot work says so rather than pretending."
+  },
+  "notifyOffKnown": "在您重新打开通知之前，什么都不会到达 - 应用程序中的其他所有内容均不受影响。",
+  "@notifyOffKnown": {
+    "description": "The still-known half of the same state, per InlineErrorCard's rule that an error states what keeps working."
+  },
+  "notifyOpenSettings": "打开通知设置",
+  "@notifyOpenSettings": {
+    "description": "Button on the same state line. Opens this app's notification settings (Android) or its settings page (iOS), via the plugin's own cross-platform API."
+  },
+  "whatIfWouldBe": "WOULD BE",
+  "whatIfNoChange": "不移动它 - {resource} 仍然先用完。",
+  "@whatIfNoChange": {
+    "description": "Shown when a slider has been moved and the total did not change, which is the model's whole thesis landing: only the binding resource can move the number. Without this the screen reads as a broken slider.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Fresh water"
+      }
+    }
+  },
+  "whatIfLimit": "{resource}是极限 · {days}",
+  "@whatIfLimit": {
+    "description": "Under the what-if number: which resource runs out first, and how long it lasts.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Fresh water"
+      },
+      "days": {
+        "type": "String",
+        "example": "3.2 days"
+      }
+    }
+  },
+  "factCost": "成本",
+  "factAccess": "访问",
+  "factFitting": "配件",
+  "factWaterPressure": "水压",
+  "factOperator": "操作员",
+  "factHeightBarrier": "高度障碍",
+  "factNotKnown": "未知",
+  "disagreementTitle": "报告不同意",
+  "disagreementCount": "{count} ×{verdict}",
+  "@disagreementCount": {
+    "description": "One tally in the disagreement panel, e.g. \"3 × blocked\".",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "verdict": {
+        "type": "String",
+        "example": "blocked"
+      }
+    }
+  },
+  "disagreementBodyNoConsensus": "{counts}。这里什么都没有解决。",
+  "@disagreementBodyNoConsensus": {
+    "description": "The disagreement body when no verdict leads at all — the variant with a verdict used to render '…the most recent report said .' around an empty string.",
+    "placeholders": {
+      "counts": {
+        "type": "String",
+        "example": "3 × working, 2 × blocked"
+      }
+    }
+  },
+  "disagreementBody": "{counts}。这里什么都没有解决——最新的报告说{verdict}.",
+  "@disagreementBody": {
+    "description": "Body of the disagreement panel. The counts are the joined tallies from disagreementCount.",
+    "placeholders": {
+      "counts": {
+        "type": "String",
+        "example": "3 × working, 2 × blocked"
+      },
+      "verdict": {
+        "type": "String",
+        "example": "blocked"
+      }
+    }
+  },
+  "verdictWorking": "working",
+  "verdictBlocked": "被封锁",
+  "verdictClosed": "永久关闭",
+  "verdictPriceChanged": "价格改变",
+  "verdictBarrierWrong": "障碍高度错误",
+  "verdictMoved": "移动",
+  "verdictBroken": "破碎",
+  "reportSheetTitle": "出了什么问题？",
+  "reportSheetNoteHint": "还有其他吗？（可选）",
+  "reportSheetTakePhoto": "拍照",
+  "@reportSheetTakePhoto": {
+    "description": "Camera half of the attachment offer, replacing the single 'Add a photo' button that always launched the camera — a photo of the barrier is often already on the phone."
+  },
+  "reportSheetChoosePhoto": "从库中选择",
+  "@reportSheetChoosePhoto": {
+    "description": "The other half of the same offer: attach an existing photo instead of taking one."
+  },
+  "photoDeniedTitle": "访问权限已关闭",
+  "@photoDeniedTitle": {
+    "description": "Dialog heading when the camera or photo-library permission has been declined or revoked. Generic on purpose: the same dialog covers both permissions."
+  },
+  "photoDeniedBody": "Vantera 需要访问权限才能将照片附加到您的报告中。您可以在此应用程序的手机设置中将其打开 - 照片仍保留在此手机上。",
+  "@photoDeniedBody": {
+    "description": "Body of the same dialog. States what the permission is for and repeats the privacy promise the consent line above the picker made, because a denial followed by silence reads as the app being broken."
+  },
+  "reportSheetPhotoAttached": "照片已附加·删除",
+  "reportSheetSubmit": "发送报告",
+  "reportSheetPhotoRejected": "照片不可用：{reason}",
+  "@reportSheetPhotoRejected": {
+    "placeholders": {
+      "reason": {
+        "type": "String",
+        "example": "too large"
+      }
+    }
+  },
+  "reportSheetThanks": "已报告 - 谢谢",
+  "reportSheetRateLimited": "这是很多报告。请稍后再试。",
+  "detailOwnPhotoNote": "你的照片。存储在此手机上，不共享。",
+  "detailPhotoMissing": "Your photo for this stop is no longer on this phone. Take a new one below to attach it again.",
+  "directions": "方向",
+  "details": "详细信息",
+  "detailConfirm": "确认",
+  "detailConfirmed": "已确认",
+  "detailReportProblem": "报告问题",
+  "detailConfirmThanks": "已确认-谢谢",
+  "detailConfirmFailed": "没有保存。再试一次。",
+  "detailLoadFailedTitle": "无法加载此站点",
+  "detailLoadFailedBody": "读取失败 - 该站点可能仍在这部手机上。返回并重试.",
+  "detailConfirmRateLimited": "这是很多确认。请稍后重试。",
+  "noMapsApp": "没有地图应用程序 — {coordinate}",
+  "@noMapsApp": {
+    "placeholders": {
+      "coordinate": {
+        "type": "String",
+        "example": "48.8584, 2.2945"
+      }
+    }
+  },
+  "noMapsAppCopied": "没有地图应用程序 — {coordinate} 已复制",
+  "@noMapsAppCopied": {
+    "placeholders": {
+      "coordinate": {
+        "type": "String",
+        "example": "48.8584, 2.2945"
+      }
+    }
+  },
+  "detailAttribution": "数据 © OpenStreetMap 贡献者，ODbL。社区报告来自站在这里的人。",
+  "detailMissingTitle": "未下载站点",
+  "detailMissingBody": "此站点不在这部手机的任何区域中。下载它所在的区域，它就在这里，没有信号。",
+  "nearestWater": "最近的淡水",
+  "nearestGrey": "最近的灰色垃圾场",
+  "nearestPropane": "最近的丙烷",
+  "nearestHookup": "最近的连接",
+  "nearestNoLocation": "添加您的位置以查看您附近的站点",
+  "nearestNoStops": "尚未为该区域缓存站点",
+  "nearestBest": "{name} ·{minutes} 分钟绕道",
+  "@nearestBest": {
+    "placeholders": {
+      "name": {
+        "type": "String",
+        "example": "Aire de Périgueux"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "listEmptyNoLocationTitle": "尚无位置",
+  "listEmptyNoLocationBody": "停靠点按照带您偏离路线的距离进行排名，因此需要知道您所在的位置。",
+  "listEmptyNoTilesTitle": "此版本中没有地图",
+  "listEmptyNoTilesBody": "此版本没有配置图块源，因此可以列出停靠点但不能绘制。排名仍然有效。",
+  "listEmptyNoDataTitle": "此处未下载任何内容",
+  "listSemanticDetour": "{minutes} 分钟绕行",
+  "@listSemanticDetour": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "listSemanticEstimated": "估计",
+  "listSemanticKilometres": "{km} 公里远",
+  "@listSemanticKilometres": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "listSemanticDistance": "{distance} 远",
+  "@listSemanticDistance": {
+    "description": "Spoken distance for a list row. The placeholder carries the value already formatted in the user's units, so the words stay unit-free.",
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "listSemanticBlocked": "报告阻塞",
+  "minutesShort": "{minutes} 分钟",
+  "@minutesShort": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "kilometresShort": "{km}km",
+  "@kilometresShort": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "kilometresApprox": "~{km} km",
+  "@kilometresApprox": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "freshnessBlocked": "报告堵塞 {ago}",
+  "@freshnessBlocked": {
+    "placeholders": {
+      "ago": {
+        "type": "String",
+        "example": "3 days ago"
+      }
+    }
+  },
+  "freshnessVans": "{count, plural, =1{由 1 辆面包车确认·{ago}} other{由 {count} 面包车确认·最后 {ago}}}",
+  "@freshnessVans": {
+    "description": "Total confirmations plus how recent the last one is. Deliberately not 'this week': the data is a lifetime count and a last-confirmed date, so a weekly claim was unverifiable and routinely false.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "ago": {
+        "type": "String",
+        "example": "3 days ago"
+      }
+    }
+  },
+  "freshnessConfirmed": "最后确认{ago}",
+  "@freshnessConfirmed": {
+    "placeholders": {
+      "ago": {
+        "type": "String",
+        "example": "3 days ago"
+      }
+    }
+  },
+  "agoMonths": "{count} 个月前",
+  "@agoMonths": {
+    "description": "Deliberately not pluralised: the branch that produces it only runs at 60 days and above, so the count is never 1.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoWeeks": "{count} 周前",
+  "@agoWeeks": {
+    "description": "Deliberately not pluralised: the branch that produces it only runs at 14 days and above, so the count is never 1.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoDays": "{count, plural, =1{1 天前} other{{count} 天前}}",
+  "@agoDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoHours": "{count} 小时前",
+  "@agoHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agoJustNow": "刚刚",
+  "cardDetour": "{minutes} 分钟绕行",
+  "@cardDetour": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "cardDetourEstimated": "~{minutes} 分钟绕行，估计",
+  "@cardDetourEstimated": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "chipPotableWater": "饮用水",
+  "chipBlack": "黑色",
+  "chipLpg": "LPG",
+  "chipShorePower": "岸电",
+  "chipHeightLimit": "{height}限制",
+  "@chipHeightLimit": {
+    "description": "The height arrives already formatted in the user's units by Formats.height, e.g. \"2.1 m\" or \"6′10″ (2.1 m)\".",
+    "placeholders": {
+      "height": {
+        "type": "String",
+        "example": "2.1 m"
+      }
+    }
+  },
+  "chipHeightUnknown": "高度未知",
+  "back": "返回",
+  "forecastTitle": "接下来7天",
+  "forecastPlanEyebrow": "计划",
+  "forecastEmpty": "还没有计划可以绘制 - 记录一两个级别然后回来。",
+  "@forecastEmpty": {
+    "description": "Shown when the simulation has no days to plan. Modest, not alarming: nothing is broken."
+  },
+  "forecastLive": "实时预测。",
+  "forecastLiveKnown": "更新{age}.",
+  "@forecastLiveKnown": {
+    "placeholders": {
+      "age": {
+        "type": "String",
+        "example": "2 hours ago"
+      }
+    }
+  },
+  "forecastCached": "已缓存预测.",
+  "forecastCachedKnown": "上次更新{age} — 自此后无连接。",
+  "@forecastCachedKnown": {
+    "placeholders": {
+      "age": {
+        "type": "String",
+        "example": "2 hours ago"
+      }
+    }
+  },
+  "forecastClimatology": "本周部分时间没有预测。",
+  "forecastClimatologyKnown": "使用您所在位置的季节性平均值。",
+  "today": "今天",
+  "tomorrow": "明天",
+  "forecastDaySemantic": "{when}，受限于{limitedBy}，左{remaining}，{weather}",
+  "@forecastDaySemantic": {
+    "description": "What a screen reader announces for one row of the seven-day plan.",
+    "placeholders": {
+      "when": {
+        "type": "String",
+        "example": "Today"
+      },
+      "limitedBy": {
+        "type": "String",
+        "example": "fresh water"
+      },
+      "remaining": {
+        "type": "String",
+        "example": "3d 18h"
+      },
+      "weather": {
+        "type": "String",
+        "example": "4.2 sun-h · 12 °C · forecast"
+      }
+    }
+  },
+  "forecastBand": "{low}–{high}",
+  "@forecastBand": {
+    "description": "The confidence band under a day's figure. En dash, not a hyphen.",
+    "placeholders": {
+      "low": {
+        "type": "String",
+        "example": "2d"
+      },
+      "high": {
+        "type": "String",
+        "example": "4d"
+      }
+    }
+  },
+  "forecastActions": "{actions}.",
+  "@forecastActions": {
+    "description": "The stops the simulation forced on a day, already joined and capitalised.",
+    "placeholders": {
+      "actions": {
+        "type": "String",
+        "example": "Fill water, dump grey"
+      }
+    }
+  },
+  "weatherTypicalSun": "典型太阳_",
+  "weatherSunHours": "{value}sun-h",
+  "@weatherSunHours": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "4.2"
+      }
+    }
+  },
+  "weatherCelsius": "{value} °C",
+  "@weatherCelsius": {
+    "placeholders": {
+      "value": {
+        "type": "String",
+        "example": "12"
+      }
+    }
+  },
+  "rungForecast": "预测",
+  "rungCached": "缓存",
+  "rungSeasonal": "季节性",
+  "rungNoData": "无数据",
+  "spokenFreshWater": "淡水",
+  "spokenGreyWater": "灰水",
+  "spokenPower": "电力",
+  "spokenPropane": "丙烷",
+  "spokenBattery": "the电池",
+  "whyRunsOutFirst": "{resource} 在这一天首先耗尽。",
+  "@whyRunsOutFirst": {
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Fresh water"
+      }
+    }
+  },
+  "whyRange": "在 {low} 和 {high} 之间按此速度 — {basis}.",
+  "@whyRange": {
+    "placeholders": {
+      "low": {
+        "type": "String",
+        "example": "2d"
+      },
+      "high": {
+        "type": "String",
+        "example": "4d"
+      },
+      "basis": {
+        "type": "String",
+        "example": "day 3 of the forecast"
+      }
+    }
+  },
+  "whyBasisToday": "今天的天气是最出名的",
+  "whyBasisDay": "预计 {day} 天",
+  "@whyBasisDay": {
+    "placeholders": {
+      "day": {
+        "type": "int"
+      }
+    }
+  },
+  "caveatAssumingFull": "假设油箱已满 — {resources} 尚未记录任何信息。记录一个级别，此计划将成为测量结果而不是假设。",
+  "@caveatAssumingFull": {
+    "placeholders": {
+      "resources": {
+        "type": "String",
+        "example": "fresh water and propane"
+      }
+    }
+  },
+  "caveatList": "{items} 和 {last}",
+  "@caveatList": {
+    "description": "Joins the last item of a list onto the comma-separated rest.",
+    "placeholders": {
+      "items": {
+        "type": "String",
+        "example": "fresh water, grey water"
+      },
+      "last": {
+        "type": "String",
+        "example": "propane"
+      }
+    }
+  },
+  "diagnosticsTitle": "诊断",
+  "clockSkewWhat": "您手机的时钟已移动。",
+  "clockSkewKnown": "您的某些日志的日期为未来的 {duration}，因此应用程序中的时间可能会出现错误，直到它赶上。您的级别和总计不受影响。",
+  "@clockSkewKnown": {
+    "placeholders": {
+      "duration": {
+        "type": "String",
+        "example": "2 days"
+      }
+    }
+  },
+  "durationDays": "{count} 天",
+  "@durationDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "durationHours": "{count} 小时",
+  "@durationHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "diagnosticsRecentErrors": "最近的错误",
+  "diagnosticsNoErrors": "本次会话没有出现任何问题。",
+  "diagnosticsBreadcrumbs": "BREADCRUMBS",
+  "diagnosticsNoBreadcrumbs": "尚未记录任何内容。",
+  "diagnosticsExport": "导出支持包",
+  "diagnosticsExportHint": "打开带有报告文件的共享表。它不包含位置数据。",
+  "diagnosticsExportNoDb": "没有可导出的内容 — 此次启动时无法打开数据库。",
+  "diagnosticsExportFailed": "无法构建捆绑包。再试一次.",
+  "diagnosticsBundleNote": "捆绑包列出了计数、版本和错误消息。它绝不包含您的职位、您的日志内容或您的电子邮件。",
+  "recent": "最近",
+  "last14Days": "最近 14 天",
+  "yourLog": "您的日志",
+  "worksOffline": "离线工作·稍后同步",
+  "opensAmountEntry": "打开金额条目",
+  "filterAll": "全部",
+  "filterFresh": "新鲜",
+  "logEmptyFilteredTitle": "这里还没有",
+  "logEmptyTitle": "还没有条目",
+  "logEmptyFilteredBody": "没有为此资源记录任何内容。其他资源可能有条目。",
+  "logEmptyBody": "您的数字是根据您的设置进行的估计，直到您记录填充或转储。第一个是最能教授模型的。",
+  "logLoadFailedWhat": "您的日志无法加载。",
+  "logLoadFailedKnown": "您的条目仍保存在此手机上 - 重新启动应用程序再试一次。",
+  "logReads": "读取 {amount}",
+  "@logReads": {
+    "description": "An absolute tank reading in the history list, as opposed to a +/- delta.",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "60 L"
+      }
+    }
+  },
+  "logWaitingToSync": "等待同步",
+  "@logWaitingToSync": {
+    "description": "Spoken part of a history row's label when the entry has not synced yet. The visual is a bare dot, so this is the only place the state is said."
+  },
+  "logRowFresh": "淡水",
+  "logRowGrey": "灰色水",
+  "logRowPropane": "丙烷",
+  "logRowPower": "Power",
+  "undoFailed": "无法恢复该条目.",
+  "recentUnavailable": "无法加载最近的条目。它们仍保存在此手机上。",
+  "resourceNoEntries": "尚无此资源的条目。",
+  "resourceMissingTitle": "未安装",
+  "@resourceMissingTitle": {
+    "description": "Empty state of the resource detail screen when the van profile has no such system — a grey tank set to 'None' still produces a model entry, and rendering it offered a dump action against capacity zero."
+  },
+  "resourceMissingBody": "该货车没有设置 {resource} 系统，因此这里没有任何可测量的内容。",
+  "@resourceMissingBody": {
+    "description": "Body of the same state. {resource} is the resource in words ('grey water'), lowercase mid-sentence via resourceWord."
+  },
+  "percentAccurate": "{percent}% 准确度",
+  "@percentAccurate": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "modelAccurateSemantic": "型号 {percent} 准确度",
+  "@modelAccurateSemantic": {
+    "description": "Spoken version of percentAccurate. Words rather than the % sign, which some screen readers skip.",
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "vsEstimate": "{delta}% 与 est.",
+  "@vsEstimate": {
+    "placeholders": {
+      "delta": {
+        "type": "String",
+        "example": "+12"
+      }
+    }
+  },
+  "chartCaptionMeasured": "Bars 是您使用的。虚线是我们的估计值。",
+  "chartCaptionEstimated": "此窗口中尚未记录任何内容 - 虚线是我们对您的设置的估计值。",
+  "confidenceEstimated": "根据您的设置估计",
+  "confidenceLearning": "从您的日志中学习",
+  "confidenceMeasured": "根据您的测量结果原木",
+  "unitSpokenLitres": "升",
+  "unitSpokenGallons": "加仑",
+  "unitSpokenKilograms": "公斤",
+  "unitSpokenPounds": "磅",
+  "unitSpokenWattHours": "瓦时",
+  "breakdownShowers": "淋浴",
+  "breakdownDishes": "餐具",
+  "breakdownDrinkingCooking": "饮用+烹饪",
+  "breakdownHygiene": "卫生",
+  "breakdownDog": "狗",
+  "breakdownShowerDishesHygiene": "淋浴+餐具+卫生",
+  "breakdownCaptured": "捕获",
+  "breakdownGenerated": "生成",
+  "breakdownLoad": "负载",
+  "breakdownSolar": "太阳能",
+  "breakdownAlternator": "交流发电机",
+  "breakdownFridge": "冰箱",
+  "breakdownDevices": "设备",
+  "breakdownWaterPump": "水泵",
+  "breakdownHeaterFan": "暖风机",
+  "breakdownInverterIdle": "逆变器idle",
+  "breakdownParasitic": "parasitic",
+  "breakdownCooking": "cooking",
+  "breakdownHeating": "heating",
+  "downloadsLoadFailedWhat": "无法列出您的下载。",
+  "downloadsLoadFailedKnown": "地图本身仍在这部手机上。",
+  "deleteRegionFailed": "无法删除该下载。它仍在这部手机上。",
+  "nearestUnavailable": "无法检查附近的车站",
+  "stopsLoadFailed": "无法加载车站。您的下载内容仍在这部手机上。",
+  "reportSheetFailed": "无法发送报告。您的笔记和照片仍然在这里 - 再试一次。",
+  "reportSheetPhotoFailed": "无法附加照片。",
+  "verdictOther": "更改",
+  "photoConsent": "照片仅存储在此手机上。在保存照片之前，位置和相机信息将被删除，并且不会上传或向其他任何人显示任何内容。",
+  "@photoConsent": {
+    "description": "Shown before the photo picker opens. Must stay in sync with the NSCameraUsageDescription / NSPhotoLibraryUsageDescription copy in ios/Runner/Info.plist — a system dialog that contradicts this primer is what makes people tap Don't Allow."
+  },
+  "dwellPromptArrived": "安顿下来。现在快速检查坦克可以使接下来的几天更加准确。",
+  "dwellPromptDeparted": "再次移动。您停车时使用的内容是您可以告诉我们的最有用的信息。",
+  "dwellPromptLogLevels": "日志级别",
+  "dwellPromptLogFillDump": "记录填充或转储",
+  "dwellPromptNotNow": "现在不",
+  "dwellPromptStopAsking": "停止询问",
+  "dwellStopTitle": "停止这些签到？",
+  "dwellStopBody": "当您停车时，应用程序将停止通知，并且不会建议再次记录。您可以随时从“构建”选项卡的通知设置中将其重新打开。",
+  "dwellStopCancel": "保留它们",
+  "dwellStopDone": "签入已关闭。随时从“构建”选项卡重新打开它们。",
+  "dwellStopFailed": "无法保存。签到仍在进行中。",
+  "verdictCloseCall": "{list} 一起用完。",
+  "@verdictCloseCall": {
+    "description": "The verdict headline when two or more resources are inside the uncertainty band. {list} is already sentence-cased by the caller.",
+    "placeholders": {
+      "list": {
+        "type": "String",
+        "example": "Grey water and power"
+      }
+    }
+  },
+  "verdictCloseCallDetail": "它们在此估计的范围内 - 记录一些填充，我们可以区分它们。",
+  "verdictGrey": "灰水先用完。",
+  "verdictWater": "淡水先用完。",
+  "verdictPower": "电力先用完。",
+  "verdictPropane": "丙烷用完首先.",
+  "verdictNotPower": "不是电源。大多数人都误解了这一点。",
+  "@verdictNotPower": {
+    "description": "Second line under the grey and fresh-water verdicts. The product thesis in one sentence."
+  },
+  "verdictPowerHeadroom": "您的灰色水箱有 {days} 天的净空空间未使用。",
+  "@verdictPowerHeadroom": {
+    "placeholders": {
+      "days": {
+        "type": "int",
+        "example": "4"
+      }
+    }
+  },
+  "verdictPowerNoHeadroom": "没有其他因素阻碍您。",
+  "@verdictPowerNoHeadroom": {
+    "description": "Replaces verdictPowerHeadroom when grey or power is unbounded, so there is no headroom figure to quote."
+  },
+  "verdictPropaneDetail": "不是水 - 您的水箱比瓶子更耐用。",
+  "stripNow": "现在",
+  "@stripNow": {
+    "description": "Visible label on the outlook strip’s first column."
+  },
+  "stripDaySemantic": "{when}，受 {resource}",
+  "@stripDaySemantic": {
+    "description": "What a screen reader announces for one column of the outlook strip.",
+    "placeholders": {
+      "when": {
+        "type": "String",
+        "example": "Today"
+      },
+      "resource": {
+        "type": "String",
+        "example": "fresh water"
+      }
+    }
+  },
+  "stripFlipTail": "限制。{resource} 成为您的极限。",
+  "@stripFlipTail": {
+    "description": "The outlook strip’s flip sentence, after the bolded weekday. Leading punctuation is deliberate.",
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "Power"
+      }
+    }
+  },
+  "stripFlipTailBecause": "— {because}。{resource} 成为您的限制。",
+  "@stripFlipTailBecause": {
+    "description": "stripFlipTail with the model’s reason for the flip.",
+    "placeholders": {
+      "because": {
+        "type": "String",
+        "example": "cloud cover drops solar to 40%"
+      },
+      "resource": {
+        "type": "String",
+        "example": "Power"
+      }
+    }
+  },
+  "tabHome": "HOME",
+  "tabLog": "LOG",
+  "tabMap": "MAP",
+  "tabBuild": "BUILD",
+  "pillOnline": "ONLINE",
+  "pillOffline": "OFFLINE",
+  "listEmptyFilteredTitle": "没有符合您的过滤器的站点",
+  "listEmptyFilteredBody": "{count, plural, =1{这里下载了 1 个站点，但您的过滤器隐藏了它。}other{{count} 个站点在此处下载，但您的过滤器隐藏了所有这些站点。}}",
+  "@listEmptyFilteredBody": {
+    "description": "Distinct from listEmptyNoData: telling someone to download a region they already downloaded is advice that cannot work.",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "12"
+      }
+    }
+  },
+  "listClearFilters": "清除过滤器",
+  "mapRecentre": "我的货车中心",
+  "gateDiagnostics": "诊断和支持",
+  "resourceLogCta": "日志{resource}",
+  "@resourceLogCta": {
+    "placeholders": {
+      "resource": {
+        "type": "String",
+        "example": "fresh water"
+      }
+    }
+  },
+  "logActionDumpBlack": "倾倒黑色",
+  "logConfirmDumpBlack": "黑色转储已记录。",
+  "logFullHintBlack": "完全清空",
+  "logRowBlack": "黑水",
+  "logWhenEyebrow": "何时",
+  "logWhenNow": "刚刚",
+  "logWhenHint": "发生时更改",
+  "logWhenFuture": "选择过去的时间 - 条目不能晚于现在发生。",
+  "logWhenSemantic": "发生{when}",
+  "@logWhenSemantic": {
+    "placeholders": {
+      "when": {
+        "type": "String",
+        "example": "Just now"
+      }
+    }
+  },
+  "recoveryVaultTitle": "开始fresh",
+  "@recoveryVaultTitle": {},
+  "recoveryVaultBody": "此设备无法解锁以前的数据库，因此启动了一个新数据库。没有删除任何内容：旧文件作为 vantera.sqlite.orphaned 保存在应用程序的存储中，并且支持人员可以指导您恢复它。",
+  "provenanceManual": "you logged this",
+  "@provenanceManual": {
+    "description": "Provenance label for a log row the user entered by hand. Surfaced in observation details."
+  },
+  "provenanceInferred": "inferred by the app",
+  "@provenanceInferred": {
+    "description": "Provenance label for a log row the app inferred between two absolute readings."
+  },
+  "provenanceSensor": "read from a sensor",
+  "@provenanceSensor": {
+    "description": "Provenance label for a log row read from a sensor."
+  },
+  "trialExpiredTitle": "Your trial has ended",
+  "trialExpiredBody": "See plans to keep your number live.",
+  "storePurchaseSucceededButNotSaved": "Purchase succeeded but wasn't saved. Restore to finish.",
+  "periodWeek": "week",
+  "periodLifetime": "lifetime",
+  "shareBattery": "{capacity} battery",
+  "batteryChemName": "{chem}",
+  "explainListSeparator": "、",
+  "mapSemantic": "Map of nearby stops. The stop list beside the map has the same stops as text."
+}
