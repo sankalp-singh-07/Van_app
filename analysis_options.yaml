@@ -1,0 +1,52 @@
+# Static analysis for VANTERA. Run with `flutter analyze`; CI runs it with
+# `--fatal-infos`, so anything the analyzer reports blocks a merge.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    # No implicit downcasts, no bare `List`/`Map`, no silently-dynamic
+    # inference. The autonomy arithmetic is the product — a dynamic sneaking
+    # into it is a wrong number on screen, not a crash.
+    strict-casts: true
+    strict-raw-types: true
+    strict-inference: true
+
+  errors:
+    # Warnings that are really defects get promoted so CI cannot be argued with.
+    invalid_annotation_target: ignore # noisy with codegen (freezed/riverpod)
+    unused_import: error
+    unused_local_variable: error
+    dead_code: error
+    body_might_complete_normally_nullable: error
+
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "build/**"
+
+linter:
+  rules:
+    # Correctness
+    - avoid_print
+    - unawaited_futures
+    - always_declare_return_types
+    - avoid_slow_async_io
+    - cancel_subscriptions
+    - close_sinks
+    - test_types_in_equals
+    - throw_in_finally
+    - unnecessary_statements
+
+    # Const-correctness. This app rebuilds a 10-screen tree inside an
+    # AnimatedSwitcher; const constructors are what keep that cheap.
+    - prefer_const_constructors
+    - prefer_const_constructors_in_immutables
+    - prefer_const_declarations
+    - prefer_const_literals_to_create_immutables
+
+    # Consistency
+    - require_trailing_commas
+    - prefer_single_quotes
+    - directives_ordering
+    - sort_child_properties_last
+    - use_super_parameters

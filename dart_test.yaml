@@ -1,0 +1,24 @@
+# Pixel goldens are host-specific — font rasterisation and antialiasing differ
+# between Windows, macOS and Linux, so baselines generated on one platform fail
+# on another. CI runs `flutter test` on ubuntu-latest; developers do not. So the
+# goldens are skipped by default and opted into explicitly:
+#
+#   flutter test --tags golden --run-skipped                  # check
+#   flutter test --tags golden --run-skipped --update-goldens # regenerate
+#
+# Everything the goldens cover is also covered by host-independent assertions in
+# onboarding_a11y_test.dart and onboarding_permission_test.dart, which do run in
+# CI. The images are for catching a visual regression a human would notice and
+# an assertion would not.
+tags:
+  golden:
+    skip: "host-specific; run with --tags golden --run-skipped"
+  # Not a test — a renderer. `aso_shots_test.dart` writes the App Store
+  # captures into `screenshots/`, so in a plain run it compares the real app
+  # against marketing images and fails the moment either moves. Run it on
+  # purpose:
+  #
+  #   flutter test test/aso_shots_test.dart --tags aso --run-skipped \
+  #     --update-goldens --dart-define=VANTERA_API_URL=https://api.invalid
+  aso:
+    skip: "renderer; run with --tags aso --run-skipped --update-goldens"

@@ -1,0 +1,84 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Release signing — never commit the keystore or its passwords.
+/android/key.properties
+*.jks
+*.keystore
+
+# Golden test diffs. Regenerate with:
+#   flutter test --tags golden --run-skipped --update-goldens
+test/failures/
+
+# P28 · coverage output, generated in CI and locally, never committed.
+packages/vantera_domain/coverage/
+packages/vantera_domain/lcov.info
+packages/*/build/
+
+# Content foundry (tool/reels) — generated video/image bank and its API keys.
+# `content/owner/` is the exception and has to be: it is the ground truth the
+# engine may cite and never author (owner_facts.json, the story notes and the
+# sign-off queue). A registry that lives outside version control is a registry
+# that lives in somebody's chat history, which is the root cause it exists to
+# close.
+content/*
+!content/owner/
+# ...and the two scenario files, for exactly the reason `owner/` is here. The
+# axis product is what gets filmed and written against, and
+# `scenario_outcomes.json` is the app's OWN answer for each configuration —
+# the only figure a scenario demo is allowed to say out loud. Both are small,
+# both are text, and both are ground truth the copy quotes rather than media
+# the pipeline regenerates. Outside git they would be a number somebody has
+# on one laptop, and CI could not compute the volume floor at all.
+!content/scenarios.json
+!content/scenario_outcomes.json
+# ...except the judge's cache, which sits beside the registries because that is
+# where the app's content lives, and is derived rather than owned: it is a
+# content-addressed record of what the judge said about a paragraph, and it
+# regenerates the moment the paragraph changes.
+content/owner/*/judgments/
+tool/reels/.env
+__pycache__/

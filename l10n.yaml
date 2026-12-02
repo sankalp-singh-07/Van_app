@@ -1,0 +1,13 @@
+# Localisation, generated from ARB.
+#
+# `app_en.arb` is the source of truth and the only file edited by hand: every
+# other locale is a translation of it, and `gen-l10n` fails the build if one is
+# missing a key that English has.
+arb-dir: lib/l10n
+template-arb-file: app_en.arb
+output-localization-file: app_localizations.dart
+output-class: L
+nullable-getter: false
+# A missing translation falls back to English rather than to the key name.
+# Untranslated keys are listed here so a release can see what is outstanding.
+untranslated-messages-file: lib/l10n/untranslated.json
