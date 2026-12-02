@@ -1,0 +1,18 @@
+# Pure-Dart package: uses `lints`, not `flutter_lints`. If this file ever needs
+# a Flutter lint set, something Flutter-shaped has leaked into the domain.
+include: package:lints/recommended.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+    strict-raw-types: true
+    strict-inference: true
+
+linter:
+  rules:
+    - avoid_print
+    - always_declare_return_types
+    - prefer_single_quotes
+    - require_trailing_commas
+    - prefer_const_constructors
+    - prefer_const_declarations
