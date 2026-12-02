@@ -1,0 +1,606 @@
+{
+  "_": [
+    "Phase 0.4. Every anecdote below claims something happened to a",
+    "person, and nobody has confirmed it did. They are cut from the",
+    "bank until somebody does -- not because they fail a gate, but",
+    "because a foundry that ships invented first-person stories is",
+    "worth less than no foundry.",
+    "",
+    "To sign one: read the paragraph, check the bullets against what",
+    "actually happened, fix whatever is wrong in corpus.py and in",
+    "content/owner/vantera/stories.json, then set that story's",
+    "`signed` to true in stories.json. Nothing else changes; it ships",
+    "from the next build.",
+    "",
+    "This file is GENERATED (`python register_gate.py --queue`).",
+    "Answers go in stories.json, which is the registry."
+  ],
+  "unsigned": 27,
+  "stories": {
+    "battery_full_water_empty": {
+      "bullets": {
+        "when": "third summer with the van",
+        "who": "me and my partner",
+        "ran_out": "the fresh water tank, on the morning of day three",
+        "did": "drove home early with a battery that had never dropped below three quarters",
+        "numbers": "forty litres a day for two people showering; four nights lost across that summer"
+      },
+      "timeline": [
+        "day 1: parked up with a full battery and a full fresh tank",
+        "day 3: fresh water gone, battery barely touched",
+        "day 3: drove home a day and a half early"
+      ],
+      "facts": {
+        "day": "three",
+        "night": "four",
+        "litre": "forty"
+      },
+      "cast": [
+        "I",
+        "my partner"
+      ],
+      "tellings": {
+        "founder": "I drove the van home on day three with a full battery. Not the power, it was the fresh water that beat me. That's two of us showering, and the water tank was gone by then. I lost four nights that summer to a tank I never measured. So I built Vantera. It learns what a shower costs in this van and counts down. Now it gives me one number, which is how many days I can stay."
+      }
+    },
+    "grey_tank_packed_me_up": {
+      "bullets": {
+        "when": "the best spot of that year",
+        "who": "me",
+        "ran_out": "the grey tank -- the one the sink and shower drain into",
+        "did": "left on night two rather than wash out of a bowl",
+        "numbers": "four nights lost to it that year; three years of building around the battery instead"
+      },
+      "timeline": [
+        "night 1: parked at the best spot of the year",
+        "night 2: grey tank full, nowhere to empty it",
+        "night 2: packed up and left"
+      ],
+      "facts": {
+        "night": null,
+        "year": "three",
+        "day": "three"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "consequence": "Best spot I ever parked the van, and on night two I left. It wasn't the battery, and it wasn't the fresh water either. It was the grey tank, the one the sink and shower drain into. Every wash fills it, and that tank cost me four nights this year. So I built Vantera. It counts the grey tank as well as the water and the power. Now emptying it is a stop on the trip, not the end.",
+        "founder": "Everyone builds their van around the battery, and I did the same. Then three years of trips taught me which tank actually sends me home. It's the grey tank, the one your sink and shower quietly drain into. Nobody puts a gauge on it, and it has cost me nights every year. So I built Vantera. It watches that tank fill with every wash and every washing up. Now it names the day that tank fills, before I book a week."
+      }
+    },
+    "february_gas_bottle": {
+      "bullets": {
+        "when": "February, every year",
+        "who": "me",
+        "ran_out": "the propane bottle, with the heater running overnight",
+        "did": "drove out to refill mid-trip, twice",
+        "numbers": "a bottle that lasts a month in August lasts about nine days in February; two days off the trip"
+      },
+      "timeline": [
+        "before: one gas bottle, a routine that works from April to October",
+        "first cold week: heater running all night",
+        "day 9: bottle empty, two days early"
+      ],
+      "facts": {
+        "day": null,
+        "night": "two"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "Every February my van loses two days to a gas bottle. Not because the bottle is small, but because I never see it coming. The heater runs all night in a cold week and drains it in days. That's two days off every winter trip, always the same bottle. So I built Vantera. It prices the gas bottle against the forecast for the week outside. Now the bottle gets filled before I go, not on the drive home."
+      }
+    },
+    "solar_bought_nothing": {
+      "bullets": {
+        "when": "second year with the van",
+        "who": "me",
+        "ran_out": "the battery, two days into every trip",
+        "did": "bought more solar, then found it changed nothing under cloud",
+        "numbers": "four hundred pounds; zero extra nights"
+      },
+      "timeline": [
+        "before: going flat two days into every trip",
+        "bought four hundred pounds of extra panel",
+        "after: still flat two days in, because the bad days were overcast"
+      ],
+      "facts": {
+        "day": null
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "I kept going flat two days into every van trip. Then I bought more solar, four hundred quid of it. It bought me nothing, because the days that beat me were grey and wet. Panels make almost no power under cloud, whatever size they are. So I built Vantera. It lets me drag the panels bigger and watch what the days do. That would have saved me the money and about a year of trips."
+      }
+    },
+    "left_early_just_in_case": {
+      "bullets": {
+        "when": "repeatedly, most trips",
+        "who": "me",
+        "ran_out": "nothing -- that is the point",
+        "did": "packed up early on a safety margin",
+        "numbers": "two nights that could have been stayed"
+      },
+      "timeline": [
+        "parked somewhere good with half a tank and an untouched battery",
+        "no warning light, nothing close to empty",
+        "left a day early anyway, on the margin rather than on a number"
+      ],
+      "facts": {
+        "day": "two"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "I've driven the van off good spots a day early, again and again. It was never because the water ran out, and never because the battery did. Just because nobody could tell me how many days the van still had. Guessing low feels safe, and it costs me a night every single trip. So I built Vantera. It works out which tank empties first and names me that day. Now the safe day and the real day are the same day.",
+        "consequence": "The nicest spot of the year, and I drove the van off early. Nothing had run out, and nothing was close to running out. That water tank was half full and the battery hadn't moved. I guessed low, and that guess cost me two more nights there. So I built Vantera. It counts what the van really uses and names the day I go. Two days I could have stayed, and I drove home instead."
+      }
+    },
+    "brochure_said_seven": {
+      "bullets": {
+        "when": "first year with the van",
+        "who": "me",
+        "ran_out": "fresh water, three days before the brochure said it would",
+        "did": "measured two trips' worth of fills",
+        "numbers": "brochure seven days, van does four"
+      },
+      "timeline": [
+        "bought on a spec that claimed seven days off grid",
+        "first two trips: water gone on day four",
+        "worked out the brochure assumed somebody who showers less"
+      ],
+      "facts": {
+        "day": null
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "The brochure said my van does seven days off grid. Mine does four, and it took two trips to work out why. That seven assumes somebody who showers less and cooks less than I do. Which means the water goes three days before the brochure says it should. So I built Vantera. It learns what my van actually uses instead of what a factory assumed. Now the days it gives me are boring, and boring is what I wanted."
+      }
+    },
+    "partner_argument": {
+      "bullets": {
+        "when": "every trip, the same night",
+        "who": "me and my partner",
+        "ran_out": "nothing -- the argument is about what is left",
+        "did": "deferred to whoever was more cautious",
+        "numbers": "two versus four days; one number on a screen"
+      },
+      "timeline": [
+        "same night of every trip: how much water is left",
+        "two guesses, no way to settle it",
+        "the cautious guess wins and the trip ends early"
+      ],
+      "facts": {
+        "day": null
+      },
+      "cast": [
+        "I",
+        "my partner"
+      ],
+      "tellings": {
+        "founder": "My partner says the van has two days of water left. I say four, and neither of us can prove it. That argument happens on the same night of every single trip. The cautious one always wins, and that costs us a night. So I built Vantera. It reads the tanks and the battery and settles on one day. Now the van says one day out loud, and nobody has to win."
+      }
+    },
+    "gauge_stuck_at_third": {
+      "bullets": {
+        "when": "most trips",
+        "who": "me",
+        "ran_out": "fresh water, with no warning from the gauge",
+        "did": "learned not to trust the last third",
+        "numbers": "two days on a third of a tank, then empty"
+      },
+      "timeline": [
+        "gauge reads a third for two days running",
+        "third morning it reads empty",
+        "trip ends on the morning the gauge finally moves"
+      ],
+      "facts": {
+        "day": "two"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "consequence": "My van water gauge read a third for two days, then empty. Which isn't a fault, it's just what those gauges do. A gauge tells you where the water is, never when it runs out. And that cost me a night, because empty arrived without warning. So I built Vantera. It turns the same tank into a date instead of a fraction. Now a third means Thursday, and Thursday I can plan around."
+      }
+    },
+    "no_signal_dead_apps": {
+      "bullets": {
+        "when": "a trip that started with a ferry",
+        "who": "me",
+        "ran_out": "signal, and then the ability to check anything",
+        "did": "guessed, and drove out earlier than needed",
+        "numbers": "two hours past the last bar"
+      },
+      "timeline": [
+        "two hours off the ferry, no phone signal",
+        "every app that needed the network stopped working",
+        "back to guessing the water on the night it mattered"
+      ],
+      "facts": {
+        "hour": "two"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "consequence": "I was two hours off the ferry in the van, and every app died. Which is funny for a vanlife app, given where vans actually go. The whole point of the spots I drive to is that nobody's there. That put me back to guessing the water on the night it mattered. So I built Vantera. It does the whole count on the phone, with the stops already saved. Now no signal is the normal state out here, not an error."
+      }
+    },
+    "dump_station_day_late": {
+      "bullets": {
+        "when": "a wet week",
+        "who": "me",
+        "ran_out": "the grey tank, one day before I looked for a stop",
+        "did": "drove ninety minutes backwards to empty it",
+        "numbers": "twenty minutes if on time, ninety if a day late"
+      },
+      "timeline": [
+        "grey tank fills a day before I notice",
+        "the twenty-minute stop is now behind me",
+        "ninety minutes back the way I came, in rain"
+      ],
+      "facts": {
+        "day": "one"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "I found somewhere to empty my van's waste tank a day too late. That's twenty minutes off the route, which I would happily have driven. Instead it cost me ninety minutes back the way I came, in rain. That's a whole morning of the trip, for a tank with no gauge. So I built Vantera. It names the day the tank fills and which stop costs least. Now the chore stops eating whole days of the van trip."
+      }
+    },
+    "rationed_showers": {
+      "bullets": {
+        "when": "a week away",
+        "who": "me",
+        "ran_out": "nothing -- I rationed against a number I had invented",
+        "did": "washed cold all week for no reason",
+        "numbers": "a third of the tank came home unused"
+      },
+      "timeline": [
+        "guessed high on what a shower costs",
+        "washed out of a bowl for a week",
+        "came home with a third of the tank still in it"
+      ],
+      "facts": {
+        "shower": "one"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "I rationed showers in the van for a week for no reason. The tank came home a third full, and I had been grim about it. I had guessed high on what a shower costs in this van. That guess cost me a week of washing in a cold bowl. So I built Vantera. It works the water out from what really goes through the tank. Turns out I could have showered like a normal person all week."
+      }
+    },
+    "first_van_no_idea": {
+      "bullets": {
+        "when": "first year of ownership",
+        "who": "me",
+        "ran_out": "everything, in turn, without warning",
+        "did": "learned it one short trip at a time",
+        "numbers": "four tanks; a season of nights"
+      },
+      "timeline": [
+        "first van: four tanks, four numbers, no idea what they meant",
+        "first year: found out by cutting trips short",
+        "eventually learned the rates by hand"
+      ],
+      "facts": {
+        "day": "one"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "My first van was four tanks and absolutely no idea. That build had a number on every tank and nothing about Friday. Then the first year went on finding out, one short trip at a time. That's a whole season of nights I gave away to guessing. So I built Vantera. It reads the tank sizes off the build and gives me a day. Now the first weekend gets a straight day count, not the twentieth."
+      }
+    },
+    "never_the_full_week": {
+      "bullets": {
+        "when": "the first three years",
+        "who": "me",
+        "ran_out": "nothing -- the trips were cut before anything could",
+        "did": "kept the trips to what felt survivable",
+        "numbers": "three years; a seven-day week the van could always do"
+      },
+      "timeline": [
+        "three years of long weekends",
+        "never risked a seven-day trip",
+        "the tanks would have carried it the whole time"
+      ],
+      "facts": {
+        "year": "three",
+        "day": "seven",
+        "night": null
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "I had the van three years before I dared a full week. Not because it couldn't do one, but because I had no way to know. Then every trip was a long weekend that ended a day early. That's three years of nights I never took, for one question. So I built Vantera. It ran all seven days on the tanks I already had. That van was fine all along, and had been for three years."
+      }
+    },
+    "two_am_maths": {
+      "bullets": {
+        "when": "first night of a trip, repeatedly",
+        "who": "me",
+        "ran_out": "sleep, then the trip",
+        "did": "did the sums in my head, badly, at two in the morning",
+        "numbers": "none stated -- the story is that the numbers were unknown"
+      },
+      "timeline": [
+        "first night in a new spot",
+        "awake at two doing tank arithmetic in the dark",
+        "moved on the next morning rather than settle it"
+      ],
+      "facts": {},
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "consequence": "First night in a new spot and I was doing van sums. That's a bad hour for arithmetic, and a worse one to trust. It was the grey tank, the one every wash and shower drains into. Nobody gauges that tank, so it cost me sleep and then a night. So I built Vantera. It counts the water and the grey tank once, and shows its working. Now I sleep in the van better than I used to."
+      }
+    },
+    "wrong_upgrade_four_grand": {
+      "bullets": {
+        "when": "second and third years",
+        "who": "me",
+        "ran_out": "the grey tank, the whole time",
+        "did": "upgraded the battery and the solar instead",
+        "numbers": "four grand; a forty five litre tank"
+      },
+      "timeline": [
+        "spent four thousand pounds on battery and panels",
+        "trips stayed exactly as long as before",
+        "the forty-five litre grey tank was what had been ending them"
+      ],
+      "facts": {
+        "grand": "four",
+        "litre": "forty five",
+        "year": "two"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "I spent four grand on the van solving a problem I never had. Bigger battery, more panels, the lot, because that's what forums do. Meanwhile a forty five litre waste tank was ending every trip. It cost me four grand and two years of nights, for nothing. So I built Vantera. It lets me drag any part bigger and watch which one moves days. A minute of that would have told me what four grand didn't."
+      }
+    },
+    "forty_apps_no_answer": {
+      "bullets": {
+        "when": "across the first two years",
+        "who": "me",
+        "ran_out": "patience",
+        "did": "installed everything, then deleted thirty nine of them",
+        "numbers": "about forty apps"
+      },
+      "timeline": [
+        "about forty vanlife apps on the phone",
+        "none answered how many days the van could stay",
+        "deleted most of them"
+      ],
+      "facts": {},
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "I had about forty vanlife apps on the phone at one point. Apps for spots, apps for taps, two weather ones, a converter. Not one would say how many days the van could stay parked. Which meant guessing, and driving the van home a night early. So I built Vantera. It tells me how long the van has left, and stops there. Thirty nine of the others came off the phone."
+      }
+    },
+    "fridge_took_the_blame": {
+      "bullets": {
+        "when": "second year",
+        "who": "me and my partner",
+        "ran_out": "the battery, every trip",
+        "did": "swapped a fridge that was never the problem",
+        "numbers": "two hundred pounds and a weekend; four brews a day"
+      },
+      "timeline": [
+        "battery going down faster than expected",
+        "replaced the fridge on forum advice",
+        "it was the kettle, four brews a day between two people"
+      ],
+      "facts": {},
+      "cast": [
+        "I",
+        "my partner"
+      ],
+      "tellings": {
+        "founder": "Everyone said the van fridge would kill my battery, so I swapped it. It was the kettle, four brews a day between the two of us. That kettle pulls more in ten minutes than the fridge does all afternoon. That fridge cost me a weekend and two hundred quid, for nothing. So I built Vantera. It breaks the battery day down by what is actually taking it. That fridge had been innocent the whole time."
+      }
+    },
+    "cold_snap_plan_died": {
+      "bullets": {
+        "when": "a booked week",
+        "who": "me",
+        "ran_out": "the battery, after the heater ran all night",
+        "did": "came home two nights early",
+        "numbers": "two nights off a booked week"
+      },
+      "timeline": [
+        "planned the week on Sunday's forecast",
+        "weather turned overnight",
+        "heater on all night, battery never recovered, two nights cut"
+      ],
+      "facts": {
+        "night": "two"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "consequence": "The weather turned overnight and my van plan was rubbish by breakfast. That week was worked out on Sunday, and Tuesday was a different week. That one had the heater on all night and the battery never recovered. It cost me the last two nights of a week I had booked. So I built Vantera. It follows the forecast where the van is parked, not where I set off. Now the day count changes itself while I sleep."
+      }
+    },
+    "march_advice_useless": {
+      "bullets": {
+        "when": "March, most years",
+        "who": "me",
+        "ran_out": "the gas bottle",
+        "did": "avoided March trips for a while",
+        "numbers": "nine days on a bottle; two nights lost"
+      },
+      "timeline": [
+        "March: warm by day, freezing by four in the afternoon",
+        "heater sips gas by day and drinks it by evening",
+        "bottle gone in nine days, two nights lost"
+      ],
+      "facts": {
+        "day": "nine",
+        "night": "two"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "In March my van behaves like neither summer nor winter. That's because every rule of thumb I could find was written in July. Meanwhile the heater sips gas by day and drinks it by four. That's a bottle gone in nine days and two nights lost. So I built Vantera. It uses the real forecast for the actual field, not a season. Now March isn't the part of the year I avoid."
+      }
+    },
+    "water_maths_never_done": {
+      "bullets": {
+        "when": "the first three years",
+        "who": "me and my partner",
+        "ran_out": "fresh water, two days early",
+        "did": "eventually measured a week of fills",
+        "numbers": "about forty litres a day for two people"
+      },
+      "timeline": [
+        "two people, a shower each, washing up, brews",
+        "about forty litres a day, never once counted",
+        "tank runs out two days before expected"
+      ],
+      "facts": {
+        "litre": "forty",
+        "year": "three",
+        "day": "two"
+      },
+      "cast": [
+        "I",
+        "my partner"
+      ],
+      "tellings": {
+        "founder": "Two of us live in the van, with a shower each, washing up and brews. That's about forty litres a day, which I know now. For three years I didn't know it, because nobody sits down to count. And I lost nights I never needed to lose, every summer. So I built Vantera. It keeps the water count running in the background while I drive. That's three years of worry, replaced by a day I can read."
+      }
+    },
+    "checking_the_monitor": {
+      "bullets": {
+        "when": "every trip, for years",
+        "who": "me",
+        "ran_out": "nothing -- the checking was the symptom",
+        "did": "moved a day early rather than find out",
+        "numbers": "eleven readings a day"
+      },
+      "timeline": [
+        "checked the battery monitor about eleven times a day",
+        "none of the readings answered whether Friday worked",
+        "moved on Thursday every time"
+      ],
+      "facts": {},
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "I used to check the van battery monitor eleven times a day. Not because it changed, but because looking felt like doing my bit. Eleven readings, and not one of them said whether Friday worked. And I moved the van on Thursday every time, just in case. So I built Vantera. It gives me one line: how many days the battery and water last. Now I look once in the morning and get on with it."
+      }
+    },
+    "moved_for_nothing": {
+      "bullets": {
+        "when": "most trips",
+        "who": "me",
+        "ran_out": "nothing",
+        "did": "broke camp on a feeling calibrated by one bad trip",
+        "numbers": "three nights"
+      },
+      "timeline": [
+        "half a tank of water, battery barely touched, good weather",
+        "packed up anyway on a feeling",
+        "three nights that could have been stayed"
+      ],
+      "facts": {
+        "night": null
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "consequence": "I broke camp where the van could have stayed three more days. Nobody around, perfect weather, and I packed the van up on a feeling. That van had half a tank of water and a battery barely touched. That feeling cost me three nights, and it does most trips. So I built Vantera. It counts what the van has left and gives a day, not a mood. There's a difference between leaving a spot and being finished."
+      }
+    },
+    "someone_elses_van": {
+      "bullets": {
+        "when": "first two years",
+        "who": "me",
+        "ran_out": "both, at different times",
+        "did": "planned weeks on numbers measured on other people's vans",
+        "numbers": "two nights off the trip"
+      },
+      "timeline": [
+        "took solar figures from a van in Spain",
+        "took water figures from a family of four",
+        "neither survived a British week in my van"
+      ],
+      "facts": {
+        "night": "two"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "I took van advice from people whose vans were nothing like mine. That's solar figures from Spain and water from a family of four. All good advice, and none of it measured on my van. That mismatch cost me a season of trips cut short. So I built Vantera. It measures my van instead of averaging everybody else's. The advice was never wrong, it just wasn't about my van."
+      }
+    },
+    "built_on_a_spec_sheet": {
+      "bullets": {
+        "when": "the build itself",
+        "who": "me",
+        "ran_out": "fresh water, because the tank was chosen on paper",
+        "did": "sealed it in and lived with it for two years",
+        "numbers": "two years of trips, a day short each"
+      },
+      "timeline": [
+        "picked every tank and panel off a spec table",
+        "sealed the build before measuring anything",
+        "two years of trips cut a day short by that table"
+      ],
+      "facts": {
+        "year": "two"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "I built a whole van around a spec sheet I never checked. That's every tank and every panel picked off a table nobody measured. By the time I knew the water was short, it was all sealed in. Two years of trips got cut a day short by that table. So I built Vantera. Now I drag the tank bigger and read the days before I buy. That's ten seconds of dragging against a weekend with a jigsaw."
+      }
+    },
+    "dump_detour_ate_the_day": {
+      "bullets": {
+        "when": "a month with only four days free",
+        "who": "me",
+        "ran_out": "the grey tank",
+        "did": "drove forty minutes the wrong way to the nearest stop",
+        "numbers": "four days a month; one spent emptying"
+      },
+      "timeline": [
+        "four van days that month",
+        "nearest place to empty the grey tank was forty minutes off route",
+        "one of four days spent on the detour"
+      ],
+      "facts": {
+        "day": "four"
+      },
+      "cast": [
+        "I"
+      ],
+      "tellings": {
+        "founder": "I get four van days a month, and I spent one emptying. Not because the chore is long, but the nearest place was wrong. Forty minutes the wrong way, for a waste tank my shower drains into. A quarter of my month, gone on one detour. So I built Vantera. It sorts the stops by how far off my route they really are. Because nearest and least out of the way are different stops."
+      }
+    }
+  }
+}

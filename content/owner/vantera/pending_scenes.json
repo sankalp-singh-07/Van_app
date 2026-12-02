@@ -1,0 +1,484 @@
+{
+  "_": [
+    "GENERATED (`python register_gate.py --scenes`). The answers go",
+    "in stories.json, beside the story, under `scene`.",
+    "",
+    "Five fields, and they are the questions somebody asks when they",
+    "cannot picture what you are telling them:",
+    "",
+    "  when          the day, the season, the trip. A moment, not a",
+    "                duration -- `for years` belongs in `context`.",
+    "  where         the spot, the road, the campsite.",
+    "  who           a role, not an anonym. `my partner`, not",
+    "                `somebody`.",
+    "  what_i_did    what you actually did, in order.",
+    "  what_it_cost  the nights, the money, the detour.",
+    "  what_was_said optional, and the only optional one: not every",
+    "                incident has a quote in it, and inventing one is",
+    "                what this whole schema exists to make impossible.",
+    "",
+    "Nothing here blocks the bank. `corpus.py` is hand-written, so",
+    "every telling that ships was written by a person already. What",
+    "is blocked is writing NEW tellings with the generator, which is",
+    "the only lever on bank size there is."
+  ],
+  "unready": 26,
+  "of": 26,
+  "stories": {
+    "battery_full_water_empty": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "third summer with the van",
+        "who": "me and my partner",
+        "ran_out": "the fresh water tank, on the morning of day three",
+        "did": "drove home early with a battery that had never dropped below three quarters",
+        "numbers": "forty litres a day for two people showering; four nights lost across that summer"
+      },
+      "scene": {
+        "when": "third summer with the van",
+        "where": "",
+        "who": "me and my partner",
+        "what_i_did": "drove home early with a battery that had never dropped below three quarters",
+        "what_it_cost": "forty litres a day for two people showering; four nights lost across that summer",
+        "what_ran_out": "the fresh water tank, on the morning of day three"
+      }
+    },
+    "brochure_said_seven": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "first year with the van",
+        "who": "me",
+        "ran_out": "fresh water, three days before the brochure said it would",
+        "did": "measured two trips' worth of fills",
+        "numbers": "brochure seven days, van does four"
+      },
+      "scene": {
+        "when": "first year with the van",
+        "where": "",
+        "who": "me",
+        "what_i_did": "measured two trips' worth of fills",
+        "what_it_cost": "brochure seven days, van does four",
+        "what_ran_out": "fresh water, three days before the brochure said it would"
+      }
+    },
+    "built_on_a_spec_sheet": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "the build itself",
+        "who": "me",
+        "ran_out": "fresh water, because the tank was chosen on paper",
+        "did": "sealed it in and lived with it for two years",
+        "numbers": "two years of trips, a day short each"
+      },
+      "scene": {
+        "when": "the build itself",
+        "where": "",
+        "who": "me",
+        "what_i_did": "sealed it in and lived with it for two years",
+        "what_it_cost": "two years of trips, a day short each",
+        "what_ran_out": "fresh water, because the tank was chosen on paper"
+      }
+    },
+    "checking_the_monitor": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "every trip, for years",
+        "who": "me",
+        "ran_out": "nothing -- the checking was the symptom",
+        "did": "moved a day early rather than find out",
+        "numbers": "eleven readings a day"
+      },
+      "scene": {
+        "when": "every trip, for years",
+        "where": "",
+        "who": "me",
+        "what_i_did": "moved a day early rather than find out",
+        "what_it_cost": "eleven readings a day",
+        "what_ran_out": "nothing -- the checking was the symptom"
+      }
+    },
+    "cold_snap_plan_died": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "a booked week",
+        "who": "me",
+        "ran_out": "the battery, after the heater ran all night",
+        "did": "came home two nights early",
+        "numbers": "two nights off a booked week"
+      },
+      "scene": {
+        "when": "a booked week",
+        "where": "",
+        "who": "me",
+        "what_i_did": "came home two nights early",
+        "what_it_cost": "two nights off a booked week",
+        "what_ran_out": "the battery, after the heater ran all night"
+      }
+    },
+    "dump_detour_ate_the_day": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "a month with only four days free",
+        "who": "me",
+        "ran_out": "the grey tank",
+        "did": "drove forty minutes the wrong way to the nearest stop",
+        "numbers": "four days a month; one spent emptying"
+      },
+      "scene": {
+        "when": "a month with only four days free",
+        "where": "",
+        "who": "me",
+        "what_i_did": "drove forty minutes the wrong way to the nearest stop",
+        "what_it_cost": "four days a month; one spent emptying",
+        "what_ran_out": "the grey tank"
+      }
+    },
+    "dump_station_day_late": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "a wet week",
+        "who": "me",
+        "ran_out": "the grey tank, one day before I looked for a stop",
+        "did": "drove ninety minutes backwards to empty it",
+        "numbers": "twenty minutes if on time, ninety if a day late"
+      },
+      "scene": {
+        "when": "a wet week",
+        "where": "",
+        "who": "me",
+        "what_i_did": "drove ninety minutes backwards to empty it",
+        "what_it_cost": "twenty minutes if on time, ninety if a day late",
+        "what_ran_out": "the grey tank, one day before I looked for a stop"
+      }
+    },
+    "february_gas_bottle": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "February, every year",
+        "who": "me",
+        "ran_out": "the propane bottle, with the heater running overnight",
+        "did": "drove out to refill mid-trip, twice",
+        "numbers": "a bottle that lasts a month in August lasts about nine days in February; two days off the trip"
+      },
+      "scene": {
+        "when": "February, every year",
+        "where": "",
+        "who": "me",
+        "what_i_did": "drove out to refill mid-trip, twice",
+        "what_it_cost": "a bottle that lasts a month in August lasts about nine days in February; two days off the trip",
+        "what_ran_out": "the propane bottle, with the heater running overnight"
+      }
+    },
+    "ferry_booked_for_sunday": {
+      "why": "the scene is unwritten: when, where, who, what_i_did, what_it_cost. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {},
+      "scene": {}
+    },
+    "first_van_no_idea": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "first year of ownership",
+        "who": "me",
+        "ran_out": "everything, in turn, without warning",
+        "did": "learned it one short trip at a time",
+        "numbers": "four tanks; a season of nights"
+      },
+      "scene": {
+        "when": "first year of ownership",
+        "where": "",
+        "who": "me",
+        "what_i_did": "learned it one short trip at a time",
+        "what_it_cost": "four tanks; a season of nights",
+        "what_ran_out": "everything, in turn, without warning"
+      }
+    },
+    "forty_apps_no_answer": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "across the first two years",
+        "who": "me",
+        "ran_out": "patience",
+        "did": "installed everything, then deleted thirty nine of them",
+        "numbers": "about forty apps"
+      },
+      "scene": {
+        "when": "across the first two years",
+        "where": "",
+        "who": "me",
+        "what_i_did": "installed everything, then deleted thirty nine of them",
+        "what_it_cost": "about forty apps",
+        "what_ran_out": "patience"
+      }
+    },
+    "fridge_took_the_blame": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "second year",
+        "who": "me and my partner",
+        "ran_out": "the battery, every trip",
+        "did": "swapped a fridge that was never the problem",
+        "numbers": "two hundred pounds and a weekend; four brews a day"
+      },
+      "scene": {
+        "when": "second year",
+        "where": "",
+        "who": "me and my partner",
+        "what_i_did": "swapped a fridge that was never the problem",
+        "what_it_cost": "two hundred pounds and a weekend; four brews a day",
+        "what_ran_out": "the battery, every trip"
+      }
+    },
+    "gauge_stuck_at_third": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "most trips",
+        "who": "me",
+        "ran_out": "fresh water, with no warning from the gauge",
+        "did": "learned not to trust the last third",
+        "numbers": "two days on a third of a tank, then empty"
+      },
+      "scene": {
+        "when": "most trips",
+        "where": "",
+        "who": "me",
+        "what_i_did": "learned not to trust the last third",
+        "what_it_cost": "two days on a third of a tank, then empty",
+        "what_ran_out": "fresh water, with no warning from the gauge"
+      }
+    },
+    "grey_tank_packed_me_up": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "the best spot of that year",
+        "who": "me",
+        "ran_out": "the grey tank -- the one the sink and shower drain into",
+        "did": "left on night two rather than wash out of a bowl",
+        "numbers": "four nights lost to it that year; three years of building around the battery instead"
+      },
+      "scene": {
+        "when": "the best spot of that year",
+        "where": "",
+        "who": "me",
+        "what_i_did": "left on night two rather than wash out of a bowl",
+        "what_it_cost": "four nights lost to it that year; three years of building around the battery instead",
+        "what_ran_out": "the grey tank -- the one the sink and shower drain into"
+      }
+    },
+    "left_early_just_in_case": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "repeatedly, most trips",
+        "who": "me",
+        "ran_out": "nothing -- that is the point",
+        "did": "packed up early on a safety margin",
+        "numbers": "two nights that could have been stayed"
+      },
+      "scene": {
+        "when": "repeatedly, most trips",
+        "where": "",
+        "who": "me",
+        "what_i_did": "packed up early on a safety margin",
+        "what_it_cost": "two nights that could have been stayed",
+        "what_ran_out": "nothing -- that is the point"
+      }
+    },
+    "march_advice_useless": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "March, most years",
+        "who": "me",
+        "ran_out": "the gas bottle",
+        "did": "avoided March trips for a while",
+        "numbers": "nine days on a bottle; two nights lost"
+      },
+      "scene": {
+        "when": "March, most years",
+        "where": "",
+        "who": "me",
+        "what_i_did": "avoided March trips for a while",
+        "what_it_cost": "nine days on a bottle; two nights lost",
+        "what_ran_out": "the gas bottle"
+      }
+    },
+    "moved_for_nothing": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "most trips",
+        "who": "me",
+        "ran_out": "nothing",
+        "did": "broke camp on a feeling calibrated by one bad trip",
+        "numbers": "three nights"
+      },
+      "scene": {
+        "when": "most trips",
+        "where": "",
+        "who": "me",
+        "what_i_did": "broke camp on a feeling calibrated by one bad trip",
+        "what_it_cost": "three nights",
+        "what_ran_out": "nothing"
+      }
+    },
+    "never_the_full_week": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "the first three years",
+        "who": "me",
+        "ran_out": "nothing -- the trips were cut before anything could",
+        "did": "kept the trips to what felt survivable",
+        "numbers": "three years; a seven-day week the van could always do"
+      },
+      "scene": {
+        "when": "the first three years",
+        "where": "",
+        "who": "me",
+        "what_i_did": "kept the trips to what felt survivable",
+        "what_it_cost": "three years; a seven-day week the van could always do",
+        "what_ran_out": "nothing -- the trips were cut before anything could"
+      }
+    },
+    "no_signal_dead_apps": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "a trip that started with a ferry",
+        "who": "me",
+        "ran_out": "signal, and then the ability to check anything",
+        "did": "guessed, and drove out earlier than needed",
+        "numbers": "two hours past the last bar"
+      },
+      "scene": {
+        "when": "a trip that started with a ferry",
+        "where": "",
+        "who": "me",
+        "what_i_did": "guessed, and drove out earlier than needed",
+        "what_it_cost": "two hours past the last bar",
+        "what_ran_out": "signal, and then the ability to check anything"
+      }
+    },
+    "partner_argument": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "every trip, the same night",
+        "who": "me and my partner",
+        "ran_out": "nothing -- the argument is about what is left",
+        "did": "deferred to whoever was more cautious",
+        "numbers": "two versus four days; one number on a screen"
+      },
+      "scene": {
+        "when": "every trip, the same night",
+        "where": "",
+        "who": "me and my partner",
+        "what_i_did": "deferred to whoever was more cautious",
+        "what_it_cost": "two versus four days; one number on a screen",
+        "what_ran_out": "nothing -- the argument is about what is left"
+      }
+    },
+    "rationed_showers": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "a week away",
+        "who": "me",
+        "ran_out": "nothing -- I rationed against a number I had invented",
+        "did": "washed cold all week for no reason",
+        "numbers": "a third of the tank came home unused"
+      },
+      "scene": {
+        "when": "a week away",
+        "where": "",
+        "who": "me",
+        "what_i_did": "washed cold all week for no reason",
+        "what_it_cost": "a third of the tank came home unused",
+        "what_ran_out": "nothing -- I rationed against a number I had invented"
+      }
+    },
+    "solar_bought_nothing": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "second year with the van",
+        "who": "me",
+        "ran_out": "the battery, two days into every trip",
+        "did": "bought more solar, then found it changed nothing under cloud",
+        "numbers": "four hundred pounds; zero extra nights"
+      },
+      "scene": {
+        "when": "second year with the van",
+        "where": "",
+        "who": "me",
+        "what_i_did": "bought more solar, then found it changed nothing under cloud",
+        "what_it_cost": "four hundred pounds; zero extra nights",
+        "what_ran_out": "the battery, two days into every trip"
+      }
+    },
+    "someone_elses_van": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "first two years",
+        "who": "me",
+        "ran_out": "both, at different times",
+        "did": "planned weeks on numbers measured on other people's vans",
+        "numbers": "two nights off the trip"
+      },
+      "scene": {
+        "when": "first two years",
+        "where": "",
+        "who": "me",
+        "what_i_did": "planned weeks on numbers measured on other people's vans",
+        "what_it_cost": "two nights off the trip",
+        "what_ran_out": "both, at different times"
+      }
+    },
+    "two_am_maths": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "first night of a trip, repeatedly",
+        "who": "me",
+        "ran_out": "sleep, then the trip",
+        "did": "did the sums in my head, badly, at two in the morning",
+        "numbers": "none stated -- the story is that the numbers were unknown"
+      },
+      "scene": {
+        "when": "first night of a trip, repeatedly",
+        "where": "",
+        "who": "me",
+        "what_i_did": "did the sums in my head, badly, at two in the morning",
+        "what_it_cost": "none stated -- the story is that the numbers were unknown",
+        "what_ran_out": "sleep, then the trip"
+      }
+    },
+    "water_maths_never_done": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "the first three years",
+        "who": "me and my partner",
+        "ran_out": "fresh water, two days early",
+        "did": "eventually measured a week of fills",
+        "numbers": "about forty litres a day for two people"
+      },
+      "scene": {
+        "when": "the first three years",
+        "where": "",
+        "who": "me and my partner",
+        "what_i_did": "eventually measured a week of fills",
+        "what_it_cost": "about forty litres a day for two people",
+        "what_ran_out": "fresh water, two days early"
+      }
+    },
+    "wrong_upgrade_four_grand": {
+      "why": "the scene is unwritten: where. A story told from bullets comes out as bullets -- fill these in from the one moment it happened, or leave the story unshipped",
+      "bullets": {
+        "when": "second and third years",
+        "who": "me",
+        "ran_out": "the grey tank, the whole time",
+        "did": "upgraded the battery and the solar instead",
+        "numbers": "four grand; a forty five litre tank"
+      },
+      "scene": {
+        "when": "second and third years",
+        "where": "",
+        "who": "me",
+        "what_i_did": "upgraded the battery and the solar instead",
+        "what_it_cost": "four grand; a forty five litre tank",
+        "what_ran_out": "the grey tank, the whole time"
+      }
+    }
+  }
+}

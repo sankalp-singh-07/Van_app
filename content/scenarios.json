@@ -1,0 +1,6482 @@
+[
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "solo-winter-small-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "c4d002db",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "solo-winter-small-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "c3d1ba36",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "solo-winter-small-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "da8ffb33",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "solo-winter-small-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "9733cf5e",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "solo-winter-small-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "92e380b9",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "solo-winter-small-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "33f0313e",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "solo-winter-mid-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "b166d0a4",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "solo-winter-mid-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "1e03fc75",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "solo-winter-mid-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "1ca0e9c5",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "solo-winter-mid-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "f1a42a8b",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "solo-winter-mid-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "d9ab7a3d",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "solo-winter-mid-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "a68f07fd",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "solo-winter-big-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "b3c4fcbf",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "solo-winter-big-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "ba270276",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "solo-winter-big-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "e6cc72b7",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "solo-winter-big-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "c9f67edc",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "solo-winter-big-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "51bae5c6",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "solo-winter-big-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "2c8f6308",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "solo-shoulder-small-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "87f3bd8b",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "solo-shoulder-small-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "df29b069",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "solo-shoulder-small-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "38bad2c5",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "solo-shoulder-small-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "551f9c81",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "solo-shoulder-small-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "656f7ffe",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "solo-shoulder-small-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "51bc5aec",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "solo-shoulder-mid-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "13408542",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "solo-shoulder-mid-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "10c426b8",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "solo-shoulder-mid-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "7de19db5",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "solo-shoulder-mid-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "b410e5ad",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "solo-shoulder-mid-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "9589be92",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "solo-shoulder-mid-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "44a59008",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "solo-shoulder-big-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "48c55eee",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "solo-shoulder-big-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "e5fbfaf4",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "solo-shoulder-big-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "14ba87e3",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "solo-shoulder-big-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "c3c90a0f",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "solo-shoulder-big-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "d36bed97",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "solo-shoulder-big-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "420feeca",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "solo-summer-small-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "d08776d6",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "solo-summer-small-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "2397a513",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "solo-summer-small-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "a8e89f2e",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "solo-summer-small-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "99772510",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "solo-summer-small-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "4f9ab18e",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "solo-summer-small-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "a963184c",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "solo-summer-mid-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "0e37e9c1",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "solo-summer-mid-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "2d849e9d",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "solo-summer-mid-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "2a5fbacb",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "solo-summer-mid-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "4fba17c1",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "solo-summer-mid-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "2f7ee59b",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "solo-summer-mid-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "f9687704",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "solo-summer-big-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "9ba198c0",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "solo-summer-big-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "6c27b892",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "solo-summer-big-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "c6cbbc73",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "solo-summer-big-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "06bc6cb9",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "solo-summer-big-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "90fa8c3f",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "solo",
+  "use": 0.55,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "solo-summer-big-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "a2e14ad0",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "duo-winter-small-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "8fe29184",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "duo-winter-small-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "808c4ab4",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "duo-winter-small-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "713301a3",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "duo-winter-small-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "9abeaaf7",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "duo-winter-small-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "beb9accd",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "duo-winter-small-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "be51c00d",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "duo-winter-mid-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "527414ef",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "duo-winter-mid-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "5f02145a",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "duo-winter-mid-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "aeb68c55",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "duo-winter-mid-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "36c9fb0a",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "duo-winter-mid-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "7d520a8e",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "duo-winter-mid-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "207133a7",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "duo-winter-big-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "963c89f0",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "duo-winter-big-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "6c650180",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "duo-winter-big-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "4225c9e3",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "duo-winter-big-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "95096295",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "duo-winter-big-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "85b623cc",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "duo-winter-big-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "8c0de93f",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "duo-shoulder-small-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "bab8f6fd",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "duo-shoulder-small-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "eee5c169",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "duo-shoulder-small-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "16143183",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "duo-shoulder-small-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "ced19515",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "duo-shoulder-small-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "a5725058",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "duo-shoulder-small-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "88a31ab6",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "duo-shoulder-mid-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "97a8073c",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "duo-shoulder-mid-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "db0d96b3",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "duo-shoulder-mid-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "237a4568",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "duo-shoulder-mid-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "8de9eb9f",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "duo-shoulder-mid-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "7b4ed975",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "duo-shoulder-mid-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "48ea02a7",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "duo-shoulder-big-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "948d977f",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "duo-shoulder-big-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "ef751c9a",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "duo-shoulder-big-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "670c4768",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "duo-shoulder-big-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "82bfd899",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "duo-shoulder-big-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "0ff1ef3d",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "duo-shoulder-big-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "faa82b0a",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "duo-summer-small-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "79e07857",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "duo-summer-small-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "7d958f04",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "duo-summer-small-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "28458e69",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "duo-summer-small-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "63d8d629",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "duo-summer-small-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "00b43741",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "duo-summer-small-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "2c90b1a3",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "duo-summer-mid-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "362291a4",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "duo-summer-mid-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "fca9ec0d",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "duo-summer-mid-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "fb1fdaca",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "duo-summer-mid-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "f348bb48",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "duo-summer-mid-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "574bce20",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "duo-summer-mid-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "64e0a3a4",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "duo-summer-big-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "2f6fe821",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "duo-summer-big-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "f9c53145",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "duo-summer-big-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "55feb8d7",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "duo-summer-big-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "631ce112",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "duo-summer-big-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "41e2574d",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "duo",
+  "use": 1.0,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "duo-summer-big-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "a4592e7d",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "family-winter-small-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "d9bd2d17",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "family-winter-small-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "5f5f066e",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "family-winter-small-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "00ae9d34",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "family-winter-small-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "8aeabfff",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "family-winter-small-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "349f0ef5",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "family-winter-small-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "ea58b48c",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "family-winter-mid-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "71754299",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "family-winter-mid-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "6b9fd775",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "family-winter-mid-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "d2b3ac63",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "family-winter-mid-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "ff617945",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "family-winter-mid-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "ce66ba66",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "family-winter-mid-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "e6e69278",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "family-winter-big-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "8c1ee239",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "family-winter-big-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "3ef168ea",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "family-winter-big-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "d2e25ff4",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "family-winter-big-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "438416a2",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "family-winter-big-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "78288540",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   1.1,
+   0.9,
+   1.4,
+   0.7,
+   1.2,
+   1.6,
+   1.0
+  ],
+  "temp": [
+   4.0,
+   2.0,
+   6.0,
+   1.0,
+   3.0,
+   7.0,
+   5.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "family-winter-big-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "685a0483",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "family-shoulder-small-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "164e434e",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "family-shoulder-small-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "3720d92d",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "family-shoulder-small-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "06b808a5",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "family-shoulder-small-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "57fff8c5",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "family-shoulder-small-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "18679ef4",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "family-shoulder-small-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "91225e66",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "family-shoulder-mid-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "a84f7ff0",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "family-shoulder-mid-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "45e1f5f8",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "family-shoulder-mid-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "0742b197",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "family-shoulder-mid-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "b18e32fd",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "family-shoulder-mid-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "96024c85",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "family-shoulder-mid-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "6d205b19",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "family-shoulder-big-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "6ff576e2",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "family-shoulder-big-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "dbf15317",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "family-shoulder-big-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "0ac6c0e8",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "family-shoulder-big-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "9d0f6f18",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "family-shoulder-big-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "d8cc09cb",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   3.4,
+   2.8,
+   4.1,
+   2.2,
+   3.9,
+   4.4,
+   3.1
+  ],
+  "temp": [
+   12.0,
+   10.0,
+   14.0,
+   9.0,
+   13.0,
+   15.0,
+   11.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "family-shoulder-big-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "85b95885",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "family-summer-small-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "917fd6ce",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "family-summer-small-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "36f68734",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "family-summer-small-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "2fc5f028",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "family-summer-small-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "d9539502",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "family-summer-small-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "e4ac85a9",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 60,
+  "grey": 30,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "family-summer-small-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "1c71601b",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "family-summer-mid-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "dafe7f58",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "family-summer-mid-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "1146ad15",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "family-summer-mid-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "a48ba323",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "family-summer-mid-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "7b581fce",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "family-summer-mid-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "b0cbb748",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 100,
+  "grey": 45,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "family-summer-mid-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "76f75f35",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": true,
+  "id": "family-summer-big-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "hash": "5e276777",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 100,
+  "solar": 200,
+  "propaneHeat": false,
+  "id": "family-summer-big-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "hash": "81d56c8c",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": true,
+  "id": "family-summer-big-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "hash": "1fe13a9e",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 200,
+  "solar": 400,
+  "propaneHeat": false,
+  "id": "family-summer-big-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "hash": "03c3d13a",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": true,
+  "id": "family-summer-big-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "hash": "cf15ed06",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ },
+ {
+  "crew": "kids",
+  "use": 1.6,
+  "sun": [
+   5.8,
+   6.1,
+   4.4,
+   2.9,
+   5.2,
+   6.4,
+   6.0
+  ],
+  "temp": [
+   19.0,
+   21.0,
+   17.0,
+   14.0,
+   18.0,
+   22.0,
+   23.0
+  ],
+  "fresh": 160,
+  "grey": 70,
+  "battery": 300,
+  "solar": 700,
+  "propaneHeat": false,
+  "id": "family-summer-big-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "hash": "3115d8d3",
+  "screens": [
+   "home"
+  ],
+  "frames": 240
+ }
+]

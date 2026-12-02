@@ -1,0 +1,930 @@
+{
+  "app": "vantera",
+  "recorded": "2026-08-23",
+  "signed_off_by": "",
+  "provenance": [
+    "Phase 0.2. `cast`, `timeline` and `facts` are the skeleton the engine is",
+    "allowed to prose-ify; nothing outside them may be invented in a telling.",
+    "",
+    "`bullets` on an anecdotal story were EXTRACTED from the paragraph that",
+    "already existed in tool/reels/corpus.py -- they are not owner testimony",
+    "yet, which is exactly why every one of them carries `signed: false`.",
+    "Phase 0.4 says a draft is confirmed or cut: these are cut, into",
+    "pending_signoff.json, and the `you`/`demo` tellings (which claim nobody's",
+    "trip) carry the bank until somebody reads them and signs.",
+    "",
+    "To sign one: check the bullets against what actually happened, fix them,",
+    "set `signed: true`. The anecdotal frames of that story ship from the next",
+    "build with no other change."
+  ],
+  "stories": {
+    "battery_full_water_empty": {
+      "signed": false,
+      "cast": [
+        "I",
+        "my partner"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you",
+          "the other person in the van"
+        ]
+      },
+      "timeline": [
+        "day 1: parked up with a full battery and a full fresh tank",
+        "day 3: fresh water gone, battery barely touched",
+        "day 3: drove home a day and a half early"
+      ],
+      "facts": {
+        "day": "three",
+        "night": "four",
+        "litre": "forty"
+      },
+      "bullets": {
+        "when": "third summer with the van",
+        "who": "me and my partner",
+        "ran_out": "the fresh water tank, on the morning of day three",
+        "did": "drove home early with a battery that had never dropped below three quarters",
+        "numbers": "forty litres a day for two people showering; four nights lost across that summer"
+      },
+      "scene": {
+        "when": "third summer with the van",
+        "where": "",
+        "who": "me and my partner",
+        "what_i_did": "drove home early with a battery that had never dropped below three quarters",
+        "what_it_cost": "forty litres a day for two people showering; four nights lost across that summer",
+        "what_ran_out": "the fresh water tank, on the morning of day three"
+      }
+    },
+    "grey_tank_packed_me_up": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ],
+        "demo": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "night 1: parked at the best spot of the year",
+        "night 2: grey tank full, nowhere to empty it",
+        "night 2: packed up and left"
+      ],
+      "facts": {
+        "night": null,
+        "year": "three",
+        "day": "three"
+      },
+      "facts_note": "night is null on purpose: 'night two' is when this trip ended and 'four nights' is what the tank has cost across the year. Two counts, both true.",
+      "bullets": {
+        "when": "the best spot of that year",
+        "who": "me",
+        "ran_out": "the grey tank -- the one the sink and shower drain into",
+        "did": "left on night two rather than wash out of a bowl",
+        "numbers": "four nights lost to it that year; three years of building around the battery instead"
+      },
+      "scene": {
+        "when": "the best spot of that year",
+        "where": "",
+        "who": "me",
+        "what_i_did": "left on night two rather than wash out of a bowl",
+        "what_it_cost": "four nights lost to it that year; three years of building around the battery instead",
+        "what_ran_out": "the grey tank -- the one the sink and shower drain into"
+      }
+    },
+    "february_gas_bottle": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ],
+        "demo": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "before: one gas bottle, a routine that works from April to October",
+        "first cold week: heater running all night",
+        "day 9: bottle empty, two days early"
+      ],
+      "facts": {
+        "day": null,
+        "night": "two"
+      },
+      "facts_note": "day is null: 'nine days' is how long the bottle lasts in the cold and 'two days' is what the trip loses. Different counts of different things.",
+      "bullets": {
+        "when": "February, every year",
+        "who": "me",
+        "ran_out": "the propane bottle, with the heater running overnight",
+        "did": "drove out to refill mid-trip, twice",
+        "numbers": "a bottle that lasts a month in August lasts about nine days in February; two days off the trip"
+      },
+      "scene": {
+        "when": "February, every year",
+        "where": "",
+        "who": "me",
+        "what_i_did": "drove out to refill mid-trip, twice",
+        "what_it_cost": "a bottle that lasts a month in August lasts about nine days in February; two days off the trip",
+        "what_ran_out": "the propane bottle, with the heater running overnight"
+      }
+    },
+    "solar_bought_nothing": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ],
+        "demo": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "before: going flat two days into every trip",
+        "bought four hundred pounds of extra panel",
+        "after: still flat two days in, because the bad days were overcast"
+      ],
+      "facts": {
+        "day": null,
+        "night": null
+      },
+      "facts_note": "day is null: two days is how long it took to go flat and four days is the length of the trip that got cut. night is null for the same reason -- the panels bought zero and the tank bought one.",
+      "bullets": {
+        "when": "second year with the van",
+        "who": "me",
+        "ran_out": "the battery, two days into every trip",
+        "did": "bought more solar, then found it changed nothing under cloud",
+        "numbers": "four hundred pounds; zero extra nights"
+      },
+      "scene": {
+        "when": "second year with the van",
+        "where": "",
+        "who": "me",
+        "what_i_did": "bought more solar, then found it changed nothing under cloud",
+        "what_it_cost": "four hundred pounds; zero extra nights",
+        "what_ran_out": "the battery, two days into every trip"
+      }
+    },
+    "left_early_just_in_case": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "consequence": [
+          "I"
+        ]
+      },
+      "timeline": [
+        "parked somewhere good with half a tank and an untouched battery",
+        "no warning light, nothing close to empty",
+        "left a day early anyway, on the margin rather than on a number"
+      ],
+      "facts": {
+        "day": "two"
+      },
+      "bullets": {
+        "when": "repeatedly, most trips",
+        "who": "me",
+        "ran_out": "nothing -- that is the point",
+        "did": "packed up early on a safety margin",
+        "numbers": "two nights that could have been stayed"
+      },
+      "scene": {
+        "when": "repeatedly, most trips",
+        "where": "",
+        "who": "me",
+        "what_i_did": "packed up early on a safety margin",
+        "what_it_cost": "two nights that could have been stayed",
+        "what_ran_out": "nothing -- that is the point"
+      }
+    },
+    "brochure_said_seven": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "bought on a spec that claimed seven days off grid",
+        "first two trips: water gone on day four",
+        "worked out the brochure assumed somebody who showers less"
+      ],
+      "facts": {
+        "day": null
+      },
+      "facts_note": "day is null: seven is the brochure's claim and four is the real one. The story IS the gap between them.",
+      "bullets": {
+        "when": "first year with the van",
+        "who": "me",
+        "ran_out": "fresh water, three days before the brochure said it would",
+        "did": "measured two trips' worth of fills",
+        "numbers": "brochure seven days, van does four"
+      },
+      "scene": {
+        "when": "first year with the van",
+        "where": "",
+        "who": "me",
+        "what_i_did": "measured two trips' worth of fills",
+        "what_it_cost": "brochure seven days, van does four",
+        "what_ran_out": "fresh water, three days before the brochure said it would"
+      }
+    },
+    "partner_argument": {
+      "signed": false,
+      "cast": [
+        "I",
+        "my partner"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you",
+          "somebody else in your van"
+        ]
+      },
+      "timeline": [
+        "same night of every trip: how much water is left",
+        "two guesses, no way to settle it",
+        "the cautious guess wins and the trip ends early"
+      ],
+      "facts": {
+        "day": null
+      },
+      "facts_note": "day is null: 'two days' and 'four days' are the two guesses and 'one day' is the readout that ends the argument.",
+      "bullets": {
+        "when": "every trip, the same night",
+        "who": "me and my partner",
+        "ran_out": "nothing -- the argument is about what is left",
+        "did": "deferred to whoever was more cautious",
+        "numbers": "two versus four days; one number on a screen"
+      },
+      "scene": {
+        "when": "every trip, the same night",
+        "where": "",
+        "who": "me and my partner",
+        "what_i_did": "deferred to whoever was more cautious",
+        "what_it_cost": "two versus four days; one number on a screen",
+        "what_ran_out": "nothing -- the argument is about what is left"
+      }
+    },
+    "gauge_stuck_at_third": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "gauge reads a third for two days running",
+        "third morning it reads empty",
+        "trip ends on the morning the gauge finally moves"
+      ],
+      "facts": {
+        "day": "two"
+      },
+      "bullets": {
+        "when": "most trips",
+        "who": "me",
+        "ran_out": "fresh water, with no warning from the gauge",
+        "did": "learned not to trust the last third",
+        "numbers": "two days on a third of a tank, then empty"
+      },
+      "scene": {
+        "when": "most trips",
+        "where": "",
+        "who": "me",
+        "what_i_did": "learned not to trust the last third",
+        "what_it_cost": "two days on a third of a tank, then empty",
+        "what_ran_out": "fresh water, with no warning from the gauge"
+      }
+    },
+    "no_signal_dead_apps": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ],
+        "demo": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "two hours off the ferry, no phone signal",
+        "every app that needed the network stopped working",
+        "back to guessing the water on the night it mattered"
+      ],
+      "facts": {
+        "hour": "two"
+      },
+      "bullets": {
+        "when": "a trip that started with a ferry",
+        "who": "me",
+        "ran_out": "signal, and then the ability to check anything",
+        "did": "guessed, and drove out earlier than needed",
+        "numbers": "two hours past the last bar"
+      },
+      "scene": {
+        "when": "a trip that started with a ferry",
+        "where": "",
+        "who": "me",
+        "what_i_did": "guessed, and drove out earlier than needed",
+        "what_it_cost": "two hours past the last bar",
+        "what_ran_out": "signal, and then the ability to check anything"
+      }
+    },
+    "dump_station_day_late": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "grey tank fills a day before I notice",
+        "the twenty-minute stop is now behind me",
+        "ninety minutes back the way I came, in rain"
+      ],
+      "facts": {
+        "day": "one"
+      },
+      "bullets": {
+        "when": "a wet week",
+        "who": "me",
+        "ran_out": "the grey tank, one day before I looked for a stop",
+        "did": "drove ninety minutes backwards to empty it",
+        "numbers": "twenty minutes if on time, ninety if a day late"
+      },
+      "scene": {
+        "when": "a wet week",
+        "where": "",
+        "who": "me",
+        "what_i_did": "drove ninety minutes backwards to empty it",
+        "what_it_cost": "twenty minutes if on time, ninety if a day late",
+        "what_ran_out": "the grey tank, one day before I looked for a stop"
+      }
+    },
+    "rationed_showers": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "guessed high on what a shower costs",
+        "washed out of a bowl for a week",
+        "came home with a third of the tank still in it"
+      ],
+      "facts": {
+        "shower": "one"
+      },
+      "bullets": {
+        "when": "a week away",
+        "who": "me",
+        "ran_out": "nothing -- I rationed against a number I had invented",
+        "did": "washed cold all week for no reason",
+        "numbers": "a third of the tank came home unused"
+      },
+      "scene": {
+        "when": "a week away",
+        "where": "",
+        "who": "me",
+        "what_i_did": "washed cold all week for no reason",
+        "what_it_cost": "a third of the tank came home unused",
+        "what_ran_out": "nothing -- I rationed against a number I had invented"
+      }
+    },
+    "first_van_no_idea": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "first van: four tanks, four numbers, no idea what they meant",
+        "first year: found out by cutting trips short",
+        "eventually learned the rates by hand"
+      ],
+      "facts": {
+        "day": "one"
+      },
+      "bullets": {
+        "when": "first year of ownership",
+        "who": "me",
+        "ran_out": "everything, in turn, without warning",
+        "did": "learned it one short trip at a time",
+        "numbers": "four tanks; a season of nights"
+      },
+      "scene": {
+        "when": "first year of ownership",
+        "where": "",
+        "who": "me",
+        "what_i_did": "learned it one short trip at a time",
+        "what_it_cost": "four tanks; a season of nights",
+        "what_ran_out": "everything, in turn, without warning"
+      }
+    },
+    "never_the_full_week": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "three years of long weekends",
+        "never risked a seven-day trip",
+        "the tanks would have carried it the whole time"
+      ],
+      "facts": {
+        "year": "three",
+        "day": "seven",
+        "night": null
+      },
+      "facts_note": "night is null: the trips lost are \"two or three nights a year\", which is a range the owner states as a range. A pin would make one of the two tellings wrong for saying what the other says.",
+      "bullets": {
+        "when": "the first three years",
+        "who": "me",
+        "ran_out": "nothing -- the trips were cut before anything could",
+        "did": "kept the trips to what felt survivable",
+        "numbers": "three years; a seven-day week the van could always do"
+      },
+      "scene": {
+        "when": "the first three years",
+        "where": "",
+        "who": "me",
+        "what_i_did": "kept the trips to what felt survivable",
+        "what_it_cost": "three years; a seven-day week the van could always do",
+        "what_ran_out": "nothing -- the trips were cut before anything could"
+      }
+    },
+    "two_am_maths": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ],
+        "demo": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "first night in a new spot",
+        "awake at two doing tank arithmetic in the dark",
+        "moved on the next morning rather than settle it"
+      ],
+      "facts": {},
+      "bullets": {
+        "when": "first night of a trip, repeatedly",
+        "who": "me",
+        "ran_out": "sleep, then the trip",
+        "did": "did the sums in my head, badly, at two in the morning",
+        "numbers": "none stated -- the story is that the numbers were unknown"
+      },
+      "scene": {
+        "when": "first night of a trip, repeatedly",
+        "where": "",
+        "who": "me",
+        "what_i_did": "did the sums in my head, badly, at two in the morning",
+        "what_it_cost": "none stated -- the story is that the numbers were unknown",
+        "what_ran_out": "sleep, then the trip"
+      }
+    },
+    "wrong_upgrade_four_grand": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ],
+        "demo": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "spent four thousand pounds on battery and panels",
+        "trips stayed exactly as long as before",
+        "the forty-five litre grey tank was what had been ending them"
+      ],
+      "facts": {
+        "grand": "four",
+        "litre": "forty five",
+        "year": "two",
+        "night": null
+      },
+      "facts_note": "night is null: the battery adds none, the waste tank adds two, and the whole story is that the two figures are different.",
+      "bullets": {
+        "when": "second and third years",
+        "who": "me",
+        "ran_out": "the grey tank, the whole time",
+        "did": "upgraded the battery and the solar instead",
+        "numbers": "four grand; a forty five litre tank"
+      },
+      "scene": {
+        "when": "second and third years",
+        "where": "",
+        "who": "me",
+        "what_i_did": "upgraded the battery and the solar instead",
+        "what_it_cost": "four grand; a forty five litre tank",
+        "what_ran_out": "the grey tank, the whole time"
+      }
+    },
+    "forty_apps_no_answer": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "about forty vanlife apps on the phone",
+        "none answered how many days the van could stay",
+        "deleted most of them"
+      ],
+      "facts": {},
+      "bullets": {
+        "when": "across the first two years",
+        "who": "me",
+        "ran_out": "patience",
+        "did": "installed everything, then deleted thirty nine of them",
+        "numbers": "about forty apps"
+      },
+      "scene": {
+        "when": "across the first two years",
+        "where": "",
+        "who": "me",
+        "what_i_did": "installed everything, then deleted thirty nine of them",
+        "what_it_cost": "about forty apps",
+        "what_ran_out": "patience"
+      }
+    },
+    "fridge_took_the_blame": {
+      "signed": false,
+      "cast": [
+        "I",
+        "my partner"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "battery going down faster than expected",
+        "replaced the fridge on forum advice",
+        "it was the kettle, four brews a day between two people"
+      ],
+      "facts": {},
+      "bullets": {
+        "when": "second year",
+        "who": "me and my partner",
+        "ran_out": "the battery, every trip",
+        "did": "swapped a fridge that was never the problem",
+        "numbers": "two hundred pounds and a weekend; four brews a day"
+      },
+      "scene": {
+        "when": "second year",
+        "where": "",
+        "who": "me and my partner",
+        "what_i_did": "swapped a fridge that was never the problem",
+        "what_it_cost": "two hundred pounds and a weekend; four brews a day",
+        "what_ran_out": "the battery, every trip"
+      }
+    },
+    "cold_snap_plan_died": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "planned the week on Sunday's forecast",
+        "weather turned overnight",
+        "heater on all night, battery never recovered, two nights cut"
+      ],
+      "facts": {
+        "night": "two"
+      },
+      "bullets": {
+        "when": "a booked week",
+        "who": "me",
+        "ran_out": "the battery, after the heater ran all night",
+        "did": "came home two nights early",
+        "numbers": "two nights off a booked week"
+      },
+      "scene": {
+        "when": "a booked week",
+        "where": "",
+        "who": "me",
+        "what_i_did": "came home two nights early",
+        "what_it_cost": "two nights off a booked week",
+        "what_ran_out": "the battery, after the heater ran all night"
+      }
+    },
+    "march_advice_useless": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "March: warm by day, freezing by four in the afternoon",
+        "heater sips gas by day and drinks it by evening",
+        "bottle gone in nine days, two nights lost"
+      ],
+      "facts": {
+        "day": "nine",
+        "night": "two"
+      },
+      "bullets": {
+        "when": "March, most years",
+        "who": "me",
+        "ran_out": "the gas bottle",
+        "did": "avoided March trips for a while",
+        "numbers": "nine days on a bottle; two nights lost"
+      },
+      "scene": {
+        "when": "March, most years",
+        "where": "",
+        "who": "me",
+        "what_i_did": "avoided March trips for a while",
+        "what_it_cost": "nine days on a bottle; two nights lost",
+        "what_ran_out": "the gas bottle"
+      }
+    },
+    "water_maths_never_done": {
+      "signed": false,
+      "cast": [
+        "I",
+        "my partner"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you",
+          "the other person in the van"
+        ]
+      },
+      "timeline": [
+        "two people, a shower each, washing up, brews",
+        "about forty litres a day, never once counted",
+        "tank runs out two days before expected"
+      ],
+      "facts": {
+        "litre": "forty",
+        "year": "three",
+        "day": "two"
+      },
+      "bullets": {
+        "when": "the first three years",
+        "who": "me and my partner",
+        "ran_out": "fresh water, two days early",
+        "did": "eventually measured a week of fills",
+        "numbers": "about forty litres a day for two people"
+      },
+      "scene": {
+        "when": "the first three years",
+        "where": "",
+        "who": "me and my partner",
+        "what_i_did": "eventually measured a week of fills",
+        "what_it_cost": "about forty litres a day for two people",
+        "what_ran_out": "fresh water, two days early"
+      }
+    },
+    "checking_the_monitor": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "checked the battery monitor about eleven times a day",
+        "none of the readings answered whether Friday worked",
+        "moved on Thursday every time"
+      ],
+      "facts": {},
+      "bullets": {
+        "when": "every trip, for years",
+        "who": "me",
+        "ran_out": "nothing -- the checking was the symptom",
+        "did": "moved a day early rather than find out",
+        "numbers": "eleven readings a day"
+      },
+      "scene": {
+        "when": "every trip, for years",
+        "where": "",
+        "who": "me",
+        "what_i_did": "moved a day early rather than find out",
+        "what_it_cost": "eleven readings a day",
+        "what_ran_out": "nothing -- the checking was the symptom"
+      }
+    },
+    "moved_for_nothing": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "half a tank of water, battery barely touched, good weather",
+        "packed up anyway on a feeling",
+        "three nights that could have been stayed"
+      ],
+      "facts": {
+        "night": null
+      },
+      "facts_note": "night is null: three nights is what that one trip cost and \"two or three nights\" is what the habit costs on a good week.",
+      "bullets": {
+        "when": "most trips",
+        "who": "me",
+        "ran_out": "nothing",
+        "did": "broke camp on a feeling calibrated by one bad trip",
+        "numbers": "three nights"
+      },
+      "scene": {
+        "when": "most trips",
+        "where": "",
+        "who": "me",
+        "what_i_did": "broke camp on a feeling calibrated by one bad trip",
+        "what_it_cost": "three nights",
+        "what_ran_out": "nothing"
+      }
+    },
+    "someone_elses_van": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "took solar figures from a van in Spain",
+        "took water figures from a family of four",
+        "neither survived a British week in my van"
+      ],
+      "facts": {
+        "night": "two"
+      },
+      "bullets": {
+        "when": "first two years",
+        "who": "me",
+        "ran_out": "both, at different times",
+        "did": "planned weeks on numbers measured on other people's vans",
+        "numbers": "two nights off the trip"
+      },
+      "scene": {
+        "when": "first two years",
+        "where": "",
+        "who": "me",
+        "what_i_did": "planned weeks on numbers measured on other people's vans",
+        "what_it_cost": "two nights off the trip",
+        "what_ran_out": "both, at different times"
+      }
+    },
+    "built_on_a_spec_sheet": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "picked every tank and panel off a spec table",
+        "sealed the build before measuring anything",
+        "two years of trips cut a day short by that table"
+      ],
+      "facts": {
+        "year": "two"
+      },
+      "bullets": {
+        "when": "the build itself",
+        "who": "me",
+        "ran_out": "fresh water, because the tank was chosen on paper",
+        "did": "sealed it in and lived with it for two years",
+        "numbers": "two years of trips, a day short each"
+      },
+      "scene": {
+        "when": "the build itself",
+        "where": "",
+        "who": "me",
+        "what_i_did": "sealed it in and lived with it for two years",
+        "what_it_cost": "two years of trips, a day short each",
+        "what_ran_out": "fresh water, because the tank was chosen on paper"
+      }
+    },
+    "dump_detour_ate_the_day": {
+      "signed": false,
+      "cast": [
+        "I"
+      ],
+      "cast_by_frame": {
+        "you": [
+          "you"
+        ]
+      },
+      "timeline": [
+        "four van days that month",
+        "nearest place to empty the grey tank was forty minutes off route",
+        "one of four days spent on the detour"
+      ],
+      "facts": {
+        "day": "four",
+        "minute": null
+      },
+      "facts_note": "minute is null: forty minutes is the detour and twenty is the stop that was on the way. Two stops, two costs.",
+      "bullets": {
+        "when": "a month with only four days free",
+        "who": "me",
+        "ran_out": "the grey tank",
+        "did": "drove forty minutes the wrong way to the nearest stop",
+        "numbers": "four days a month; one spent emptying"
+      },
+      "scene": {
+        "when": "a month with only four days free",
+        "where": "",
+        "who": "me",
+        "what_i_did": "drove forty minutes the wrong way to the nearest stop",
+        "what_it_cost": "four days a month; one spent emptying",
+        "what_ran_out": "the grey tank"
+      }
+    },
+    "ferry_booked_for_sunday": {
+      "signed": true,
+      "signed_note": "demo frame only. It tells nobody's anecdote -- it narrates a situation and a screen -- so there is no anecdote to sign off and nothing a signature would mean.",
+      "cast": [
+        "you",
+        "the second person in the van"
+      ],
+      "timeline": [
+        "ferry home booked for Sunday",
+        "fresh tank sized for one person, two people aboard",
+        "water runs out on Friday, two days before the boat"
+      ],
+      "facts": {
+        "day": null
+      },
+      "facts_note": "day is null: four days is what the tank holds for one person and two is what it holds for two. Same tank, two true counts."
+    }
+  }
+}

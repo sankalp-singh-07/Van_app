@@ -1,0 +1,70 @@
+{
+  "app": "vantera",
+  "owner": "Siddhant Singh <me@adityasingh.io>",
+  "recorded": "2026-08-23",
+  "how_to_use": [
+    "Every first-person biographical claim the engine may ever make lives here.",
+    "The model may CITE an entry. It may never author one.",
+    "`true: true`  -- confirmed by the owner; the engine may say it.",
+    "`true: null`  -- written down but NOT confirmed. The engine may not say it.",
+    "`true: false` -- confirmed false. Saying it is a hard failure, not a miss.",
+    "Confirming an entry is one word. That is deliberate: it should cost a",
+    "person ten seconds and it should cost a model nothing less than a person."
+  ],
+  "facts": [
+    {
+      "id": "built_vantera",
+      "claim": "I built Vantera.",
+      "true": true,
+      "evidence": "This repository. Every commit on it is the owner's.",
+      "phrases": ["i built vantera", "so i built vantera"],
+      "pattern": "\\bI (built|made|wrote|started building|ended up building) Vantera\\b"
+    },
+    {
+      "id": "owns_a_van",
+      "claim": "I own a campervan and take it off grid.",
+      "true": null,
+      "evidence": "",
+      "note": "Unconfirmed. Every founder/consequence telling in the corpus rests on this, which is why they are all unsigned. Set true and the anecdotes become sayable; leave it and they stay in pending_signoff.json.",
+      "phrases": ["my van", "my first van", "i drive the van", "i live in a van"],
+      "pattern": "\\bmy (first |second )?van\\b"
+    },
+    {
+      "id": "van_partner",
+      "claim": "I travel in the van with a partner.",
+      "true": null,
+      "evidence": "",
+      "note": "Unconfirmed, and it is a claim about a second real person, so it needs their agreement as well as the owner's.",
+      "phrases": ["my partner", "two of us", "both of us"],
+      "pattern": "\\bmy (partner|wife|husband)\\b"
+    },
+    {
+      "id": "three_years_vanlife",
+      "claim": "I have had the van about three years.",
+      "true": null,
+      "evidence": "",
+      "note": "Unconfirmed. Several tellings state a duration ('three years of trips', 'I had the van three years'); they all have to state the same one, and it has to be the real one.",
+      "phrases": ["three years in the van", "i had the van three years"],
+      "pattern": "\\bI (have |'ve )?(had|owned) the van\\b"
+    },
+    {
+      "id": "spent_four_grand",
+      "claim": "I spent about four thousand pounds upgrading the van's battery and solar.",
+      "true": null,
+      "evidence": "",
+      "note": "Unconfirmed, and a specific enough number that inventing it is a lie rather than a rounding.",
+      "phrases": ["i spent four grand", "four hundred quid of it"]
+    }
+  ],
+  "banned": [
+    {
+      "claim": "Any first-person illness, diagnosis or medical claim.",
+      "why": "Vantera is not a health app and the owner has made no such claim. It appears here because the same engine serves two health apps and the registry is what stops a rule learned in one repo being unlearned in the next.",
+      "pattern": "\\bI (get|have|suffer from|was diagnosed with)\\b.*\\b(migraines?|endo|endometriosis|attacks?)\\b"
+    },
+    {
+      "claim": "Anything spoken in the first person by a synthesised voice about what the owner built or lived through.",
+      "why": "Phase 0.3. The voice policy is in the app config; this entry exists so a reader of the registry alone still learns the rule."
+    }
+  ]
+}

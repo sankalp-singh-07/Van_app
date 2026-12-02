@@ -1,0 +1,3080 @@
+{
+ "1ca0e9c5": {
+  "id": "solo-winter-mid-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "c4d002db": {
+  "id": "solo-winter-small-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "c3d1ba36": {
+  "id": "solo-winter-small-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "da8ffb33": {
+  "id": "solo-winter-small-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "9733cf5e": {
+  "id": "solo-winter-small-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "92e380b9": {
+  "id": "solo-winter-small-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "33f0313e": {
+  "id": "solo-winter-small-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "b166d0a4": {
+  "id": "solo-winter-mid-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "1e03fc75": {
+  "id": "solo-winter-mid-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "87f3bd8b": {
+  "id": "solo-shoulder-small-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "df29b069": {
+  "id": "solo-shoulder-small-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "38bad2c5": {
+  "id": "solo-shoulder-small-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "d08776d6": {
+  "id": "solo-summer-small-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "2397a513": {
+  "id": "solo-summer-small-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "8fe29184": {
+  "id": "duo-winter-small-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "808c4ab4": {
+  "id": "duo-winter-small-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "a8e89f2e": {
+  "id": "solo-summer-small-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "713301a3": {
+  "id": "duo-winter-small-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "99772510": {
+  "id": "solo-summer-small-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "9abeaaf7": {
+  "id": "duo-winter-small-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "4f9ab18e": {
+  "id": "solo-summer-small-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "beb9accd": {
+  "id": "duo-winter-small-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "a963184c": {
+  "id": "solo-summer-small-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "be51c00d": {
+  "id": "duo-winter-small-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "0e37e9c1": {
+  "id": "solo-summer-mid-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "527414ef": {
+  "id": "duo-winter-mid-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "bab8f6fd": {
+  "id": "duo-shoulder-small-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "eee5c169": {
+  "id": "duo-shoulder-small-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "6b9fd775": {
+  "id": "family-winter-mid-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "d2b3ac63": {
+  "id": "family-winter-mid-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "ff617945": {
+  "id": "family-winter-mid-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "ce66ba66": {
+  "id": "family-winter-mid-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "e6e69278": {
+  "id": "family-winter-mid-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "8c1ee239": {
+  "id": "family-winter-big-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "3ef168ea": {
+  "id": "family-winter-big-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "d2e25ff4": {
+  "id": "family-winter-big-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "438416a2": {
+  "id": "family-winter-big-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "78288540": {
+  "id": "family-winter-big-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "685a0483": {
+  "id": "family-winter-big-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "164e434e": {
+  "id": "family-shoulder-small-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "3720d92d": {
+  "id": "family-shoulder-small-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "06b808a5": {
+  "id": "family-shoulder-small-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "57fff8c5": {
+  "id": "family-shoulder-small-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "18679ef4": {
+  "id": "family-shoulder-small-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "91225e66": {
+  "id": "family-shoulder-small-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "a84f7ff0": {
+  "id": "family-shoulder-mid-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "45e1f5f8": {
+  "id": "family-shoulder-mid-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "0742b197": {
+  "id": "family-shoulder-mid-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "b18e32fd": {
+  "id": "family-shoulder-mid-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "96024c85": {
+  "id": "family-shoulder-mid-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "6d205b19": {
+  "id": "family-shoulder-mid-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "6ff576e2": {
+  "id": "family-shoulder-big-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "dbf15317": {
+  "id": "family-shoulder-big-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "0ac6c0e8": {
+  "id": "family-shoulder-big-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "9d0f6f18": {
+  "id": "family-shoulder-big-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "d8cc09cb": {
+  "id": "family-shoulder-big-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "85b95885": {
+  "id": "family-shoulder-big-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "917fd6ce": {
+  "id": "family-summer-small-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "36f68734": {
+  "id": "family-summer-small-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "2fc5f028": {
+  "id": "family-summer-small-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "d9539502": {
+  "id": "family-summer-small-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "e4ac85a9": {
+  "id": "family-summer-small-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "1c71601b": {
+  "id": "family-summer-small-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "dafe7f58": {
+  "id": "family-summer-mid-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "1146ad15": {
+  "id": "family-summer-mid-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "a48ba323": {
+  "id": "family-summer-mid-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "7b581fce": {
+  "id": "family-summer-mid-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "b0cbb748": {
+  "id": "family-summer-mid-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "76f75f35": {
+  "id": "family-summer-mid-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "5e276777": {
+  "id": "family-summer-big-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "81d56c8c": {
+  "id": "family-summer-big-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "1fe13a9e": {
+  "id": "family-summer-big-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "03c3d13a": {
+  "id": "family-summer-big-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "cf15ed06": {
+  "id": "family-summer-big-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "3115d8d3": {
+  "id": "family-summer-big-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "summer",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 140,
+  "days": 5.863253296370571,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "d9bd2d17": {
+  "id": "family-winter-small-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "5f5f066e": {
+  "id": "family-winter-small-modest-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "00ae9d34": {
+  "id": "family-winter-small-stock-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "8aeabfff": {
+  "id": "family-winter-small-stock-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "349f0ef5": {
+  "id": "family-winter-small-big-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "ea58b48c": {
+  "id": "family-winter-small-big-diesel",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 58,
+  "days": 2.4573250752741034,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "71754299": {
+  "id": "family-winter-mid-modest-propane",
+  "axes": {
+   "crew": "family",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 89,
+  "days": 3.7371108800744652,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "f1a42a8b": {
+  "id": "solo-winter-mid-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "d9ab7a3d": {
+  "id": "solo-winter-mid-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "a68f07fd": {
+  "id": "solo-winter-mid-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "b3c4fcbf": {
+  "id": "solo-winter-big-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "ba270276": {
+  "id": "solo-winter-big-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "e6cc72b7": {
+  "id": "solo-winter-big-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "c9f67edc": {
+  "id": "solo-winter-big-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "51bae5c6": {
+  "id": "solo-winter-big-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "2c8f6308": {
+  "id": "solo-winter-big-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "551f9c81": {
+  "id": "solo-shoulder-small-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "656f7ffe": {
+  "id": "solo-shoulder-small-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "51bc5aec": {
+  "id": "solo-shoulder-small-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 174,
+  "days": 7.260624312559932,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "13408542": {
+  "id": "solo-shoulder-mid-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "10c426b8": {
+  "id": "solo-shoulder-mid-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "7de19db5": {
+  "id": "solo-shoulder-mid-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "b410e5ad": {
+  "id": "solo-shoulder-mid-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "9589be92": {
+  "id": "solo-shoulder-mid-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "44a59008": {
+  "id": "solo-shoulder-mid-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "48c55eee": {
+  "id": "solo-shoulder-big-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "e5fbfaf4": {
+  "id": "solo-shoulder-big-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "14ba87e3": {
+  "id": "solo-shoulder-big-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "c3c90a0f": {
+  "id": "solo-shoulder-big-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "d36bed97": {
+  "id": "solo-shoulder-big-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "420feeca": {
+  "id": "solo-shoulder-big-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "2d849e9d": {
+  "id": "solo-summer-mid-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "2a5fbacb": {
+  "id": "solo-summer-mid-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "4fba17c1": {
+  "id": "solo-summer-mid-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "2f7ee59b": {
+  "id": "solo-summer-mid-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "f9687704": {
+  "id": "solo-summer-mid-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 258,
+  "days": 10.787034786400197,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "9ba198c0": {
+  "id": "solo-summer-big-modest-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "6c27b892": {
+  "id": "solo-summer-big-modest-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "c6cbbc73": {
+  "id": "solo-summer-big-stock-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "06bc6cb9": {
+  "id": "solo-summer-big-stock-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "90fa8c3f": {
+  "id": "solo-summer-big-big-propane",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "a2e14ad0": {
+  "id": "solo-summer-big-big-diesel",
+  "axes": {
+   "crew": "solo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 412,
+  "days": 17.169541700933337,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "5f02145a": {
+  "id": "duo-winter-mid-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "aeb68c55": {
+  "id": "duo-winter-mid-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "36c9fb0a": {
+  "id": "duo-winter-mid-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "7d520a8e": {
+  "id": "duo-winter-mid-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "207133a7": {
+  "id": "duo-winter-mid-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "963c89f0": {
+  "id": "duo-winter-big-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "6c650180": {
+  "id": "duo-winter-big-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "4225c9e3": {
+  "id": "duo-winter-big-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "95096295": {
+  "id": "duo-winter-big-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "85b623cc": {
+  "id": "duo-winter-big-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "8c0de93f": {
+  "id": "duo-winter-big-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "winter",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "16143183": {
+  "id": "duo-shoulder-small-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "ced19515": {
+  "id": "duo-shoulder-small-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "a5725058": {
+  "id": "duo-shoulder-small-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "88a31ab6": {
+  "id": "duo-shoulder-small-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "97a8073c": {
+  "id": "duo-shoulder-mid-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "db0d96b3": {
+  "id": "duo-shoulder-mid-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "237a4568": {
+  "id": "duo-shoulder-mid-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "8de9eb9f": {
+  "id": "duo-shoulder-mid-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "7b4ed975": {
+  "id": "duo-shoulder-mid-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "48ea02a7": {
+  "id": "duo-shoulder-mid-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "948d977f": {
+  "id": "duo-shoulder-big-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "ef751c9a": {
+  "id": "duo-shoulder-big-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "670c4768": {
+  "id": "duo-shoulder-big-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "82bfd899": {
+  "id": "duo-shoulder-big-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "0ff1ef3d": {
+  "id": "duo-shoulder-big-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "faa82b0a": {
+  "id": "duo-shoulder-big-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "shoulder",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "79e07857": {
+  "id": "duo-summer-small-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "7d958f04": {
+  "id": "duo-summer-small-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "28458e69": {
+  "id": "duo-summer-small-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "63d8d629": {
+  "id": "duo-summer-small-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "00b43741": {
+  "id": "duo-summer-small-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "2c90b1a3": {
+  "id": "duo-summer-small-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "small",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 95,
+  "days": 3.980694043059734,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "362291a4": {
+  "id": "duo-summer-mid-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "fca9ec0d": {
+  "id": "duo-summer-mid-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "fb1fdaca": {
+  "id": "duo-summer-mid-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "f348bb48": {
+  "id": "duo-summer-mid-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "574bce20": {
+  "id": "duo-summer-mid-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "64e0a3a4": {
+  "id": "duo-summer-mid-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "mid",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 144,
+  "days": 6.000883090054058,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "2f6fe821": {
+  "id": "duo-summer-big-modest-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "modest",
+   "heat": "propane"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "f9c53145": {
+  "id": "duo-summer-big-modest-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "modest",
+   "heat": "diesel"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "55feb8d7": {
+  "id": "duo-summer-big-stock-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "stock",
+   "heat": "propane"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "631ce112": {
+  "id": "duo-summer-big-stock-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "stock",
+   "heat": "diesel"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "41e2574d": {
+  "id": "duo-summer-big-big-propane",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "big",
+   "heat": "propane"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ },
+ "a4592e7d": {
+  "id": "duo-summer-big-big-diesel",
+  "axes": {
+   "crew": "duo",
+   "sun": "summer",
+   "tank": "big",
+   "power": "big",
+   "heat": "diesel"
+  },
+  "total_hours": 224,
+  "days": 9.371309222970135,
+  "binding": "grey",
+  "close_call": false,
+  "contenders": [
+   "grey"
+  ],
+  "confidence": "measured",
+  "unbounded": false
+ }
+}
