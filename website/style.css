@@ -1,0 +1,97 @@
+/* VANTERA site. Tokens copied from packages/vantera_ui/lib/src/tokens.dart. */
+:root {
+  --bg: #0b0d0e;
+  --panel: #14171a;
+  --border: #232729;
+  --text: #f2f4f3;
+  --muted: #9ba3a5;
+  --dim: #7a8488;
+  --accent: #e4ff54;
+  --water: #4cc9e8;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+  --mono: ui-monospace, "JetBrains Mono", SFMono-Regular, Menlo, monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 var(--font);
+  -webkit-font-smoothing: antialiased;
+}
+
+main, header, footer { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+header svg { width: 32px; height: 32px; }
+header a.wordmark {
+  font: 700 1.05rem/1 var(--mono);
+  letter-spacing: 0.16em;
+  color: var(--text);
+  text-decoration: none;
+}
+header nav { margin-left: auto; display: flex; gap: 1rem; font-size: 0.85rem; }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+header nav a, footer a { color: var(--muted); }
+
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.75rem; letter-spacing: -0.02em; }
+h2 { font-size: 1.15rem; margin: 2.5rem 0 0.75rem; letter-spacing: -0.01em; }
+h3 { font-size: 1rem; margin: 1.75rem 0 0.5rem; color: var(--text); }
+p, li { color: var(--muted); }
+li { margin: 0.35rem 0; }
+strong { color: var(--text); font-weight: 600; }
+
+.lede { font-size: 1.1rem; color: var(--text); }
+.meta { font: 0.8rem/1.6 var(--mono); color: var(--dim); text-transform: uppercase; letter-spacing: 0.1em; }
+
+.hero { padding: 1rem 0 0.5rem; }
+.gauge { display: block; width: 88px; height: 88px; margin-bottom: 1.5rem; }
+
+.readout {
+  font: 700 3.25rem/1 var(--mono);
+  color: var(--accent);
+  letter-spacing: -0.03em;
+  margin: 0 0 1rem;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.1rem 1.25rem;
+  margin: 1.25rem 0;
+}
+.panel p:last-child, .panel ul:last-child { margin-bottom: 0; }
+.panel p:first-child, .panel h3:first-child { margin-top: 0; }
+
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
+
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.92rem; }
+th, td { text-align: left; padding: 0.6rem 0.75rem 0.6rem 0; border-bottom: 1px solid var(--border); color: var(--muted); vertical-align: top; }
+th { color: var(--text); font-weight: 600; }
+
+code { font: 0.9em var(--mono); color: var(--water); }
+
+footer {
+  border-top: 1px solid var(--border);
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+  font-size: 0.85rem;
+  color: var(--dim);
+}
+footer nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 0.75rem; }
+
+@media (prefers-color-scheme: light) {
+  /* The app is dark-only and so is this. Nothing to swap. */
+}

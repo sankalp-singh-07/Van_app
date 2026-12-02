@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — VANTERA</title>
+<meta name="description" content="What VANTERA collects, what it deliberately cannot collect, and how to get any of it deleted.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <svg viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="v"><rect width="100" height="100" fill="#fff"/><polygon points="29,0 50,37 71,0" fill="#000"/></mask></defs><g mask="url(#v)"><circle cx="50" cy="50" r="32" fill="none" stroke="#E4FF54" stroke-width="13" pathLength="360" stroke-dasharray="265 6 9 6 9 6 9 6 44 0" stroke-dashoffset="90"/></g><circle cx="50" cy="50" r="6.5" fill="#E4FF54"/></svg>
+  <a class="wordmark" href="index.html">VANTERA</a>
+  <nav>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+</header>
+
+<main>
+
+<p class="meta">Last updated 17 August 2026</p>
+<h1>Privacy Policy</h1>
+<p class="lede">VANTERA knows where you park and sleep. That is the most sensitive thing a van app can hold, so the short version is: it stays on your phone, and the server has no column that could store it.</p>
+
+<div class="panel">
+  <h3>Who is responsible</h3>
+  <p><strong>Siddhant Singh</strong>, an independent developer, is the data controller for VANTERA.<br>
+  Contact: <a href="mailto:sidd.develops@gmail.com">sidd.develops@gmail.com</a>. A postal address is available on request for any formal data-protection correspondence.</p>
+</div>
+
+<h2>1. The one-screen summary</h2>
+<ul>
+  <li>You can use the entire app <strong>without an account</strong>. No email, no password, no sign-up wall.</li>
+  <li>Your logs, tank levels, van build and coordinates live in an <strong>encrypted database on your device</strong>.</li>
+  <li><strong>No coordinate of yours is ever sent anywhere.</strong> A build-time check fails the release if any code tries to put one in a network payload.</li>
+  <li>The only location disclosure is a <strong>~1.1 km rounded cell</strong>, sent to VANTERA's own forecast proxy so the solar model has weather. It is cached by cell and day and is not stored against you.</li>
+  <li><strong>Analytics are opt-in</strong> and off until you say yes. Nothing is collected and held back while you have not answered.</li>
+  <li>Nothing is sold, rented, or handed to advertisers. There is no ad SDK in the app.</li>
+</ul>
+
+<h2>2. What stays on your device</h2>
+<p>This data is written to a local, encrypted database and is never uploaded unless you turn on sync (see §3):</p>
+<ul>
+  <li>Your van build: tank capacities, battery bank, propane, solar array geometry.</li>
+  <li>Log entries: fills, dumps, charges and their timestamps — and, where you allow location access, the <strong>rounded coordinate</strong> of the entry.</li>
+  <li>Learned consumption rates derived from those entries.</li>
+  <li>Downloaded offline map regions and the service points inside them.</li>
+  <li>Photos you attach to a service-point report: downscaled, stripped of embedded metadata, and visible to you alone. There is no upload path for them in the app.</li>
+  <li>App settings, units, notification preferences and your analytics choice.</li>
+</ul>
+<p>Deleting the app deletes all of it. There is no backup we hold that could restore it.</p>
+
+<h2>3. What reaches VANTERA's server</h2>
+<p>The backend exists for four jobs and no others: syncing a second device, serving public service-point data, proxying the weather forecast, and hearing from the app stores about a purchase or a refund. It runs on Cloudflare Workers and D1.</p>
+
+<table>
+  <tr><th>Data</th><th>When</th><th>Why</th></tr>
+  <tr><td>An <strong>anonymous identifier</strong> (a random UUID minted on your device, offline, at first launch)</td><td>On any sync or purchase request</td><td>To know which rows are yours without knowing who you are</td></tr>
+  <tr><td><strong>Sync records</strong>: your logs and van configuration, <strong>with coordinates excluded</strong></td><td>Only if you use sync or an account</td><td>So a second device or a replacement phone sees your data</td></tr>
+  <tr><td><strong>Device record</strong>: platform, an app-install identifier, a push token if you enabled notifications, last-seen time</td><td>On sync or when notifications are enabled</td><td>To route reminders and to re-claim data after a reinstall</td></tr>
+  <tr><td><strong>A hash of your email address</strong> — never the address itself</td><td>Only if you sign in with a magic link</td><td>To recognise you on a new device. A stolen copy of the table is not a mailing list</td></tr>
+  <tr><td><strong>Session tokens, stored hashed</strong></td><td>While signed in</td><td>So a leaked table is not a set of working credentials</td></tr>
+  <tr><td><strong>Subscription state and billing events</strong>: product, status, expiry, renewal flag, store</td><td>When you subscribe, renew, cancel or are refunded</td><td>To unlock the app on your devices and to answer a billing dispute</td></tr>
+  <tr><td><strong>Service-point reports</strong>: what you reported about a public water/dump/propane point, and your anonymous id</td><td>When you submit a report</td><td>To correct shared infrastructure data. Nothing you submit is shown to another user until it has been screened</td></tr>
+  <tr><td><strong>A coarse location cell</strong> rounded to two decimal places (~1.1 km), plus the number of days requested</td><td>On a forecast refresh</td><td>To fetch irradiance. Cached by cell and day, not linked to your identifier, not retained as a profile</td></tr>
+  <tr><td><strong>Request logs</strong>: IP address, timestamp, endpoint, user agent — kept briefly by the hosting layer</td><td>Every request</td><td>Security, abuse prevention and debugging</td></tr>
+</table>
+
+<h2>4. Crash reports and diagnostics</h2>
+<p>When crash reporting is enabled, a crash or handled error may be sent with a stack trace, breadcrumbs, device model and OS version. Every payload passes through a scrubber before it leaves, and the same rule applies as everywhere else: <strong>no coordinates, no personal identifiers</strong>. The in-app diagnostics screen lets you inspect and export the bundle yourself before sending anything.</p>
+
+<h2>5. Analytics</h2>
+<p>Analytics are <strong>opt-in</strong>. If you have not answered the consent prompt, nothing is collected and nothing is queued. If you say no, nothing is collected. If you say yes:</p>
+<ul>
+  <li>Only a fixed, closed list of events is possible — there is no free-form event logging in the app.</li>
+  <li>Numbers are <strong>bucketed before they leave</strong>: "2–4 days", never "73 hours". A precise value on a specific van is an identifier; a bucket is thousands of vans.</li>
+  <li>Text fields pass through the same scrubber the crash reporter uses.</li>
+</ul>
+<p>You can change your answer at any time in the app's settings. Withdrawing consent stops collection immediately.</p>
+
+<h2>6. Who else sees anything</h2>
+<p>These are the only third parties involved, and each gets the minimum listed:</p>
+<ul>
+  <li><strong>Cloudflare</strong> — hosting, database and edge cache for the backend. Sees whatever is in §3, plus request metadata.</li>
+  <li><strong>RevenueCat</strong> — subscription and entitlement management. Sees an app user id and store purchase data. It does not see your logs.</li>
+  <li><strong>Apple</strong> and <strong>Google</strong> — payment processing, receipts, refunds and, on Android, notification delivery. They are independent controllers for the purchase; their own privacy policies apply.</li>
+  <li><strong>Open-Meteo</strong> — receives the coarse cell described in §3 from our proxy, with no identifier attached. It never sees your device.</li>
+  <li><strong>The map tile provider</strong> — when you view or download map regions, your IP address and the tiles requested reach it, as with any map. Offline regions are downloaded once and then used without further requests.</li>
+  <li><strong>Sentry</strong> — crash reports, scrubbed as described in §4, when crash reporting is enabled.</li>
+  <li><strong>Vercel</strong> — hosts this website and keeps standard request logs. This site sets no cookies and runs no tracking scripts.</li>
+</ul>
+<p>Nobody else. Your data is not sold, is not shared for cross-context behavioural advertising, and is not used to train anything.</p>
+
+<h2>7. Legal bases (UK/EU GDPR)</h2>
+<ul>
+  <li><strong>Performance of a contract</strong> — running the app, syncing your data, delivering the subscription you bought.</li>
+  <li><strong>Legitimate interests</strong> — keeping the service secure, preventing abuse of the community reporting system, and fixing crashes. Balanced against your interests by collecting the least the job allows.</li>
+  <li><strong>Consent</strong> — analytics, push notifications, and access to your device location. Each is refusable and revocable without losing the app.</li>
+  <li><strong>Legal obligation</strong> — keeping billing records for tax and accounting.</li>
+</ul>
+
+<h2>8. How long anything is kept</h2>
+<ul>
+  <li><strong>On your device</strong>: until you delete the entry or uninstall the app.</li>
+  <li><strong>Sync records and account rows</strong>: until you request deletion. The account is unusable from the moment the request lands and related rows are purged in the same transaction.</li>
+  <li><strong>Backups</strong>: point-in-time recovery snapshots roll off within 30 days, after which a deleted row cannot be recovered even by us.</li>
+  <li><strong>Billing events</strong>: retained as long as tax, accounting and dispute-resolution law requires, because they are the audit trail if you dispute a charge. They contain purchase facts, not your logs.</li>
+  <li><strong>Request logs</strong>: short-lived, at the hosting provider's standard retention.</li>
+  <li><strong>Crash reports</strong>: 90 days.</li>
+</ul>
+
+<h2>9. Your rights</h2>
+<p>Wherever you live, you can ask us to give you a copy of your data, correct it, delete it, restrict or object to how it is used, or hand it to you in a portable format. Where processing rests on consent, you can withdraw it at any time without affecting what was done before.</p>
+<p>Email <a href="mailto:sidd.develops@gmail.com?subject=VANTERA%20data%20request">sidd.develops@gmail.com</a> — or use <a href="delete-account.html">the deletion instructions</a> for erasure. We answer within 30 days.</p>
+<p><strong>One honest limitation:</strong> if you never made an account, we hold nothing that identifies you and cannot tell your rows from anyone else's without the anonymous id from your device. In that case the app's own "delete my data" action is both the fastest and the only complete route, and we may have to ask you for that id to act on a server-side request.</p>
+<p>If you are in the EEA or the UK and you think we have got this wrong, you can complain to your national data protection supervisory authority.</p>
+
+<h2>10. California and other US state privacy laws</h2>
+<p>We do not sell personal information and do not share it for cross-context behavioural advertising, including for anyone under 16. The categories collected are identifiers (an anonymous id, a hashed email), commercial information (subscription status), internet activity (crash and, with consent, bucketed usage events), and coarse geolocation (the ~1.1 km forecast cell). California residents have rights to know, delete, correct and opt out; we honour all of them for everyone, at the email above, and will not discriminate against you for exercising them.</p>
+
+<h2>11. International transfers</h2>
+<p>The backend runs on a global edge network, so data may be processed in a country other than yours, including the United States. Transfers out of the EEA or the UK rely on the European Commission's Standard Contractual Clauses and the UK Addendum, as incorporated into our processors' terms.</p>
+
+<h2>12. Children</h2>
+<p>VANTERA is not directed at children and is not intended for anyone under 16. We do not knowingly collect data from them. If you believe a child has provided data, email us and it will be deleted.</p>
+
+<h2>13. Security</h2>
+<p>The on-device database is encrypted. Email addresses and session tokens are stored only as hashes. All network traffic is TLS. The server schema is deliberately small — it holds nothing it does not need, which is the only security control that cannot fail.</p>
+
+<h2>14. Changes</h2>
+<p>If this policy changes materially, the date at the top changes and the app will tell you before the change takes effect. Continuing to use VANTERA after that means the new version applies.</p>
+
+</main>
+
+<footer>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="support.html">Support</a>
+    <a href="terms.html">Terms</a>
+    <a href="delete-account.html">Delete your data</a>
+    <a href="licenses.html">Licences</a>
+  </nav>
+  <p>© 2026 Siddhant Singh. Contact: <a href="mailto:sidd.develops@gmail.com">sidd.develops@gmail.com</a></p>
+</footer>
+
+</body>
+</html>

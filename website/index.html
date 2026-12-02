@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VANTERA — how long can you stay out?</title>
+<meta name="description" content="An offline-first autonomy tracker for van dwellers. Water, grey, battery and propane against how fast you actually use them — as one number.">
+<meta property="og:title" content="VANTERA">
+<meta property="og:description" content="How long can you stay out? One number, from your real consumption.">
+<meta property="og:url" content="https://vantera-van.vercel.app/">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <svg viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="v"><rect width="100" height="100" fill="#fff"/><polygon points="29,0 50,37 71,0" fill="#000"/></mask></defs><g mask="url(#v)"><circle cx="50" cy="50" r="32" fill="none" stroke="#E4FF54" stroke-width="13" pathLength="360" stroke-dasharray="265 6 9 6 9 6 9 6 44 0" stroke-dashoffset="90"/></g><circle cx="50" cy="50" r="6.5" fill="#E4FF54"/></svg>
+  <a class="wordmark" href="index.html">VANTERA</a>
+  <nav>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <p class="meta">Autonomy tracker for van dwellers</p>
+  <h1>How long can you stay out?</h1>
+  <p class="readout">3d 18h</p>
+  <p class="lede">One number, from your fresh water, grey water, battery and propane — measured against how fast you actually use them.</p>
+</section>
+
+<h2>The binding constraint is rarely the one you expect</h2>
+<p>Most van builds are sold on solar and battery. Most trips actually end because the grey tank is full. VANTERA says which resource binds <em>for you</em>, and keeps saying it as you log real fills and dumps — so the number gets more honest the longer you use it.</p>
+
+<div class="grid">
+  <div class="panel">
+    <h3>Learned consumption</h3>
+    <p>Every log entry sharpens the rate. No guessing at litres-per-day from a spec sheet you never read.</p>
+  </div>
+  <div class="panel">
+    <h3>Solar forecast</h3>
+    <p>Broadband irradiance and your array geometry, not a weather icon — so tomorrow's charge is physics, not a lookup table.</p>
+  </div>
+  <div class="panel">
+    <h3>Offline first</h3>
+    <p>The whole app works in airplane mode, including downloaded map regions and the service-point finder. Nothing waits on a bar of signal.</p>
+  </div>
+  <div class="panel">
+    <h3>Water, dump and propane stops</h3>
+    <p>Ranked by real detour cost against your route, with height barriers and free/paid marked.</p>
+  </div>
+</div>
+
+<h2>Your position never leaves your phone</h2>
+<p>Where you park and sleep is the most sensitive thing this app knows, so it is engineered as a constraint rather than a promise:</p>
+<ul>
+  <li>The on-device database is <strong>encrypted</strong>, and log coordinates are stored rounded.</li>
+  <li>A continuous-integration gate fails the build if any coordinate is ever serialised into an outbound request — including analytics and crash reports.</li>
+  <li>The sync server has <strong>no column</strong> that can hold a user coordinate. The cheapest way to keep a promise is to have nowhere to break it.</li>
+  <li>The one unavoidable disclosure — a <strong>~1.1 km cell</strong> for the solar forecast — goes to VANTERA's own proxy, never to a third party.</li>
+  <li>Analytics are <strong>opt-in</strong> and nothing is buffered while you have not answered. No account is needed to use the app at all.</li>
+</ul>
+<p><a href="privacy.html">Read the full privacy policy →</a></p>
+
+<h2>Pricing</h2>
+<div class="panel">
+  <p><strong>7-day free trial</strong>, then a monthly or annual subscription. The annual plan is cheaper per month. The exact price in your currency is shown by the App Store or Google Play before you confirm — it is set there, never here.</p>
+  <p>Subscriptions renew automatically until cancelled, and you cancel from your store account at any time. Full details in the <a href="terms.html#subscriptions">subscription terms</a>.</p>
+</div>
+
+<h2>Status</h2>
+<div class="panel">
+  <p class="meta">Pre-release</p>
+  <p>VANTERA is in build, not yet on the App Store or Google Play. If you want a TestFlight or Play beta invite, mail <a href="mailto:sidd.develops@gmail.com?subject=VANTERA%20beta">sidd.develops@gmail.com</a> and say which platform.</p>
+</div>
+
+<h2>The developer</h2>
+<p>VANTERA is built by <strong>Siddhant Singh</strong>, an independent developer. There is no company behind it, no ad network in it, and nobody to sell your data to. Questions, bugs, feature arguments and licence complaints all go to the same place: <a href="mailto:sidd.develops@gmail.com">sidd.develops@gmail.com</a>.</p>
+
+</main>
+
+<footer>
+  <nav>
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="delete-account.html">Delete your data</a>
+    <a href="licenses.html">Licences</a>
+  </nav>
+  <p>© 2026 Siddhant Singh. Map data © OpenStreetMap contributors, ODbL. Weather by Open-Meteo, CC&nbsp;BY&nbsp;4.0.</p>
+</footer>
+
+</body>
+</html>
