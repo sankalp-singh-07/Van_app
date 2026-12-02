@@ -1,0 +1,22 @@
+{
+  "name": "vantera-api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "deploy:staging": "wrangler deploy --env staging",
+    "types": "wrangler types",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "db:apply": "wrangler d1 execute vantera --file schema.sql --remote",
+    "db:apply:staging": "wrangler d1 execute vantera-staging --file schema.sql --remote",
+    "db:apply:local": "wrangler d1 execute vantera --file schema.sql --local"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-pool-workers": "^0.20.3",
+    "typescript": "^5.7.0",
+    "vitest": "^4.1.0",
+    "wrangler": "^4.36.0"
+  }
+}

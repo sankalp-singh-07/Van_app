@@ -1,0 +1,143 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "vantera-api",
+	"main": "src/index.ts",
+	// Today's date at the time this Worker was written. Bump deliberately and
+	// re-run the tests — a compatibility date is a behaviour switch, not a
+	// version badge.
+	"compatibility_date": "2026-08-08",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"observability": {
+		"enabled": true,
+		"logs": {
+			"head_sampling_rate": 1
+		},
+		"traces": {
+			"enabled": true,
+			"head_sampling_rate": 0.01
+		}
+	},
+	// Nightly: billing reconciliation sweep + diagnostics retention. Cron
+	// triggers are on the Workers free plan.
+	"triggers": {
+		"crons": [
+			"0 3 * * *"
+		]
+	},
+	"vars": {
+		"ENVIRONMENT": "production",
+		// Tile template baked into the served pack style (`GET /styles/dark.json`).
+		// Must equal the app's VANTERA_TILE_URL, or offline packs download
+		// tiles the renderer never reads. Public, like the tiles themselves.
+		"TILE_URL": "https://tiles.openfreemap.org/planet/latest/{z}/{x}/{y}.pbf",
+		// Open-Meteo, proxied so the app's coordinates reach one host we control
+		// rather than a third party — see ADR 0012 and `forecast.ts`.
+		"FORECAST_ORIGIN": "https://api.open-meteo.com"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "vantera",
+			// Replaced by the id `wrangler d1 create vantera` prints. Kept as a
+			// placeholder rather than a real id so a clone cannot accidentally
+			// deploy against the production database.
+			"database_id": "ca518eeb-c7dc-4ee1-902f-ede0e1dcbe00"
+		}
+	],
+	// Static service bundles live in private R2, served read-only by this
+	// Worker under /bundles/v1/ (`src/bundles.ts`), which becomes
+	// VANTERA_BUNDLE_URL (`docs/qa/cloudflare-deployment.md` §5). The bucket
+	// itself is never public. Buckets are created by a human
+	// (`wrangler r2 bucket create vantera-bundles[-staging]`); this file
+	// only names them. One binding name (`BUNDLES`) per environment — extra
+	// top-level bindings are not inherited by `env.*` and only produce
+	// wrangler warnings, so they do not belong here.
+	"r2_buckets": [
+		{
+			"binding": "BUNDLES",
+			"bucket_name": "vantera-bundles"
+		}
+	],
+	// Two limiters, because the two abuses are different: one identity hammering
+	// sync, and one IP creating accounts. `period` may only be 10 or 60.
+	//
+	// AUTH_LIMIT is per *IP*, and vanlifers share IPs: a campsite's NAT puts
+	// every phone behind one address, so a limit of 10/min 429'd whole
+	// campsites. 60/min keeps the abuse headroom (an attacker scripting sign-ins
+	// still gets nowhere near useful rates) without punishing shared wifi.
+	"ratelimits": [
+		{
+			"name": "SYNC_LIMIT",
+			"namespace_id": "1001",
+			"simple": {
+				"limit": 300,
+				"period": 60
+			}
+		},
+		{
+			"name": "AUTH_LIMIT",
+			"namespace_id": "1002",
+			"simple": {
+				"limit": 60,
+				"period": 60
+			}
+		}
+	],
+	"env": {
+		"staging": {
+			"name": "vantera-api-staging",
+			"vars": {
+				"ENVIRONMENT": "staging",
+				"TILE_URL": "https://tiles.openfreemap.org/planet/latest/{z}/{x}/{y}.pbf",
+				"FORECAST_ORIGIN": "https://api.open-meteo.com"
+			},
+			"observability": {
+				"enabled": true,
+				"logs": {
+					"head_sampling_rate": 1
+				},
+				"traces": {
+					"enabled": true,
+					"head_sampling_rate": 1
+				}
+			},
+			"d1_databases": [
+				{
+					"binding": "DB",
+					"database_name": "vantera-staging",
+					"database_id": "fbf31f11-8bec-42e9-96cd-4abdbd1f9d90"
+				}
+			],
+			"r2_buckets": [
+				{
+					"binding": "BUNDLES",
+					"bucket_name": "vantera-bundles-staging"
+				}
+			],
+			"ratelimits": [
+				{
+					"name": "SYNC_LIMIT",
+					"namespace_id": "2001",
+					"simple": {
+						"limit": 300,
+						"period": 60
+					}
+				},
+				{
+					"name": "AUTH_LIMIT",
+					"namespace_id": "2002",
+					"simple": {
+						"limit": 60,
+						"period": 60
+					}
+				}
+			]
+		}
+	}
+	// Secrets — never here. `wrangler secret put <NAME>` per environment:
+	//   REVENUECAT_WEBHOOK_SECRET   the Authorization value RevenueCat sends
+	//   REVENUECAT_API_KEY          for reconciliation reads
+	//   EMAIL_LINK_SIGNING_KEY      HMAC key for magic links
+}
