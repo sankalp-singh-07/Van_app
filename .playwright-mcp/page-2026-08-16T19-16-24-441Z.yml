@@ -1,0 +1,96 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "VANTERA" [ref=e7] [cursor=pointer]:
+      - /url: index.html
+    - navigation [ref=e8]:
+      - link "Support" [ref=e9] [cursor=pointer]:
+        - /url: support.html
+      - link "Privacy" [ref=e10] [cursor=pointer]:
+        - /url: privacy.html
+      - link "Terms" [ref=e11] [cursor=pointer]:
+        - /url: terms.html
+  - main [ref=e12]:
+    - generic [ref=e13]:
+      - paragraph [ref=e14]: Autonomy tracker for van dwellers
+      - heading "How long can you stay out?" [level=1] [ref=e15]
+      - paragraph [ref=e16]: VANTERA answers that in one number — 3d 18h — from your fresh water, grey water, battery and propane, measured against how fast you actually use them.
+    - heading "The binding constraint is rarely the one you expect" [level=2] [ref=e17]
+    - paragraph [ref=e18]:
+      - text: Most van builds are sold on solar and battery. Most trips actually end because the grey tank is full. VANTERA says which resource binds
+      - emphasis [ref=e19]: for you
+      - text: ", and keeps saying it as you log real fills and dumps — so the number gets more honest the longer you use it."
+    - generic [ref=e20]:
+      - generic [ref=e21]:
+        - heading "Learned consumption" [level=3] [ref=e22]
+        - paragraph [ref=e23]: Every log entry sharpens the rate. No guessing at litres-per-day from a spec sheet you never read.
+      - generic [ref=e24]:
+        - heading "Solar forecast" [level=3] [ref=e25]
+        - paragraph [ref=e26]: Broadband irradiance and your array geometry, not a weather icon — so tomorrow's charge is physics, not a lookup table.
+      - generic [ref=e27]:
+        - heading "Offline first" [level=3] [ref=e28]
+        - paragraph [ref=e29]: The whole app works in airplane mode, including downloaded map regions and the service-point finder. Nothing waits on a bar of signal.
+      - generic [ref=e30]:
+        - heading "Water, dump and propane stops" [level=3] [ref=e31]
+        - paragraph [ref=e32]: Ranked by real detour cost against your route, with height barriers and free/paid marked.
+    - heading "Your position never leaves your phone" [level=2] [ref=e33]
+    - paragraph [ref=e34]: "Where you park and sleep is the most sensitive thing this app knows, so it is engineered as a constraint rather than a promise:"
+    - list [ref=e35]:
+      - listitem [ref=e36]:
+        - text: The on-device database is
+        - strong [ref=e37]: encrypted
+        - text: ", and log coordinates are stored rounded."
+      - listitem [ref=e38]: A continuous-integration gate fails the build if any coordinate is ever serialised into an outbound request — including analytics and crash reports.
+      - listitem [ref=e39]:
+        - text: The sync server has
+        - strong [ref=e40]: no column
+        - text: that can hold a user coordinate. The cheapest way to keep a promise is to have nowhere to break it.
+      - listitem [ref=e41]:
+        - text: The one unavoidable disclosure — a
+        - strong [ref=e42]: ~1.1 km cell
+        - text: for the solar forecast — goes to VANTERA's own proxy, never to a third party.
+      - listitem [ref=e43]:
+        - text: Analytics are
+        - strong [ref=e44]: opt-in
+        - text: and nothing is buffered while you have not answered. No account is needed to use the app at all.
+    - paragraph [ref=e45]:
+      - link "Read the full privacy policy →" [ref=e46] [cursor=pointer]:
+        - /url: privacy.html
+    - heading "Pricing" [level=2] [ref=e47]
+    - generic [ref=e48]:
+      - paragraph [ref=e49]:
+        - strong [ref=e50]: 7-day free trial
+        - text: ", then a monthly or annual subscription. The annual plan is cheaper per month. The exact price in your currency is shown by the App Store or Google Play before you confirm — it is set there, never here."
+      - paragraph [ref=e51]:
+        - text: Subscriptions renew automatically until cancelled, and you cancel from your store account at any time. Full details in the
+        - link "subscription terms" [ref=e52] [cursor=pointer]:
+          - /url: terms.html#subscriptions
+        - text: .
+    - heading "Status" [level=2] [ref=e53]
+    - generic [ref=e54]:
+      - paragraph [ref=e55]: Pre-release
+      - paragraph [ref=e56]:
+        - text: VANTERA is in build, not yet on the App Store or Google Play. If you want a TestFlight or Play beta invite, mail
+        - link "sidd.develops@gmail.com" [ref=e57] [cursor=pointer]:
+          - /url: mailto:sidd.develops@gmail.com?subject=VANTERA%20beta
+        - text: and say which platform.
+    - heading "The developer" [level=2] [ref=e58]
+    - paragraph [ref=e59]:
+      - text: VANTERA is built by
+      - strong [ref=e60]: Siddhant Singh
+      - text: ", an independent developer. There is no company behind it, no ad network in it, and nobody to sell your data to. Questions, bugs, feature arguments and licence complaints all go to the same place:"
+      - link "sidd.develops@gmail.com" [ref=e61] [cursor=pointer]:
+        - /url: mailto:sidd.develops@gmail.com
+      - text: .
+  - contentinfo [ref=e62]:
+    - navigation [ref=e63]:
+      - link "Support" [ref=e64] [cursor=pointer]:
+        - /url: support.html
+      - link "Privacy" [ref=e65] [cursor=pointer]:
+        - /url: privacy.html
+      - link "Terms" [ref=e66] [cursor=pointer]:
+        - /url: terms.html
+      - link "Delete your data" [ref=e67] [cursor=pointer]:
+        - /url: delete-account.html
+      - link "Licences" [ref=e68] [cursor=pointer]:
+        - /url: licenses.html
+    - paragraph [ref=e69]: © 2026 Siddhant Singh. Map data © OpenStreetMap contributors, ODbL. Weather by Open-Meteo, CC BY 4.0.

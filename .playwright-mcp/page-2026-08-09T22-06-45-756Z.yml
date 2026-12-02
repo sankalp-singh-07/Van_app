@@ -1,0 +1,156 @@
+- generic [active] [ref=f8e1]:
+  - generic [ref=f8e2]:
+    - 'img "Vantera mark: a gauge ring opened by a V-shaped aperture, with a waypoint dot at its center" [ref=f8e3]'
+    - img "Vantera wordmark" [ref=f8e5]
+    - paragraph [ref=f8e14]: How long can you stay out
+    - paragraph [ref=f8e15]: identity guidelines ↓
+  - main [ref=f8e16]:
+    - generic [ref=f8e17]:
+      - paragraph [ref=f8e18]: 01 / The mark
+      - heading "One ring, four things said at once" [level=2] [ref=f8e19]
+      - paragraph [ref=f8e20]: "Vantera answers a single question — how long can you stay out — and shows the answer as an arc. The mark is that arc, promoted to a symbol. Nothing in it is decoration: every element restates a rule the product already lives by."
+      - generic [ref=f8e21]:
+        - generic [ref=f8e22]:
+          - heading "The V aperture" [level=3] [ref=f8e31]
+          - paragraph [ref=f8e32]: The ring opens at north through a V-shaped cut — the initial carried in negative space, read before it is noticed.
+        - generic [ref=f8e33]:
+          - heading "The gauge sweep" [level=3] [ref=f8e40]
+          - paragraph [ref=f8e41]: The band is the autonomy gauge from the reveal — the arc a number lands on after 4,150 ms. It sweeps clockwise from the right terminal.
+        - generic [ref=f8e42]:
+          - heading "Measured → estimated" [level=3] [ref=f8e49]
+          - paragraph [ref=f8e50]: "State Rule 2, verbatim: solid where the rate is measured, breaking into ticks where it is still an estimate. The future dissolves; the record does not."
+        - generic [ref=f8e51]:
+          - heading "The waypoint" [level=3] [ref=f8e57]
+          - paragraph [ref=f8e58]: "A dot at dead center: you, here, now. It doubles as the map-pin language of the service layer and anchors the mark at small sizes."
+    - generic [ref=f8e59]:
+      - paragraph [ref=f8e60]: 02 / Construction
+      - heading "Drawn on a compass, specified in degrees" [level=2] [ref=f8e61]
+      - paragraph [ref=f8e62]:
+        - text: The mark lives on a 100-unit canvas. One module
+        - emphasis [ref=f8e63]: S = 13
+        - text: (the band width) sizes everything else — the dot is S/2, clearspace is measured in S. The aperture and ticks are angular, so the mark rebuilds exactly at any scale.
+      - generic [ref=f8e64]:
+        - img "Construction drawing of the mark with guide circles, aperture lines and angle annotations" [ref=f8e65]:
+          - generic [ref=f8e78]:
+            - generic [ref=f8e79]: apex 50,37
+            - generic [ref=f8e80]: ±29.6°
+            - generic [ref=f8e81]: S/2
+            - generic [ref=f8e82]: R32
+            - generic [ref=f8e83]: band S=13
+            - generic [ref=f8e84]: ticks 9° / 6°
+        - paragraph [ref=f8e86]: Terminals fall ±18° off north at the centerline — the cut is angular, never radial.
+      - table [ref=f8e88]:
+        - rowgroup [ref=f8e89]:
+          - row [ref=f8e90]:
+            - columnheader "Element" [ref=f8e91]
+            - columnheader "Specification" [ref=f8e92]
+          - row [ref=f8e93]:
+            - cell "Canvas" [ref=f8e94]
+            - cell "100 × 100, center 50,50" [ref=f8e95]
+          - row [ref=f8e96]:
+            - cell "Ring" [ref=f8e97]
+            - cell "R 32 centerline · band S = 13 (25.5 → 38.5)" [ref=f8e98]
+          - row [ref=f8e99]:
+            - cell "Aperture" [ref=f8e100]
+            - cell "apex 50,37 · half-angle 29.6° · terminals ±18° at centerline" [ref=f8e101]
+          - row [ref=f8e102]:
+            - cell "Sweep" [ref=f8e103]
+            - cell "solid 247° clockwise from the right terminal" [ref=f8e104]
+          - row [ref=f8e105]:
+            - cell "Ticks" [ref=f8e106]
+            - cell "3 × 9° on 6° gaps, then a 26° terminal block · butt-cut" [ref=f8e107]
+          - row [ref=f8e108]:
+            - cell "Dot" [ref=f8e109]
+            - cell "R 6.5 = S/2, dead center" [ref=f8e110]
+          - row [ref=f8e111]:
+            - cell "Wordmark" [ref=f8e112]
+            - cell "monoline capitals · cap 40 · stroke 7 · round caps · tracking 14" [ref=f8e113]
+    - generic [ref=f8e114]:
+      - paragraph [ref=f8e115]: 03 / Lockups
+      - heading "Three arrangements, one clearspace rule" [level=2] [ref=f8e116]
+      - paragraph [ref=f8e117]:
+        - text: Horizontal for surfaces with width, stacked for splash and print, the mark alone wherever the name is already established. Keep a margin of
+        - emphasis [ref=f8e118]: 1S
+        - text: (one band width) clear on all sides; nothing enters it, including the tagline.
+      - img "Horizontal lockup with clearspace boundary marked at one module S" [ref=f8e120]:
+        - generic [ref=f8e123]:
+          - generic [ref=f8e124]: S
+          - generic [ref=f8e125]: S
+      - generic [ref=f8e126]:
+        - generic [ref=f8e127]: A · horizontal
+        - generic [ref=f8e131]: B · stacked
+        - generic [ref=f8e136]: C · mark only
+      - paragraph [ref=f8e140]: Minimum sizes — mark 16 px (use the simplified small mark below 24 px) · horizontal lockup 110 px · print 5 mm mark height.
+    - generic [ref=f8e141]:
+      - paragraph [ref=f8e142]: 04 / Color
+      - heading "Signal lime on the void — never the reverse" [level=2] [ref=f8e143]
+      - paragraph [ref=f8e144]: "The identity is dark-first because the product is: campsites at night, OLED dashboards, one bright number. Lime is the voice of the brand and is spent on the mark, the answer and nothing else. On light grounds the mark goes to ink; lime never sits on white."
+      - generic [ref=f8e145]:
+        - generic [ref=f8e148]:
+          - generic [ref=f8e149]: Signal Lime
+          - text: "#E4FF54 · the answer"
+        - generic [ref=f8e152]:
+          - generic [ref=f8e153]: Void
+          - text: "#0B0D0E · ground"
+        - generic [ref=f8e156]:
+          - generic [ref=f8e157]: Panel
+          - text: "#14171A · surface"
+        - generic [ref=f8e160]:
+          - generic [ref=f8e161]: Paper
+          - text: "#F2F4F3 · text / light ground"
+      - generic [ref=f8e162]:
+        - generic [ref=f8e165]:
+          - generic [ref=f8e166]: Fresh
+          - text: "#4CC9E8 · water"
+        - generic [ref=f8e169]:
+          - generic [ref=f8e170]: Grey
+          - text: "#8A7FA8 · grey tank"
+        - generic [ref=f8e173]:
+          - generic [ref=f8e174]: Propane
+          - text: "#FF9E4A · lpg / staging"
+        - generic [ref=f8e177]:
+          - generic [ref=f8e178]: OK
+          - text: "#4ADE80 · healthy state"
+      - paragraph [ref=f8e179]: Resource colors belong to the gauges inside the product; battery rides the accent. They never recolor the logo.
+      - generic [ref=f8e180]:
+        - generic [ref=f8e181]: Primary · lime / void
+        - generic [ref=f8e185]: Light ground · ink
+        - generic [ref=f8e189]: Mono · paper
+        - generic [ref=f8e193]: Reveal · glow permitted
+    - generic [ref=f8e197]:
+      - paragraph [ref=f8e198]: 05 / App icon
+      - heading "Unbadged in production, banded everywhere else" [level=2] [ref=f8e199]
+      - paragraph [ref=f8e200]: "Three flavors install side by side, so the icon carries the environment: prod ships clean, dev wears the lime band, staging the orange — exactly as the build table in the README specifies. The band sits under the mark, never over it."
+      - generic [ref=f8e201]:
+        - generic [ref=f8e202]: Vantera · prod
+        - generic [ref=f8e207]:
+          - img [ref=f8e208]:
+            - generic [ref=f8e211]: DEV
+          - generic [ref=f8e214]: Vantera Dev · lime band
+        - generic [ref=f8e215]:
+          - img [ref=f8e216]:
+            - generic [ref=f8e219]: STG
+          - generic [ref=f8e222]: Vantera Staging · orange band
+      - generic [ref=f8e223]:
+        - paragraph [ref=f8e227]: 96 px · full
+        - paragraph [ref=f8e231]: 48 px · full
+        - paragraph [ref=f8e235]: 24 px · simplified
+        - paragraph [ref=f8e239]: 16 px · simplified
+      - paragraph [ref=f8e240]: Below 24 px the estimation ticks close into a solid band and the dot grows to R 7.5 — the silhouette survives, the detail retires.
+    - generic [ref=f8e241]:
+      - paragraph [ref=f8e242]: 06 / Misuse
+      - heading "Four ways to break it" [level=2] [ref=f8e243]
+      - paragraph [ref=f8e244]: The mark is a gauge. Everything below turns it back into decoration.
+      - generic [ref=f8e245]:
+        - paragraph [ref=f8e250]: "&#10005; Don't rotate — the aperture points north, always."
+        - paragraph [ref=f8e255]: "&#10005; Don't recolor outside lime, ink or paper."
+        - paragraph [ref=f8e261]: "&#10005; Don't close the aperture — a full ring says nothing."
+        - paragraph [ref=f8e267]: "&#10005; Don't drop the waypoint — the dot is the \"you\" in the question."
+  - contentinfo [ref=f8e268]:
+    - paragraph [ref=f8e270]:
+      - strong [ref=f8e271]: Note on the name.
+      - text: "\"Vantera\" is a declared placeholder (README,"
+      - code [ref=f8e272]: com.vantera.app
+      - text: ). The gauge, ticks and waypoint survive any rename; the V aperture is the one name-coupled element and holds for any successor name beginning with V. Source SVGs live in
+      - code [ref=f8e273]: design/logo/
+      - text: .
