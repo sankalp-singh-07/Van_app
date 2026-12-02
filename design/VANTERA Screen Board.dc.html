@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="design_doc_mode" content="canvas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#E8E9E5;font-family:Inter,system-ui,sans-serif}
+a{color:#3a5200;text-decoration:none}a:hover{color:#7A9200}
+</style>
+</helmet>
+<div style="padding:52px 64px 140px">
+
+<div style="max-width:1200px">
+  <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:4px;color:#8a8e89">VANTERA <span style="color:#b5b8b2">Â· placeholder name</span></div>
+  <div style="font-size:30px;font-weight:700;letter-spacing:-0.02em;color:#17181A;margin-top:10px">Screen board â€” v1</div>
+  <div style="font-size:14px;color:#5c605d;margin-top:8px;line-height:1.55;max-width:760px">Full inventory for review: design system, onboarding â†’ reveal â†’ paywall, trial arc, core loop, service finder, widgets and notifications. Dark mode first, iPhone 16 Pro (393Ã—852pt). A separate <a href="VANTERA Onboarding Flow.dc.html">tap-through prototype</a> covers the same onboarding arc live.</div>
+  <div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">
+    <span style="font-family:'JetBrains Mono',monospace;font-size:11px;background:#17181A;color:#E4FF54;border-radius:999px;padding:5px 12px">accent #E4FF54</span>
+    <span style="font-family:'JetBrains Mono',monospace;font-size:11px;background:#fff;color:#3c403d;border:1px solid #d5d7d1;border-radius:999px;padding:5px 12px">Inter + JetBrains Mono</span>
+    <span style="font-family:'JetBrains Mono',monospace;font-size:11px;background:#fff;color:#3c403d;border:1px solid #d5d7d1;border-radius:999px;padding:5px 12px">8pt grid Â· r16 / r12 / r999</span>
+    <span style="font-family:'JetBrains Mono',monospace;font-size:11px;background:#fff;color:#3c403d;border:1px solid #d5d7d1;border-radius:999px;padding:5px 12px">demo rig: Sprinter Â· 2 crew Â· grey binds at 3d 18h</span>
+  </div>
+</div>
+
+<section id="g1" style="margin-top:64px;scroll-margin-top:16px">
+<div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 8px">A</span><span style="font-size:18px;font-weight:700;color:#17181A">Design system</span><span style="font-size:13px;color:#6b6f6d">tokens Â· type Â· gauge states Â· components</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start;margin-top:22px">
+
+  <div id="a1" style="background:#0B0D0E;border-radius:20px;padding:24px;width:540px;box-sizing:border-box;scroll-margin-top:16px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B;margin-bottom:18px">A1 Â· COLOUR TOKENS</div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px 24px">
+      <div style="display:flex;align-items:center;gap:10px"><span style="width:28px;height:28px;border-radius:8px;background:#0B0D0E;border:1px solid #232729;flex:none"></span><div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">--bg-base</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">#0B0D0E Â· near-black, green-grey cast</div></div></div>
+      <div style="display:flex;align-items:center;gap:10px"><span style="width:28px;height:28px;border-radius:8px;background:#4CC9E8;flex:none"></span><div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">--water</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">#4CC9E8 Â· semantic, everywhere</div></div></div>
+      <div style="display:flex;align-items:center;gap:10px"><span style="width:28px;height:28px;border-radius:8px;background:#14171A;border:1px solid #232729;flex:none"></span><div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">--bg-raised</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">#14171A Â· cards, sheets</div></div></div>
+      <div style="display:flex;align-items:center;gap:10px"><span style="width:28px;height:28px;border-radius:8px;background:#8A7FA8;flex:none"></span><div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">--grey-water</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">#8A7FA8</div></div></div>
+      <div style="display:flex;align-items:center;gap:10px"><span style="width:28px;height:28px;border-radius:8px;background:#0A0C0D;border:1px solid #232729;flex:none"></span><div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">--bg-inset</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">#0A0C0D Â· inputs, wells</div></div></div>
+      <div style="display:flex;align-items:center;gap:10px"><span style="width:28px;height:28px;border-radius:8px;background:#E4FF54;flex:none"></span><div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">--power / --accent</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">#E4FF54 Â· hero number, CTA, active</div></div></div>
+      <div style="display:flex;align-items:center;gap:10px"><span style="width:28px;height:28px;border-radius:8px;background:#232729;flex:none"></span><div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">--border</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">#232729</div></div></div>
+      <div style="display:flex;align-items:center;gap:10px"><span style="width:28px;height:28px;border-radius:8px;background:#FF9E4A;flex:none"></span><div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">--propane</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">#FF9E4A</div></div></div>
+      <div style="display:flex;align-items:center;gap:10px"><span style="width:28px;height:28px;border-radius:8px;background:#F2F4F3;flex:none"></span><div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">--text-primary</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">#F2F4F3</div></div></div>
+      <div style="display:flex;align-items:center;gap:10px"><span style="width:28px;height:28px;border-radius:8px;background:#FF5C4D;flex:none"></span><div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">--danger</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">#FF5C4D Â· critical only</div></div></div>
+      <div style="display:flex;align-items:center;gap:10px"><span style="width:28px;height:28px;border-radius:8px;background:#9BA3A5;flex:none"></span><div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">--text-secondary</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">#9BA3A5</div></div></div>
+      <div style="display:flex;align-items:center;gap:10px"><span style="width:28px;height:28px;border-radius:8px;background:#4ADE80;flex:none"></span><div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">--ok</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">#4ADE80 Â· confirmations only</div></div></div>
+      <div style="display:flex;align-items:center;gap:10px"><span style="width:28px;height:28px;border-radius:8px;background:#5F686B;flex:none"></span><div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">--text-tertiary</div><div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">#5F686B</div></div></div>
+    </div>
+    <div style="margin-top:18px;background:#F7F6F3;border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:14px">
+      <span style="width:24px;height:24px;border-radius:7px;background:#7A9200;flex:none"></span>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#3c403d;line-height:1.5">light mode Â· base #F7F6F3 Â· accent shifts to #7A9200 for contrast Â· semantic hues darkened</div>
+    </div>
+  </div>
+
+  <div id="a2" style="background:#0B0D0E;border-radius:20px;padding:24px;width:430px;box-sizing:border-box;scroll-margin-top:16px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B;margin-bottom:16px">A2 Â· TYPE</div>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <div style="display:flex;align-items:baseline;gap:14px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;width:24px;flex:none">56</span><span style="font-size:56px;font-weight:600;letter-spacing:-0.02em;color:#F2F4F3;line-height:1">Move</span></div>
+      <div style="display:flex;align-items:baseline;gap:14px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;width:24px;flex:none">34</span><span style="font-size:34px;font-weight:600;letter-spacing:-0.02em;color:#F2F4F3;line-height:1.1">Screen title</span></div>
+      <div style="display:flex;align-items:baseline;gap:14px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;width:24px;flex:none">24</span><span style="font-size:24px;font-weight:600;letter-spacing:-0.02em;color:#F2F4F3">Section header</span></div>
+      <div style="display:flex;align-items:baseline;gap:14px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;width:24px;flex:none">20</span><span style="font-size:20px;font-weight:600;color:#F2F4F3">Card title</span></div>
+      <div style="display:flex;align-items:baseline;gap:14px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;width:24px;flex:none">17</span><span style="font-size:17px;color:#F2F4F3">Body / buttons</span></div>
+      <div style="display:flex;align-items:baseline;gap:14px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;width:24px;flex:none">15</span><span style="font-size:15px;color:#9BA3A5">Secondary body</span></div>
+      <div style="display:flex;align-items:baseline;gap:14px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;width:24px;flex:none">13</span><span style="font-size:13px;color:#9BA3A5">Caption, microcopy</span></div>
+      <div style="display:flex;align-items:baseline;gap:14px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;width:24px;flex:none">11</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B">MONO LABELS Â· TAGS</span></div>
+    </div>
+    <div style="border-top:1px solid #232729;margin-top:18px;padding-top:16px">
+      <div style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:64px;font-weight:500;letter-spacing:-0.04em;color:#E4FF54;line-height:1">3d 18h</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;margin-top:8px;line-height:1.6">data numerals: JetBrains Mono, tabular â€” never jitter on update<br>hero renders 96â€“120pt Â· 7:1 contrast Â· readable at arm's length</div>
+    </div>
+  </div>
+
+  <div id="a3" style="background:#0B0D0E;border-radius:20px;padding:24px;width:430px;box-sizing:border-box;scroll-margin-top:16px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B;margin-bottom:16px">A3 Â· GAUGE â€” ALL STATES</div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px 10px">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><svg width="72" height="72" viewBox="0 0 80 80"><circle cx="40" cy="40" r="32" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 40 40)"></circle><circle cx="40" cy="40" r="32" fill="none" stroke="#4CC9E8" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 40 40)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">14d+</span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.5px;color:#5F686B">FULL</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><svg width="72" height="72" viewBox="0 0 80 80"><circle cx="40" cy="40" r="32" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 40 40)"></circle><circle cx="40" cy="40" r="32" fill="none" stroke="#4CC9E8" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="49 51" transform="rotate(135 40 40)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">4d 13h</span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.5px;color:#5F686B">HEALTHY</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><svg width="72" height="72" viewBox="0 0 80 80"><circle cx="40" cy="40" r="32" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 40 40)"></circle><circle cx="40" cy="40" r="32" fill="none" stroke="#FF9E4A" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="21 79" transform="rotate(135 40 40)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#FF9E4A">1d 21h</span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.5px;color:#FF9E4A">WARNING</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><svg width="72" height="72" viewBox="0 0 80 80"><circle cx="40" cy="40" r="32" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 40 40)"></circle><circle cx="40" cy="40" r="32" fill="none" stroke="#FF5C4D" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="8 92" transform="rotate(135 40 40)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#FF5C4D">0d 16h</span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.5px;color:#FF5C4D">CRITICAL</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><svg width="72" height="72" viewBox="0 0 80 80"><circle cx="40" cy="40" r="32" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 40 40)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B">â€”</span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.5px;color:#5F686B">UNKNOWN</span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><svg width="72" height="72" viewBox="0 0 80 80"><circle cx="40" cy="40" r="32" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 40 40)"></circle><circle cx="40" cy="40" r="32" fill="none" stroke="#9BA3A5" stroke-width="5" pathLength="100" stroke-dasharray="2 2.5" stroke-dashoffset="25" transform="rotate(135 40 40)" opacity="0.8"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5">est 3d</span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1.5px;color:#5F686B">LEARNING</span></div>
+    </div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;margin-top:16px;line-height:1.6">270Â° sweep Â· fills with spring (m1 Â· k180 Â· d22, 700â€“900ms)<br>state readable without colour: tag + value + state label<br>VoiceOver: â€œGrey water, 88% full, 1 day remaining, your current limitâ€</div>
+  </div>
+
+  <div id="a4" style="background:#0B0D0E;border-radius:20px;padding:24px;width:430px;box-sizing:border-box;display:flex;flex-direction:column;gap:14px;scroll-margin-top:16px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B;margin-bottom:2px">A4 Â· BUTTONS Â· INPUTS Â· CONTROLS</div>
+    <div style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600">Primary â€” 56pt, one per screen</div>
+    <div style="display:flex;gap:10px">
+      <div style="flex:1;display:flex;align-items:center;justify-content:center;height:48px;border-radius:14px;background:#14171A;border:1px solid #2E3437;color:#F2F4F3;font-size:15px;font-weight:500">Secondary</div>
+      <div style="flex:1;display:flex;align-items:center;justify-content:center;height:48px;border-radius:14px;color:#9BA3A5;font-size:15px">Quiet</div>
+      <div style="flex:1;display:flex;align-items:center;justify-content:center;height:48px;border-radius:14px;border:1px solid rgba(255,92,77,.4);color:#FF5C4D;font-size:15px">Destructive</div>
+    </div>
+    <div style="background:#0A0C0D;border:1px solid #232729;border-radius:12px;color:#5F686B;font-size:16px;padding:13px 14px">Search vans</div>
+    <div style="padding:4px 2px">
+      <div style="display:flex;justify-content:space-between;margin-bottom:10px"><span style="font-size:15px;font-weight:500;color:#F2F4F3">Fresh water</span><span style="font-family:'JetBrains Mono',monospace;font-size:17px;color:#4CC9E8">100 L</span></div>
+      <div style="position:relative;height:22px"><div style="position:absolute;top:9px;left:0;right:0;height:4px;border-radius:2px;background:#232729"></div><div style="position:absolute;top:9px;left:0;width:23%;height:4px;border-radius:2px;background:#4CC9E8"></div><div style="position:absolute;top:0;left:23%;width:22px;height:22px;border-radius:50%;background:#F2F4F3;border:1px solid #2E3437;box-shadow:0 1px 5px rgba(0,0,0,.55)"></div></div>
+    </div>
+    <div style="display:flex;gap:6px">
+      <div style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;background:#232729;color:#F2F4F3;border:1px solid #2E3437;font-weight:600">LiFePOâ‚„</div>
+      <div style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;color:#9BA3A5;border:1px solid #1B1F21">AGM</div>
+      <div style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;color:#9BA3A5;border:1px solid #1B1F21">Lead-acid</div>
+    </div>
+    <div style="display:flex;align-items:center;gap:16px">
+      <div style="width:51px;height:31px;border-radius:999px;background:#E4FF54;position:relative;flex:none"><span style="position:absolute;top:2px;right:2px;width:27px;height:27px;border-radius:50%;background:#0B0D0E"></span></div>
+      <div style="width:51px;height:31px;border-radius:999px;background:#232729;position:relative;flex:none"><span style="position:absolute;top:2px;left:2px;width:27px;height:27px;border-radius:50%;background:#5F686B"></span></div>
+      <div style="display:flex;flex:none;border:1px solid #232729;border-radius:999px;overflow:hidden"><span style="padding:5px 12px;font-size:12px;font-family:'JetBrains Mono',monospace;background:#232729;color:#F2F4F3">L</span><span style="padding:5px 12px;font-size:12px;font-family:'JetBrains Mono',monospace;color:#5F686B">gal</span></div>
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">toggles Â· unit pill (persists globally)</span>
+    </div>
+  </div>
+
+  <div id="a5" style="background:#0B0D0E;border-radius:20px;padding:24px;width:430px;box-sizing:border-box;display:flex;flex-direction:column;gap:12px;scroll-margin-top:16px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B;margin-bottom:2px">A5 Â· ROWS Â· PINS Â· TOAST Â· NAV</div>
+    <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:13px 16px;display:flex;align-items:center;gap:12px"><span style="width:10px;height:10px;border-radius:2px;background:#4CC9E8;flex:none"></span><div style="flex:1"><div style="font-size:15px;color:#F2F4F3">Potable water Â· Aire de Sarlat</div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;margin-top:2px">12 km Â· on route Â· free</div></div><span style="color:#5F686B">â€º</span></div>
+    <div style="background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:13px 16px;display:flex;align-items:center;gap:12px"><span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8;flex:none"></span><div style="flex:1"><div style="font-size:15px;color:#F2F4F3">Dumped grey</div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;margin-top:2px">Tue 14:20 Â· âˆ’38 L</div></div><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5">log row</span></div>
+    <div style="display:flex;align-items:center;gap:18px;padding:6px 2px">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:2px"><span style="width:30px;height:30px;border-radius:50%;background:#4CC9E8;color:#06282f;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">W</span><span style="width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:7px solid #4CC9E8"></span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:2px"><span style="width:30px;height:30px;border-radius:50%;background:#8A7FA8;color:#1c1727;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">G</span><span style="width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:7px solid #8A7FA8"></span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:2px"><span style="width:30px;height:30px;border-radius:50%;background:#3a3f42;color:#F2F4F3;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">B</span><span style="width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:7px solid #3a3f42"></span></div>
+      <div style="display:flex;flex-direction:column;align-items:center;gap:2px"><span style="width:34px;height:34px;border-radius:50%;background:#FF9E4A;color:#33200c;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;box-shadow:0 0 0 3px rgba(228,255,84,.9)">L</span><span style="width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:7px solid #FF9E4A"></span></div>
+      <span style="background:#14171A;border:1px solid #2E3437;border-radius:999px;padding:4px 10px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">Ã—4</span>
+      <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B">pins: W / G / B / L Â· selected ring Â· cluster</span>
+    </div>
+    <div style="background:#14171A;border:1px solid #2E3437;border-radius:12px;padding:12px 16px;font-size:14px;color:#F2F4F3;text-align:center;box-shadow:0 8px 30px rgba(0,0,0,.5)">Logged. The model is learning your van.</div>
+    <div style="display:flex;border-top:1px solid #232729;padding-top:12px">
+      <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#E4FF54">HOME</span>
+      <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">LOG</span>
+      <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">MAP</span>
+      <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">BUILD</span>
+      <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">VAN</span>
+    </div>
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;line-height:1.6">depth = border + inset, never drop shadow Â· density fine in logs<br>radius: 16 cards Â· 12 inputs Â· 999 pills Â· 20pt screen margins</div>
+  </div>
+
+</div>
+</section>
+
+<section id="g2" style="margin-top:72px;scroll-margin-top:16px">
+<div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 8px">B</span><span style="font-size:18px;font-weight:700;color:#17181A">Onboarding</span><span style="font-size:13px;color:#6b6f6d">no account, no price mention â€” under 90s to the reveal</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start;margin-top:22px">
+
+  <div id="b1" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">B1</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Cold open</span><span style="font-size:11.5px;color:#6b6f6d">one line, no logo lockup</span></div>
+    <div data-screen-label="B1 Cold open" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box;padding:0">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;padding:0 24px">
+        <div style="font-size:12px;font-family:'JetBrains Mono',monospace;letter-spacing:3px;color:#5F686B">VANTERA</div>
+        <div style="font-size:34px;font-weight:600;letter-spacing:-0.02em;line-height:1.15;text-wrap:pretty">How many days until you have to move?</div>
+        <div style="font-size:17px;color:#9BA3A5;line-height:1.45">Most van dwellers guess. You're about to know.</div>
+      </div>
+      <div style="padding:0 24px 24px">
+        <div style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600">Set up my van</div>
+        <div style="text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;margin-top:12px">60 seconds Â· no account needed</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="b2" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">B2</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Rig picker</span><span style="font-size:11.5px;color:#6b6f6d">selected state â€” the first competence signal</span></div>
+    <div data-screen-label="B2 Rig picker" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="flex:1;display:flex;flex-direction:column;padding:8px 20px 24px;min-height:0">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B;margin-bottom:8px">STEP 1 / 4</div>
+        <div style="font-size:24px;font-weight:600;letter-spacing:-0.02em">Which van?</div>
+        <div style="font-size:15px;color:#9BA3A5;margin:4px 0 14px">Pick your base vehicle â€” we already know its specs.</div>
+        <div style="background:#0A0C0D;border:1px solid #232729;border-radius:12px;color:#5F686B;font-size:16px;padding:12px 14px">Search vans</div>
+        <div style="flex:1;display:flex;flex-direction:column;gap:8px;margin-top:12px;min-height:0;overflow:hidden">
+          <div style="display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:16px;background:#14171A;border:1px solid #2E3437">
+            <svg width="56" height="26" viewBox="0 0 72 30"><path d="M3 24 L3 12 Q3 8 7 8 L34 8 L42 2 L64 2 Q69 2 69 7 L69 24" fill="none" stroke="#9BA3A5" stroke-width="2" stroke-linejoin="round"></path><circle cx="17" cy="24" r="4.5" fill="none" stroke="#9BA3A5" stroke-width="2"></circle><circle cx="55" cy="24" r="4.5" fill="none" stroke="#9BA3A5" stroke-width="2"></circle></svg>
+            <div style="flex:1"><div style="font-size:16px;font-weight:500">Mercedes Sprinter</div><div style="font-size:12px;color:#5F686B;font-family:'JetBrains Mono',monospace;margin-top:2px">L2H2 Â· LWB</div></div>
+            <div style="width:20px;height:20px;border-radius:999px;background:#E4FF54;color:#0B0D0E;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700">âœ“</div>
+          </div>
+          <div style="display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:16px;border:1px solid #1B1F21">
+            <svg width="56" height="26" viewBox="0 0 72 30"><path d="M3 24 L3 12 Q3 8 7 8 L34 8 L42 2 L64 2 Q69 2 69 7 L69 24" fill="none" stroke="#5F686B" stroke-width="2" stroke-linejoin="round"></path><circle cx="17" cy="24" r="4.5" fill="none" stroke="#5F686B" stroke-width="2"></circle><circle cx="55" cy="24" r="4.5" fill="none" stroke="#5F686B" stroke-width="2"></circle></svg>
+            <div style="flex:1"><div style="font-size:16px;font-weight:500">Fiat Ducato</div><div style="font-size:12px;color:#5F686B;font-family:'JetBrains Mono',monospace;margin-top:2px">also Boxer / Jumper Â· L3H2</div></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:16px;border:1px solid #1B1F21">
+            <svg width="56" height="26" viewBox="0 0 72 30"><path d="M3 24 L3 12 Q3 8 7 8 L34 8 L42 2 L64 2 Q69 2 69 7 L69 24" fill="none" stroke="#5F686B" stroke-width="2" stroke-linejoin="round"></path><circle cx="17" cy="24" r="4.5" fill="none" stroke="#5F686B" stroke-width="2"></circle><circle cx="55" cy="24" r="4.5" fill="none" stroke="#5F686B" stroke-width="2"></circle></svg>
+            <div style="flex:1"><div style="font-size:16px;font-weight:500">Ford Transit</div><div style="font-size:12px;color:#5F686B;font-family:'JetBrains Mono',monospace;margin-top:2px">L3H2</div></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:16px;border:1px solid #1B1F21;opacity:.75">
+            <svg width="56" height="26" viewBox="0 0 72 30"><path d="M3 24 L3 12 Q3 8 7 8 L34 8 L42 2 L64 2 Q69 2 69 7 L69 24" fill="none" stroke="#5F686B" stroke-width="2" stroke-linejoin="round"></path><circle cx="17" cy="24" r="4.5" fill="none" stroke="#5F686B" stroke-width="2"></circle><circle cx="55" cy="24" r="4.5" fill="none" stroke="#5F686B" stroke-width="2"></circle></svg>
+            <div style="flex:1"><div style="font-size:16px;font-weight:500">VW Crafter</div><div style="font-size:12px;color:#5F686B;font-family:'JetBrains Mono',monospace;margin-top:2px">also MAN TGE Â· L3H3</div></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:16px;border:1px solid #1B1F21;opacity:.45">
+            <svg width="56" height="26" viewBox="0 0 72 30"><path d="M3 24 L3 12 Q3 8 7 8 L34 8 L42 2 L64 2 Q69 2 69 7 L69 24" fill="none" stroke="#5F686B" stroke-width="2" stroke-linejoin="round"></path><circle cx="17" cy="24" r="4.5" fill="none" stroke="#5F686B" stroke-width="2"></circle><circle cx="55" cy="24" r="4.5" fill="none" stroke="#5F686B" stroke-width="2"></circle></svg>
+            <div style="flex:1"><div style="font-size:16px;font-weight:500">VW T6.1</div><div style="font-size:12px;color:#5F686B;font-family:'JetBrains Mono',monospace;margin-top:2px">SWB Â· pop-top common</div></div>
+          </div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 6px">
+          <span style="background:#14171A;border:1px solid #232729;border-radius:999px;padding:5px 10px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">wheelbase <span style="color:#F2F4F3">3,924 mm</span></span>
+          <span style="background:#14171A;border:1px solid #232729;border-radius:999px;padding:5px 10px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">roof <span style="color:#F2F4F3">2.43 m</span></span>
+          <span style="background:#14171A;border:1px solid #232729;border-radius:999px;padding:5px 10px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">kerb <span style="color:#F2F4F3">2,140 kg</span></span>
+          <span style="background:#14171A;border:1px solid #232729;border-radius:999px;padding:5px 10px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">GVWR <span style="color:#F2F4F3">3,500 kg</span></span>
+          <span style="background:#14171A;border:1px solid #232729;border-radius:999px;padding:5px 10px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">payload <span style="color:#F2F4F3">1,360 kg</span></span>
+        </div>
+        <div style="font-size:11px;color:#5F686B;margin-bottom:12px;font-family:'JetBrains Mono',monospace">confirmed from factory data</div>
+        <div style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;flex:none">Continue</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="b3" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">B3</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Systems</span><span style="font-size:11.5px;color:#6b6f6d">defaults per rig Â· inline teaching Â· scrolls on device</span></div>
+    <div data-screen-label="B3 Systems" style="width:393px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="padding:8px 20px 24px;display:flex;flex-direction:column;gap:10px">
+        <div style="display:flex;align-items:center;justify-content:space-between">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B">STEP 2 / 4</div>
+          <div style="display:flex;border:1px solid #232729;border-radius:999px;overflow:hidden"><span style="padding:5px 12px;font-size:12px;font-family:'JetBrains Mono',monospace;background:#232729;color:#F2F4F3">L</span><span style="padding:5px 12px;font-size:12px;font-family:'JetBrains Mono',monospace;color:#5F686B">gal</span></div>
+        </div>
+        <div style="font-size:24px;font-weight:600;letter-spacing:-0.02em">Your systems</div>
+        <div style="font-size:15px;color:#9BA3A5;margin-top:-6px">Defaults are typical for a Sprinter build. Adjust to yours.</div>
+        <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px"><span style="font-size:15px;font-weight:500">Fresh water</span><span style="font-family:'JetBrains Mono',monospace;font-size:17px;color:#4CC9E8">100 L</span></div>
+          <div style="position:relative;height:22px"><div style="position:absolute;top:9px;left:0;right:0;height:4px;border-radius:2px;background:#232729"></div><div style="position:absolute;top:9px;left:0;width:23%;height:4px;border-radius:2px;background:#4CC9E8"></div><div style="position:absolute;top:0;left:23%;width:22px;height:22px;border-radius:50%;background:#F2F4F3;border:1px solid #2E3437;box-shadow:0 1px 5px rgba(0,0,0,.55)"></div></div>
+        </div>
+        <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px"><span style="font-size:15px;font-weight:500">Grey tank</span><span style="font-family:'JetBrains Mono',monospace;font-size:17px;color:#8A7FA8">45 L</span></div>
+          <div style="position:relative;height:22px"><div style="position:absolute;top:9px;left:0;right:0;height:4px;border-radius:2px;background:#232729"></div><div style="position:absolute;top:9px;left:0;width:19%;height:4px;border-radius:2px;background:#8A7FA8"></div><div style="position:absolute;top:0;left:19%;width:22px;height:22px;border-radius:50%;background:#F2F4F3;border:1px solid #2E3437;box-shadow:0 1px 5px rgba(0,0,0,.55)"></div></div>
+          <div style="display:flex;gap:6px;margin-top:12px">
+            <span style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;background:#232729;color:#F2F4F3;border:1px solid #2E3437;font-weight:600">Cassette</span>
+            <span style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;color:#9BA3A5;border:1px solid #1B1F21">Black tank</span>
+            <span style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;color:#9BA3A5;border:1px solid #1B1F21">None</span>
+          </div>
+        </div>
+        <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px"><span style="font-size:15px;font-weight:500">Leisure battery</span><span style="font-family:'JetBrains Mono',monospace;font-size:17px;color:#E4FF54">200 Ah</span></div>
+          <div style="position:relative;height:22px"><div style="position:absolute;top:9px;left:0;right:0;height:4px;border-radius:2px;background:#232729"></div><div style="position:absolute;top:9px;left:0;width:27%;height:4px;border-radius:2px;background:#E4FF54"></div><div style="position:absolute;top:0;left:27%;width:22px;height:22px;border-radius:50%;background:#F2F4F3;border:1px solid #2E3437;box-shadow:0 1px 5px rgba(0,0,0,.55)"></div></div>
+          <div style="display:flex;gap:6px;margin-top:12px">
+            <span style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;background:#232729;color:#F2F4F3;border:1px solid #2E3437;font-weight:600">LiFePOâ‚„</span>
+            <span style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;color:#9BA3A5;border:1px solid #1B1F21">AGM</span>
+            <span style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;color:#9BA3A5;border:1px solid #1B1F21">Lead-acid</span>
+          </div>
+          <div style="font-size:13px;color:#9BA3A5;margin-top:10px;line-height:1.4">LiFePOâ‚„ gives you ~90% of that â€” 180 Ah usable.</div>
+        </div>
+        <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px"><span style="font-size:15px;font-weight:500">Solar array</span><span style="font-family:'JetBrains Mono',monospace;font-size:17px;color:#E4FF54">400 W</span></div>
+          <div style="position:relative;height:22px"><div style="position:absolute;top:9px;left:0;right:0;height:4px;border-radius:2px;background:#232729"></div><div style="position:absolute;top:9px;left:0;width:33%;height:4px;border-radius:2px;background:#E4FF54"></div><div style="position:absolute;top:0;left:33%;width:22px;height:22px;border-radius:50%;background:#F2F4F3;border:1px solid #2E3437;box-shadow:0 1px 5px rgba(0,0,0,.55)"></div></div>
+        </div>
+        <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px"><span style="font-size:15px;font-weight:500">Propane</span><span style="font-family:'JetBrains Mono',monospace;font-size:17px;color:#FF9E4A">22 kg</span></div>
+          <div style="display:flex;gap:6px">
+            <span style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;color:#9BA3A5;border:1px solid #1B1F21">6 kg</span>
+            <span style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;background:#232729;color:#F2F4F3;border:1px solid #2E3437;font-weight:600">11 kg</span>
+            <span style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;color:#9BA3A5;border:1px solid #1B1F21">13 kg</span>
+          </div>
+          <div style="display:flex;gap:6px;margin-top:6px">
+            <span style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;color:#9BA3A5;border:1px solid #1B1F21">1 bottle</span>
+            <span style="flex:1;padding:10px 6px;border-radius:10px;text-align:center;font-size:13px;background:#232729;color:#F2F4F3;border:1px solid #2E3437;font-weight:600">2 bottles</span>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;margin-top:4px">Continue</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="b4" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">B4</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Crew</span><span style="font-size:11.5px;color:#6b6f6d">small, warm, fast</span></div>
+    <div data-screen-label="B4 Crew" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="flex:1;display:flex;flex-direction:column;padding:8px 20px 24px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B;margin-bottom:8px">STEP 3 / 4</div>
+        <div style="font-size:24px;font-weight:600;letter-spacing:-0.02em">Who's aboard?</div>
+        <div style="font-size:15px;color:#9BA3A5;margin:4px 0 20px">Water and power scale with people.</div>
+        <div style="padding:16px;font-size:16px;border-radius:14px;color:#9BA3A5;border:1px solid #1B1F21;margin-bottom:8px">Just me</div>
+        <div style="padding:16px;font-size:16px;border-radius:14px;background:#14171A;color:#F2F4F3;border:1px solid #2E3437;font-weight:600;margin-bottom:8px">Two of us</div>
+        <div style="padding:16px;font-size:16px;border-radius:14px;color:#9BA3A5;border:1px solid #1B1F21;margin-bottom:8px">Two + kids</div>
+        <div style="padding:13px 16px;font-size:15px;border-radius:14px;color:#9BA3A5;border:1px solid #1B1F21;margin-top:8px">+ dog</div>
+        <div style="flex:1"></div>
+        <div style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600">Continue</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="b5" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">B5</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Location primer</span><span style="font-size:11.5px;color:#6b6f6d">the honest reason, before the system dialog</span></div>
+    <div data-screen-label="B5 Location primer" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="flex:1;display:flex;flex-direction:column;padding:8px 24px 32px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B">STEP 4 / 4</div>
+        <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px">
+          <svg width="64" height="64" viewBox="0 0 64 64"><circle cx="32" cy="32" r="11" fill="none" stroke="#E4FF54" stroke-width="2.5"></circle><g stroke="#E4FF54" stroke-width="2.5" stroke-linecap="round"><line x1="32" y1="6" x2="32" y2="14"></line><line x1="32" y1="50" x2="32" y2="58"></line><line x1="6" y1="32" x2="14" y2="32"></line><line x1="50" y1="32" x2="58" y2="32"></line><line x1="13.6" y1="13.6" x2="19.3" y2="19.3"></line><line x1="44.7" y1="44.7" x2="50.4" y2="50.4"></line><line x1="13.6" y1="50.4" x2="19.3" y2="44.7"></line><line x1="44.7" y1="19.3" x2="50.4" y2="13.6"></line></g></svg>
+          <div style="font-size:24px;font-weight:600;letter-spacing:-0.02em;line-height:1.2">We need your location for one thing: sunlight.</div>
+          <div style="font-size:16px;color:#9BA3A5;line-height:1.5">Solar yield changes enormously by latitude and season. Without it we'd be guessing at your power.</div>
+          <div style="font-size:14px;color:#5F686B;line-height:1.5">Nothing is uploaded. Your position never leaves the phone.</div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600">Allow location</div>
+        <div style="text-align:center;font-size:15px;color:#9BA3A5;padding:14px 0 0">Enter it manually</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<section id="g3" style="margin-top:72px;scroll-margin-top:16px">
+<div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 8px">C</span><span style="font-size:18px;font-weight:700;color:#17181A">The Reveal â€” signature moment</span><span style="font-size:13px;color:#6b6f6d">â‰ˆ4.2s Â· skippable by tap Â· frame-by-frame spec</span></div>
+
+<div style="display:flex;align-items:center;gap:0;margin-top:22px;max-width:1240px;background:#0B0D0E;border-radius:14px;padding:14px 18px">
+  <div style="width:7%;min-width:0"><div style="height:8px;border-radius:4px 0 0 4px;background:#232729"></div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#5F686B;margin-top:6px">0.0 tracks</div></div>
+  <div style="width:30%;min-width:0;padding-left:2px"><div style="height:8px;background:#3a4147"></div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#9BA3A5;margin-top:6px">0.3â€“1.5 arcs fill Â· spring m1 k180 d22 Â· +180ms stagger</div></div>
+  <div style="width:8%;min-width:0;padding-left:2px"><div style="height:8px;background:#232729"></div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#5F686B;margin-top:6px">recede</div></div>
+  <div style="width:26%;min-width:0;padding-left:2px"><div style="height:8px;background:#E4FF54"></div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#E4FF54;margin-top:6px">1.9â€“3.0 number counts Â· lands + medium haptic</div></div>
+  <div style="width:19%;min-width:0;padding-left:2px"><div style="height:8px;background:#3a4147"></div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#9BA3A5;margin-top:6px">3.2 constraint copy fades</div></div>
+  <div style="width:10%;min-width:0;padding-left:2px"><div style="height:8px;border-radius:0 4px 4px 0;background:#232729"></div><div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#5F686B;margin-top:6px">4.0 strip up</div></div>
+</div>
+
+<div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;margin-top:24px">
+
+  <div id="c1" style="display:flex;flex-direction:column;gap:8px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">C1</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#3c403d">0.0â€“0.3s</span></div>
+    <div style="zoom:0.5"><div style="width:393px;height:852px;background:#070809;border-radius:32px;box-shadow:0 0 0 2px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;align-items:center;padding-top:120px;box-sizing:border-box">
+      <svg width="220" height="220" viewBox="0 0 220 220">
+        <circle cx="110" cy="110" r="92" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="77" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="62" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="47" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 110 110)"></circle>
+      </svg>
+    </div></div>
+    <div style="font-size:11.5px;color:#5c605d;max-width:196px;line-height:1.5">Cut to near-black. Four thin tracks fade in, unfilled. 200ms ease-out.</div>
+  </div>
+
+  <div id="c2" style="display:flex;flex-direction:column;gap:8px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">C2</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#3c403d">0.3â€“1.5s</span></div>
+    <div style="zoom:0.5"><div style="width:393px;height:852px;background:#070809;border-radius:32px;box-shadow:0 0 0 2px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;align-items:center;padding-top:120px;box-sizing:border-box">
+      <svg width="220" height="220" viewBox="0 0 220 220">
+        <circle cx="110" cy="110" r="92" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="77" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="62" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="47" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="92" fill="none" stroke="#4CC9E8" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="48.7 51.3" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="77" fill="none" stroke="#8A7FA8" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="40.2 59.8" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="62" fill="none" stroke="#E4FF54" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="58.8 41.2" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="47" fill="none" stroke="#FF9E4A" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="75 25" transform="rotate(135 110 110)"></circle>
+      </svg>
+      <div style="display:flex;gap:16px;margin-top:4px">
+        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#4CC9E8">Hâ‚‚O</span>
+        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#8A7FA8">GRY</span>
+        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#E4FF54">PWR</span>
+        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#FF9E4A">LPG</span>
+      </div>
+    </div></div>
+    <div style="font-size:11.5px;color:#5c605d;max-width:196px;line-height:1.5">Each arc fills in sequence, 180ms apart. Spring m1 Â· k180 Â· d22 â€” slight overshoot, settles in 700â€“900ms. Labels fade beneath.</div>
+  </div>
+
+  <div id="c3" style="display:flex;flex-direction:column;gap:8px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">C3</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#3c403d">1.6â€“1.9s</span></div>
+    <div style="zoom:0.5"><div style="width:393px;height:852px;background:#070809;border-radius:32px;box-shadow:0 0 0 2px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;align-items:center;padding-top:120px;box-sizing:border-box">
+      <div style="opacity:.28;transform:scale(.92)">
+      <svg width="220" height="220" viewBox="0 0 220 220">
+        <circle cx="110" cy="110" r="92" fill="none" stroke="#4CC9E8" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="48.7 51.3" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="77" fill="none" stroke="#8A7FA8" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="40.2 59.8" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="62" fill="none" stroke="#E4FF54" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="58.8 41.2" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="47" fill="none" stroke="#FF9E4A" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="75 25" transform="rotate(135 110 110)"></circle>
+      </svg>
+      </div>
+    </div></div>
+    <div style="font-size:11.5px;color:#5c605d;max-width:196px;line-height:1.5">Arcs dim to 30% and recede â€” scale .92, 700ms. They stay: the number sits on top of its evidence.</div>
+  </div>
+
+  <div id="c4" style="display:flex;flex-direction:column;gap:8px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">C4</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#3c403d">1.9â€“3.0s</span></div>
+    <div style="zoom:0.5"><div style="width:393px;height:852px;background:#070809;border-radius:32px;box-shadow:0 0 0 2px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;align-items:center;padding-top:120px;box-sizing:border-box">
+      <div style="opacity:.28;transform:scale(.92)">
+      <svg width="220" height="220" viewBox="0 0 220 220">
+        <circle cx="110" cy="110" r="92" fill="none" stroke="#4CC9E8" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="48.7 51.3" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="77" fill="none" stroke="#8A7FA8" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="40.2 59.8" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="62" fill="none" stroke="#E4FF54" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="58.8 41.2" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="47" fill="none" stroke="#FF9E4A" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="75 25" transform="rotate(135 110 110)"></circle>
+      </svg>
+      </div>
+      <div style="text-align:center;margin-top:24px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:#5F686B;margin-bottom:10px">YOUR AUTONOMY</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:88px;font-weight:500;letter-spacing:-0.04em;color:#E4FF54;line-height:1">2d 09h</div>
+      </div>
+    </div></div>
+    <div style="font-size:11.5px;color:#5c605d;max-width:196px;line-height:1.5">Number counts 0 â†’ 3d 18h in 1100ms. Never a lerp: fast ramp, hard deceleration into the final value â€” a needle. Tabular figures, no jitter. Medium haptic on land. (Subsequent updates: 350ms.)</div>
+  </div>
+
+  <div id="c5" style="display:flex;flex-direction:column;gap:8px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">C5</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#3c403d">3.2â€“4.0s</span></div>
+    <div style="zoom:0.5"><div style="width:393px;height:852px;background:#070809;border-radius:32px;box-shadow:0 0 0 2px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;align-items:center;padding-top:120px;box-sizing:border-box">
+      <div style="opacity:.28;transform:scale(.92)">
+      <svg width="220" height="220" viewBox="0 0 220 220">
+        <circle cx="110" cy="110" r="92" fill="none" stroke="#4CC9E8" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="48.7 51.3" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="77" fill="none" stroke="#8A7FA8" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="40.2 59.8" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="62" fill="none" stroke="#E4FF54" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="58.8 41.2" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="47" fill="none" stroke="#FF9E4A" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="75 25" transform="rotate(135 110 110)"></circle>
+      </svg>
+      </div>
+      <div style="text-align:center;margin-top:24px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:#5F686B;margin-bottom:10px">YOUR AUTONOMY</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:88px;font-weight:500;letter-spacing:-0.04em;color:#E4FF54;line-height:1">3d 18h</div>
+      </div>
+      <div style="text-align:center;margin-top:44px;padding:0 24px">
+        <div style="font-size:20px;font-weight:600;color:#F2F4F3">Grey water runs out first.</div>
+        <div style="font-size:15px;color:#9BA3A5;margin-top:6px">Not power. Most people get this wrong.</div>
+      </div>
+    </div></div>
+    <div style="font-size:11.5px;color:#5c605d;max-width:196px;line-height:1.5">Beat. Constraint copy fades in slowly, 900ms. This line is the emotional hook â€” the user now knows something. If power binds instead, copy adapts: â€œPower runs out first â€” and your grey tank has 6 days of headroom you're not using.â€</div>
+  </div>
+
+  <div id="c6" style="display:flex;flex-direction:column;gap:8px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">C6</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#3c403d">4.0s â†’ rest</span></div>
+    <div style="zoom:0.5"><div style="width:393px;height:852px;background:#070809;border-radius:32px;box-shadow:0 0 0 2px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;align-items:center;padding:100px 24px 32px;box-sizing:border-box">
+      <div style="opacity:.28;transform:scale(.92)">
+      <svg width="200" height="200" viewBox="0 0 220 220">
+        <circle cx="110" cy="110" r="92" fill="none" stroke="#4CC9E8" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="48.7 51.3" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="77" fill="none" stroke="#8A7FA8" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="40.2 59.8" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="62" fill="none" stroke="#E4FF54" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="58.8 41.2" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="47" fill="none" stroke="#FF9E4A" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="75 25" transform="rotate(135 110 110)"></circle>
+      </svg>
+      </div>
+      <div style="text-align:center;margin-top:14px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:#5F686B;margin-bottom:10px">YOUR AUTONOMY</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:88px;font-weight:500;letter-spacing:-0.04em;color:#E4FF54;line-height:1">3d 18h</div>
+      </div>
+      <div style="text-align:center;margin-top:22px">
+        <div style="font-size:20px;font-weight:600;color:#F2F4F3">Grey water runs out first.</div>
+        <div style="font-size:15px;color:#9BA3A5;margin-top:6px">Not power. Most people get this wrong.</div>
+      </div>
+      <div style="flex:1"></div>
+      <div style="width:100%">
+        <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:14px 16px;box-sizing:border-box">
+          <div style="display:flex;justify-content:space-between;margin-bottom:10px">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">Now</span><span style="width:8px;height:8px;border-radius:999px;background:#8A7FA8"></span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">Sun</span><span style="width:8px;height:8px;border-radius:999px;background:#8A7FA8;opacity:.85"></span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">Mon</span><span style="width:8px;height:8px;border-radius:999px;background:#8A7FA8;opacity:.7"></span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">Tue</span><span style="width:8px;height:8px;border-radius:999px;background:#8A7FA8;opacity:.55"></span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">Wed</span><span style="width:8px;height:8px;border-radius:999px;background:#E4FF54"></span></div>
+          </div>
+          <div style="font-size:13px;color:#9BA3A5;line-height:1.45;border-top:1px solid #232729;padding-top:10px"><span style="color:#F2F4F3;font-weight:600">Wednesday</span> â€” cloud cover drops solar to 40%. Power becomes your limit instead.</div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;margin-top:12px">How we got this</div>
+      </div>
+    </div></div>
+    <div style="font-size:11.5px;color:#5c605d;max-width:196px;line-height:1.5">5-day strip slides up (500ms, cubic-bezier(.2,.8,.3,1)) with a genuine insight â€” the constraint changing day by day. Resting state = this frame.</div>
+  </div>
+
+  <div style="background:#0B0D0E;border-radius:20px;padding:24px;width:300px;box-sizing:border-box">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B;margin-bottom:14px">MOTION RULES</div>
+    <div style="font-size:13px;color:#9BA3A5;line-height:1.7">
+      <div style="margin-bottom:10px"><span style="color:#F2F4F3;font-weight:600">Gauges</span> â€” spring m1 Â· k180 Â· d22, slight overshoot, 700â€“900ms.</div>
+      <div style="margin-bottom:10px"><span style="color:#F2F4F3;font-weight:600">Numbers</span> â€” never lerp. Fast ramp, hard decel. 1100ms hero, 350ms updates.</div>
+      <div style="margin-bottom:10px"><span style="color:#F2F4F3;font-weight:600">Transitions</span> â€” shared-element where data persists; else 240ms ease-out, 8pt vertical offset.</div>
+      <div style="margin-bottom:10px"><span style="color:#F2F4F3;font-weight:600">Haptics</span> â€” medium impact when the number lands. Light on every log entry. Nothing else.</div>
+      <div><span style="color:#F2F4F3;font-weight:600">Reduce Motion</span> â€” everything cross-fades instead. Feedback never disabled, only movement.</div>
+    </div>
+  </div>
+
+  <div id="c7" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">C7</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Constraint explainer</span><span style="font-size:11.5px;color:#6b6f6d">show your work â€” this audience checks it</span></div>
+    <div data-screen-label="C7 Constraint explainer" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="flex:1;display:flex;flex-direction:column;padding:8px 20px 24px">
+        <div style="font-size:24px;font-weight:600;letter-spacing:-0.02em">The arithmetic</div>
+        <div style="font-size:15px;color:#9BA3A5;margin:4px 0 16px">We show our work. You'd check it anyway.</div>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="background:#14171A;border:1px solid #2E3437;border-radius:16px;padding:14px 16px">
+            <div style="display:flex;align-items:center;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#8A7FA8">GRY</span><span style="font-size:15px;font-weight:500">Grey water</span><span style="flex:1"></span><span style="font-family:'JetBrains Mono',monospace;font-size:15px">â‰ˆ 3.8 days</span></div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;margin-top:8px;line-height:1.6">45 L capacity Â· cassette<br>est. 12 L/day Â· two people</div>
+          </div>
+          <div style="background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:14px 16px;opacity:.75">
+            <div style="display:flex;align-items:center;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#4CC9E8">Hâ‚‚O</span><span style="font-size:15px;font-weight:500">Fresh water</span><span style="flex:1"></span><span style="font-family:'JetBrains Mono',monospace;font-size:15px">â‰ˆ 4.5 days</span></div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;margin-top:8px;line-height:1.6">100 L capacity<br>est. 22 L/day Â· two people</div>
+          </div>
+          <div style="background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:14px 16px;opacity:.75">
+            <div style="display:flex;align-items:center;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#E4FF54">PWR</span><span style="font-size:15px;font-weight:500">Power</span><span style="flex:1"></span><span style="font-family:'JetBrains Mono',monospace;font-size:15px">â‰ˆ 5.5 days</span></div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;margin-top:8px;line-height:1.6">2,304 Wh usable (90% DoD)<br>est. 420 Wh/day net of solar</div>
+          </div>
+          <div style="background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:14px 16px;opacity:.75">
+            <div style="display:flex;align-items:center;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#FF9E4A">LPG</span><span style="font-size:15px;font-weight:500">Propane</span><span style="flex:1"></span><span style="font-family:'JetBrains Mono',monospace;font-size:15px">14 d+</span></div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;margin-top:8px;line-height:1.6">2 Ã— 11 kg bottles<br>est. 0.3 kg/day Â· cooking + heat</div>
+          </div>
+        </div>
+        <div style="font-size:13px;color:#5F686B;line-height:1.5;padding:10px 4px">These are estimates from your setup. Log your first few fills and this gets specific to you â€” most users are within 8% after two weeks.</div>
+        <div style="flex:1"></div>
+        <div style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600">Keep my number live</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<section id="g4" style="margin-top:72px;scroll-margin-top:16px">
+<div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 8px">D</span><span style="font-size:18px;font-weight:700;color:#17181A">Paywall â€” A/B variants</span><span style="font-size:13px;color:#6b6f6d">3 headline framings Â· trial-eligible + ineligible Â· terms above the fold, live-updating</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start;margin-top:22px">
+
+  <div id="d1" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">D1</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Variant A â€” personal number</span><span style="font-size:11.5px;color:#6b6f6d">default Â· trial-eligible</span></div>
+    <div data-screen-label="D1 Paywall personal" style="width:393px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B"><span>9:41</span><span style="display:flex;gap:16px;align-items:center"><span>LTE Â· 87%</span><span style="color:#3a4145;font-size:14px">âœ•</span></span></div>
+      <div style="padding:8px 20px 28px">
+        <div style="display:inline-flex;align-items:center;gap:7px;background:#14171A;border:1px solid #232729;border-radius:999px;padding:5px 12px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5;margin-bottom:14px"><span style="color:#4ADE80">âœ“</span>Sprinter â€” set up</div>
+        <div style="font-size:28px;font-weight:600;letter-spacing:-0.02em;line-height:1.15">You're at 3 days, 18 hours.</div>
+        <div style="font-size:17px;color:#9BA3A5;margin:6px 0 18px">Now let's keep it that way.</div>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:18px">
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">Never hunt for water again</span> Â· service points filtered by what you actually need, on your route, offline</div></div>
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">Know before you're stuck</span> Â· a nudge two days out, not two hours</div></div>
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">It learns your van</span> Â· after a fortnight it's using your real consumption, not our estimate</div></div>
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">Design your electrics properly</span> Â· the average botched power system costs $12,000 to redo</div></div>
+        </div>
+        <div style="font-size:12px;color:#5F686B;line-height:1.5;margin-bottom:10px">One ZTL fine in Italy is â‚¬100. One wasted drive looking for a tap is half a tank of diesel.</div>
+        <div style="border-radius:16px;padding:14px 16px;background:#14171A;border:1.5px solid #E4FF54;box-shadow:0 0 0 1px rgba(228,255,84,.15),0 0 28px rgba(228,255,84,.07)">
+          <div style="display:flex;align-items:center;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">ANNUAL</span><span style="flex:1"></span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1px;background:#E4FF54;color:#0B0D0E;border-radius:999px;padding:3px 8px;font-weight:600">BEST VALUE</span></div>
+          <div style="font-size:15px;margin-top:6px">7 days free, then $59.99 / year</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;margin-top:3px">$5.00/mo Â· save 50%</div>
+        </div>
+        <div style="border-radius:16px;padding:14px 16px;background:#14171A;border:1px solid #232729;margin-top:8px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">MONTHLY</div>
+          <div style="font-size:15px;margin-top:6px">7 days free, then $9.99 / month</div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;margin-top:14px">Start 7 days free</div>
+        <div style="font-size:13px;color:#9BA3A5;line-height:1.5;margin-top:10px;text-align:center">No charge today. We'll remind you on 13 August, two days before your trial ends. Cancel any time in Settings.</div>
+        <div style="font-size:11px;color:#5F686B;line-height:1.5;margin-top:8px;text-align:center">7 days free, then $59.99/year. Renews automatically. Cancel any time.</div>
+        <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px;margin-top:22px">
+          <div style="font-size:14px;line-height:1.5">â€œFirst app that tells me the one thing I actually need to know: when I have to move.â€</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;margin-top:8px">Sprinter full-timer Â· 14 months on the road</div>
+        </div>
+        <div style="display:flex;justify-content:center;gap:18px;padding:18px 0 0;font-size:12px;color:#5F686B"><span>Restore purchases</span><span>Terms</span><span>Privacy</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="d2" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">D2</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Variant B â€” loss framing</span><span style="font-size:11.5px;color:#6b6f6d">headline swap only</span></div>
+    <div data-screen-label="D2 Paywall loss" style="width:393px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B"><span>9:41</span><span style="display:flex;gap:16px;align-items:center"><span>LTE Â· 87%</span><span style="color:#3a4145;font-size:14px">âœ•</span></span></div>
+      <div style="padding:8px 20px 28px">
+        <div style="display:inline-flex;align-items:center;gap:7px;background:#14171A;border:1px solid #232729;border-radius:999px;padding:5px 12px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5;margin-bottom:14px"><span style="color:#4ADE80">âœ“</span>Sprinter â€” set up</div>
+        <div style="font-size:28px;font-weight:600;letter-spacing:-0.02em;line-height:1.15;text-wrap:pretty">Getting stuck costs more than knowing.</div>
+        <div style="font-size:17px;color:#9BA3A5;margin:6px 0 18px">A botched power system: $12,000. A wasted drive: half a tank of diesel.</div>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:18px">
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">Never hunt for water again</span> Â· service points filtered by what you actually need, on your route, offline</div></div>
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">Know before you're stuck</span> Â· a nudge two days out, not two hours</div></div>
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">It learns your van</span> Â· after a fortnight it's using your real consumption, not our estimate</div></div>
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">Design your electrics properly</span> Â· the average botched power system costs $12,000 to redo</div></div>
+        </div>
+        <div style="font-size:12px;color:#5F686B;line-height:1.5;margin-bottom:10px">One ZTL fine in Italy is â‚¬100. One wasted drive looking for a tap is half a tank of diesel.</div>
+        <div style="border-radius:16px;padding:14px 16px;background:#14171A;border:1.5px solid #E4FF54;box-shadow:0 0 0 1px rgba(228,255,84,.15),0 0 28px rgba(228,255,84,.07)">
+          <div style="display:flex;align-items:center;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">ANNUAL</span><span style="flex:1"></span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1px;background:#E4FF54;color:#0B0D0E;border-radius:999px;padding:3px 8px;font-weight:600">BEST VALUE</span></div>
+          <div style="font-size:15px;margin-top:6px">7 days free, then $59.99 / year</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;margin-top:3px">$5.00/mo Â· save 50%</div>
+        </div>
+        <div style="border-radius:16px;padding:14px 16px;background:#14171A;border:1px solid #232729;margin-top:8px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">MONTHLY</div>
+          <div style="font-size:15px;margin-top:6px">7 days free, then $9.99 / month</div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;margin-top:14px">Start 7 days free</div>
+        <div style="font-size:13px;color:#9BA3A5;line-height:1.5;margin-top:10px;text-align:center">No charge today. We'll remind you on 13 August, two days before your trial ends. Cancel any time in Settings.</div>
+        <div style="font-size:11px;color:#5F686B;line-height:1.5;margin-top:8px;text-align:center">7 days free, then $59.99/year. Renews automatically. Cancel any time.</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="d3" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">D3</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Variant C â€” social proof</span><span style="font-size:11.5px;color:#6b6f6d">headline swap only</span></div>
+    <div data-screen-label="D3 Paywall social" style="width:393px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B"><span>9:41</span><span style="display:flex;gap:16px;align-items:center"><span>LTE Â· 87%</span><span style="color:#3a4145;font-size:14px">âœ•</span></span></div>
+      <div style="padding:8px 20px 28px">
+        <div style="display:inline-flex;align-items:center;gap:7px;background:#14171A;border:1px solid #232729;border-radius:999px;padding:5px 12px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5;margin-bottom:14px"><span style="color:#4ADE80">âœ“</span>Sprinter â€” set up</div>
+        <div style="font-size:28px;font-weight:600;letter-spacing:-0.02em;line-height:1.15;text-wrap:pretty">â€œThe water anxiety is justâ€¦ gone.â€</div>
+        <div style="font-size:17px;color:#9BA3A5;margin:6px 0 18px">What full-timers tell us after the first fortnight.</div>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:18px">
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">Never hunt for water again</span> Â· service points filtered by what you actually need, on your route, offline</div></div>
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">Know before you're stuck</span> Â· a nudge two days out, not two hours</div></div>
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">It learns your van</span> Â· after a fortnight it's using your real consumption, not our estimate</div></div>
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">Design your electrics properly</span> Â· the average botched power system costs $12,000 to redo</div></div>
+        </div>
+        <div style="font-size:12px;color:#5F686B;line-height:1.5;margin-bottom:10px">One ZTL fine in Italy is â‚¬100. One wasted drive looking for a tap is half a tank of diesel.</div>
+        <div style="border-radius:16px;padding:14px 16px;background:#14171A;border:1.5px solid #E4FF54;box-shadow:0 0 0 1px rgba(228,255,84,.15),0 0 28px rgba(228,255,84,.07)">
+          <div style="display:flex;align-items:center;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">ANNUAL</span><span style="flex:1"></span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1px;background:#E4FF54;color:#0B0D0E;border-radius:999px;padding:3px 8px;font-weight:600">BEST VALUE</span></div>
+          <div style="font-size:15px;margin-top:6px">7 days free, then $59.99 / year</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;margin-top:3px">$5.00/mo Â· save 50%</div>
+        </div>
+        <div style="border-radius:16px;padding:14px 16px;background:#14171A;border:1px solid #232729;margin-top:8px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">MONTHLY</div>
+          <div style="font-size:15px;margin-top:6px">7 days free, then $9.99 / month</div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;margin-top:14px">Start 7 days free</div>
+        <div style="font-size:13px;color:#9BA3A5;line-height:1.5;margin-top:10px;text-align:center">No charge today. We'll remind you on 13 August, two days before your trial ends. Cancel any time in Settings.</div>
+        <div style="font-size:11px;color:#5F686B;line-height:1.5;margin-top:8px;text-align:center">7 days free, then $59.99/year. Renews automatically. Cancel any time.</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="d4" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">D4</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Trial-ineligible variant</span><span style="font-size:11.5px;color:#6b6f6d">reinstalls / past trials â€” never promise a trial the store refuses</span></div>
+    <div data-screen-label="D4 Paywall ineligible" style="width:393px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B"><span>9:41</span><span style="display:flex;gap:16px;align-items:center"><span>LTE Â· 87%</span><span style="color:#3a4145;font-size:14px">âœ•</span></span></div>
+      <div style="padding:8px 20px 28px">
+        <div style="display:inline-flex;align-items:center;gap:7px;background:#14171A;border:1px solid #232729;border-radius:999px;padding:5px 12px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5;margin-bottom:14px"><span style="color:#4ADE80">âœ“</span>Sprinter â€” set up</div>
+        <div style="font-size:13px;color:#9BA3A5;margin-bottom:10px">Welcome back. Your 12 logs and your consumption model are still here.</div>
+        <div style="font-size:28px;font-weight:600;letter-spacing:-0.02em;line-height:1.15">You're at 3 days, 18 hours.</div>
+        <div style="font-size:17px;color:#9BA3A5;margin:6px 0 18px">Now let's keep it that way.</div>
+        <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:18px">
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">Never hunt for water again</span> Â· service points filtered by what you actually need, on your route, offline</div></div>
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">Know before you're stuck</span> Â· a nudge two days out, not two hours</div></div>
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">It learns your van</span> Â· after a fortnight it's using your real consumption, not our estimate</div></div>
+          <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">Design your electrics properly</span> Â· the average botched power system costs $12,000 to redo</div></div>
+        </div>
+        <div style="border-radius:16px;padding:14px 16px;background:#14171A;border:1.5px solid #E4FF54;box-shadow:0 0 0 1px rgba(228,255,84,.15),0 0 28px rgba(228,255,84,.07)">
+          <div style="display:flex;align-items:center;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">ANNUAL</span><span style="flex:1"></span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1px;background:#E4FF54;color:#0B0D0E;border-radius:999px;padding:3px 8px;font-weight:600">BEST VALUE</span></div>
+          <div style="font-size:15px;margin-top:6px">$59.99 / year</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;margin-top:3px">$5.00/mo Â· save 50%</div>
+        </div>
+        <div style="border-radius:16px;padding:14px 16px;background:#14171A;border:1px solid #232729;margin-top:8px">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">MONTHLY</div>
+          <div style="font-size:15px;margin-top:6px">$9.99 / month</div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;margin-top:14px">Subscribe â€” $59.99/year</div>
+        <div style="font-size:11px;color:#5F686B;line-height:1.5;margin-top:10px;text-align:center">$59.99/year. Renews automatically. Cancel any time.</div>
+        <div style="display:flex;justify-content:center;gap:18px;padding:18px 0 0;font-size:12px;color:#5F686B"><span>Restore purchases</span><span>Terms</span><span>Privacy</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:#0B0D0E;border-radius:20px;padding:24px;width:300px;box-sizing:border-box">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B;margin-bottom:14px">PAYWALL RULES</div>
+    <div style="font-size:13px;color:#9BA3A5;line-height:1.7">
+      <div style="margin-bottom:10px">Trial on <span style="color:#F2F4F3">both plans</span> â€” restricting to annual reads as a squeeze to this audience.</div>
+      <div style="margin-bottom:10px">Terms line visible <span style="color:#F2F4F3">above the fold</span>, updates live on plan toggle (App Store 3.1.2 / Play policy).</div>
+      <div style="margin-bottom:10px">Trial eligibility queried at runtime â†’ render D1â€“D3 or D4. Never hard-code â€œ7 days freeâ€.</div>
+      <div style="margin-bottom:10px">One CTA per screen. Dismiss is a low-contrast âœ• in the nav â€” no competing â€œmaybe laterâ€.</div>
+      <div style="margin-bottom:10px">Dismiss â†’ soft re-entry (see <a href="#e5" style="color:#E4FF54">E5</a>): home stays visible, number frozen. No wall.</div>
+      <div>No fake timers, no fake scarcity, no disguised close, no pre-ticked upsells.</div>
+    </div>
+  </div>
+
+  <div style="background:#F7F6F3;border-radius:20px;padding:24px;width:300px;box-sizing:border-box;border:1px solid #d5d7d1">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#8a8e89;margin-bottom:14px">D1â€“D4 EXPERIMENT MATRIX</div>
+    <div style="font-size:13px;color:#3c403d;line-height:1.7">
+      <div style="margin-bottom:8px"><span style="font-weight:600">Only the headline block varies</span> between A/B/C â€” benefits, pricing, CTA and terms are held constant.</div>
+      <div style="margin-bottom:8px">Each framing ships in both eligibility states: eligible (trial copy) and ineligible (D4 deltas: returning-user line, CTA â†’ â€œSubscribeâ€, trial language dropped from cards + terms, reminder line removed).</div>
+      <div>Personalisation (their number, their van) appears in every variant â€” never generic.</div>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<section id="g5" style="margin-top:72px;scroll-margin-top:16px">
+<div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 8px">E</span><span style="font-size:18px;font-weight:700;color:#17181A">Trial arc</span><span style="font-size:13px;color:#6b6f6d">confirmed â†’ day-5 reminder â†’ day-7 â†’ soft lock Â· honest framing raises trust and net conversion</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start;margin-top:22px">
+
+  <div id="e1" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">E1</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Trial confirmed</span><span style="font-size:11.5px;color:#6b6f6d">real calendar date Â· hands the user a job</span></div>
+    <div data-screen-label="E1 Trial confirmed" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="flex:1;display:flex;flex-direction:column;padding:8px 24px 32px">
+        <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px">
+          <div style="font-size:30px;font-weight:600;letter-spacing:-0.02em">You're in. 7 days, on us.</div>
+          <div style="font-size:16px;color:#9BA3A5;line-height:1.5">Your trial ends on <span style="color:#F2F4F3;font-weight:600">15 August</span>. We'll remind you on 13 August.</div>
+          <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px;font-size:15px;line-height:1.5;color:#9BA3A5">One thing to do first: log your current water level. That's what turns our estimate into <span style="color:#F2F4F3">your</span> number.</div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600">Log my levels</div>
+        <div style="text-align:center;font-size:15px;color:#9BA3A5;padding:14px 0 0">I'll do it later</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="e2" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">E2</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Day-5 push â€” lock screen</span><span style="font-size:11.5px;color:#6b6f6d">honest reminder, sent by us, not only Apple's</span></div>
+    <div data-screen-label="E2 Day-5 push" style="width:393px;height:852px;background:linear-gradient(180deg,#101416 0%,#0B0D0E 55%,#08090a 100%);border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;align-items:center;box-sizing:border-box;padding:64px 16px 0">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:15px;color:#9BA3A5">Thursday 13 August</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:84px;font-weight:500;letter-spacing:-0.03em;color:#F2F4F3;line-height:1.05">09:41</div>
+      <div style="width:100%;margin-top:36px;display:flex;flex-direction:column;gap:10px">
+        <div style="background:rgba(20,23,26,.88);border:1px solid rgba(46,52,55,.8);border-radius:20px;padding:14px 16px;backdrop-filter:blur(10px)">
+          <div style="display:flex;align-items:center;gap:8px"><span style="width:20px;height:20px;border-radius:5px;background:#E4FF54;color:#0B0D0E;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700">V</span><span style="font-size:13px;font-weight:600">VANTERA</span><span style="flex:1"></span><span style="font-size:12px;color:#5F686B">now</span></div>
+          <div style="font-size:14px;font-weight:600;margin-top:8px">Two days left on your trial.</div>
+          <div style="font-size:14px;color:#9BA3A5;line-height:1.45;margin-top:2px">Your model is 84% accurate now. Nothing happens until the 15th.</div>
+        </div>
+        <div style="background:rgba(20,23,26,.55);border:1px solid rgba(46,52,55,.5);border-radius:20px;padding:14px 16px">
+          <div style="display:flex;align-items:center;gap:8px"><span style="width:20px;height:20px;border-radius:5px;background:#E4FF54;color:#0B0D0E;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700">V</span><span style="font-size:13px;font-weight:600">VANTERA</span><span style="flex:1"></span><span style="font-size:12px;color:#5F686B">2h ago</span></div>
+          <div style="font-size:14px;font-weight:600;margin-top:8px">Clear skies for four days.</div>
+          <div style="font-size:14px;color:#9BA3A5;line-height:1.45;margin-top:2px">Your solar covers you â€” water is still your limit.</div>
+        </div>
+      </div>
+      <div style="flex:1"></div>
+      <div style="width:139px;height:5px;border-radius:100px;background:rgba(255,255,255,.7);margin-bottom:8px"></div>
+    </div>
+  </div>
+
+  <div id="e3" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">E3</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Day-5 in-app sheet</span><span style="font-size:11.5px;color:#6b6f6d">a status card, not a save attempt</span></div>
+    <div data-screen-label="E3 Day-5 sheet" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box;position:relative">
+      <div style="position:absolute;inset:0;padding:18px 24px;opacity:.35;filter:blur(1px)">
+        <div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B"><span>9:41</span><span>LTE Â· 87%</span></div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:#5F686B;margin-top:28px">AUTONOMY</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:68px;font-weight:500;letter-spacing:-0.04em;color:#E4FF54;line-height:1.05;margin-top:6px">4d 02h</div>
+      </div>
+      <div style="position:absolute;inset:0;background:rgba(0,0,0,.5)"></div>
+      <div style="position:absolute;left:0;right:0;bottom:0;background:#14171A;border-top:1px solid #2E3437;border-radius:24px 24px 0 0;padding:14px 20px 44px">
+        <div style="width:36px;height:4px;border-radius:999px;background:#2E3437;margin:0 auto 16px"></div>
+        <div style="font-size:22px;font-weight:600;letter-spacing:-0.02em">Your trial ends 15 August.</div>
+        <div style="font-size:14px;color:#9BA3A5;margin:4px 0 16px">Since you started:</div>
+        <div style="display:flex;flex-direction:column;gap:10px;margin-bottom:16px">
+          <div style="display:flex;align-items:baseline;gap:10px"><span style="font-family:'JetBrains Mono',monospace;font-size:22px;color:#F2F4F3;width:64px;text-align:right">12</span><span style="font-size:14px;color:#9BA3A5">fills and dumps logged</span></div>
+          <div style="display:flex;align-items:baseline;gap:10px"><span style="font-family:'JetBrains Mono',monospace;font-size:22px;color:#4CC9E8;width:64px;text-align:right">9.2 L</span><span style="font-size:14px;color:#9BA3A5">/day â€” your real water use, measured</span></div>
+          <div style="display:flex;align-items:baseline;gap:10px"><span style="font-family:'JetBrains Mono',monospace;font-size:22px;color:#F2F4F3;width:64px;text-align:right">2</span><span style="font-size:14px;color:#9BA3A5">unplanned drives avoided</span></div>
+        </div>
+        <div style="font-size:14px;color:#9BA3A5;line-height:1.5;margin-bottom:16px">On the 15th your plan starts at $59.99/year. Nothing to do if you want to continue.</div>
+        <div style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600">Sounds good</div>
+        <div style="text-align:center;font-size:15px;color:#9BA3A5;padding:12px 0 0">Manage plan</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="e4" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">E4</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Day-7 â€” trial ends today</span><span style="font-size:11.5px;color:#6b6f6d">value receipt + plain statement</span></div>
+    <div data-screen-label="E4 Day-7" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box;position:relative">
+      <div style="position:absolute;inset:0;padding:18px 24px;opacity:.35;filter:blur(1px)">
+        <div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B"><span>9:41</span><span>LTE Â· 87%</span></div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:#5F686B;margin-top:28px">AUTONOMY</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:68px;font-weight:500;letter-spacing:-0.04em;color:#E4FF54;line-height:1.05;margin-top:6px">2d 20h</div>
+      </div>
+      <div style="position:absolute;inset:0;background:rgba(0,0,0,.5)"></div>
+      <div style="position:absolute;left:0;right:0;bottom:0;background:#14171A;border-top:1px solid #2E3437;border-radius:24px 24px 0 0;padding:14px 20px 44px">
+        <div style="width:36px;height:4px;border-radius:999px;background:#2E3437;margin:0 auto 16px"></div>
+        <div style="font-size:22px;font-weight:600;letter-spacing:-0.02em">Your trial ends today.</div>
+        <div style="font-size:14px;color:#9BA3A5;line-height:1.55;margin:8px 0 16px">This week: two unplanned drives avoided. Your model is 91% accurate and switching from estimates to your actual consumption.</div>
+        <div style="font-size:14px;color:#9BA3A5;line-height:1.5;margin-bottom:16px">$59.99/year starts tomorrow. Nothing to do if you want to continue.</div>
+        <div style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600">Sounds good</div>
+        <div style="text-align:center;font-size:15px;color:#9BA3A5;padding:12px 0 0">Manage plan</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="e5" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">E5</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Expired â€” soft lock</span><span style="font-size:11.5px;color:#6b6f6d">nothing wiped, no wall Â· number frozen at 40%</span></div>
+    <div data-screen-label="E5 Soft lock" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:4px 20px 0">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:#5F686B">VANTERA</div>
+      </div>
+      <div style="flex:1;padding:14px 20px 0">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:#5F686B">AUTONOMY</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:68px;font-weight:500;letter-spacing:-0.04em;color:#E4FF54;line-height:1.05;margin-top:6px;opacity:.4">3d 14h</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;margin-top:4px">last updated 15 August</div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:18px;opacity:.4">
+          <div style="background:#0A0C0D;border:1px solid #232729;border-radius:16px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px"><svg width="52" height="52" viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="#181C1E" stroke-width="4.5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 30 30)"></circle><circle cx="30" cy="30" r="24" fill="none" stroke="#4CC9E8" stroke-width="4.5" stroke-linecap="round" pathLength="100" stroke-dasharray="48.7 51.3" transform="rotate(135 30 30)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#4CC9E8">Hâ‚‚O</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px">â€”</span></div>
+          <div style="background:#0A0C0D;border:1px solid #232729;border-radius:16px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px"><svg width="52" height="52" viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="#181C1E" stroke-width="4.5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 30 30)"></circle><circle cx="30" cy="30" r="24" fill="none" stroke="#8A7FA8" stroke-width="4.5" stroke-linecap="round" pathLength="100" stroke-dasharray="40.2 59.8" transform="rotate(135 30 30)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#8A7FA8">GRY</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px">â€”</span></div>
+          <div style="background:#0A0C0D;border:1px solid #232729;border-radius:16px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px"><svg width="52" height="52" viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="#181C1E" stroke-width="4.5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 30 30)"></circle><circle cx="30" cy="30" r="24" fill="none" stroke="#E4FF54" stroke-width="4.5" stroke-linecap="round" pathLength="100" stroke-dasharray="58.8 41.2" transform="rotate(135 30 30)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#E4FF54">PWR</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px">â€”</span></div>
+          <div style="background:#0A0C0D;border:1px solid #232729;border-radius:16px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px"><svg width="52" height="52" viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="#181C1E" stroke-width="4.5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 30 30)"></circle><circle cx="30" cy="30" r="24" fill="none" stroke="#FF9E4A" stroke-width="4.5" stroke-linecap="round" pathLength="100" stroke-dasharray="75 25" transform="rotate(135 30 30)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#FF9E4A">LPG</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px">â€”</span></div>
+        </div>
+      </div>
+      <div style="margin:0 12px 8px;background:#14171A;border:1px solid #2E3437;border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:12px">
+        <div style="flex:1;font-size:13px;color:#9BA3A5;line-height:1.4">Your number stopped updating 3 days ago. Your model and your 12 logs are still here.</div>
+        <div style="color:#E4FF54;font-size:14px;font-weight:600;flex:none">Restart â†’</div>
+      </div>
+      <div style="display:flex;border-top:1px solid #232729;padding:10px 8px 26px;background:#0A0C0D">
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#E4FF54">HOME</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">LOG</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">MAP</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">BUILD</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">VAN</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:#0B0D0E;border-radius:20px;padding:24px;width:300px;box-sizing:border-box">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B;margin-bottom:14px">TRIAL DAY PLAN</div>
+    <div style="font-size:13px;color:#9BA3A5;line-height:1.7">
+      <div style="margin-bottom:8px"><span style="font-family:'JetBrains Mono',monospace;color:#E4FF54">D0</span> first levels logged â€” E1 hands off to quick log</div>
+      <div style="margin-bottom:8px"><span style="font-family:'JetBrains Mono',monospace;color:#E4FF54">D1</span> first real forecast push (E2, lower card)</div>
+      <div style="margin-bottom:8px"><span style="font-family:'JetBrains Mono',monospace;color:#E4FF54">D2â€“3</span> first service point used â€” push within 15 km</div>
+      <div style="margin-bottom:12px"><span style="font-family:'JetBrains Mono',monospace;color:#E4FF54">D4</span> second aha â€” the model adapts:</div>
+      <div style="background:#14171A;border:1px solid #232729;border-radius:12px;padding:12px 14px;margin-bottom:12px">
+        <div style="font-size:13px;color:#F2F4F3;line-height:1.5">Your actual water use is 9 L/day, not the 12 L we assumed. Your number just got <span style="color:#E4FF54">2 days longer</span>.</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:10px;color:#5F686B;margin-top:6px">in-app card Â· strongest retention moment</div>
+      </div>
+      <div style="margin-bottom:8px"><span style="font-family:'JetBrains Mono',monospace;color:#E4FF54">D5</span> reminder, honestly framed (E2 + E3)</div>
+      <div style="margin-bottom:8px"><span style="font-family:'JetBrains Mono',monospace;color:#E4FF54">D6</span> value receipt â€” â€œtwo unplanned drives avoidedâ€</div>
+      <div><span style="font-family:'JetBrains Mono',monospace;color:#E4FF54">D7</span> convert (E4) or soft-lock (E5)</div>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<section id="g6" style="margin-top:72px;scroll-margin-top:16px">
+<div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 8px">F</span><span style="font-size:18px;font-weight:700;color:#17181A">Core loop</span><span style="font-size:13px;color:#6b6f6d">home Â· resource detail (one template, four states) Â· quick log Â· forecast</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start;margin-top:22px">
+
+  <div id="f1" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">F1</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Home / autonomy dashboard</span><span style="font-size:11.5px;color:#6b6f6d">day 9 Â· model measured Â· offline is calm</span></div>
+    <div data-screen-label="F1 Home" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:4px 20px 0">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:#5F686B">VANTERA</div>
+        <div style="display:flex;align-items:center;gap:6px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1px;color:#5F686B;border:1px solid #232729;border-radius:999px;padding:4px 10px"><span style="width:5px;height:5px;border-radius:999px;background:#5F686B"></span>OFFLINE Â· MAPS CACHED</div>
+      </div>
+      <div style="flex:1;padding:14px 20px 0;min-height:0">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:#5F686B">AUTONOMY</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:68px;font-weight:500;letter-spacing:-0.04em;color:#E4FF54;line-height:1.05;margin-top:6px">3d 02h</div>
+        <div style="display:flex;align-items:center;gap:8px;margin-top:10px"><span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8;flex:none"></span><span style="font-size:15px;color:#9BA3A5">Grey water runs out first. <span style="color:#5F686B">Measured, not estimated.</span></span></div>
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px">
+          <div style="background:#0A0C0D;border:1px solid #232729;border-radius:16px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px"><svg width="52" height="52" viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="#181C1E" stroke-width="4.5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 30 30)"></circle><circle cx="30" cy="30" r="24" fill="none" stroke="#4CC9E8" stroke-width="4.5" stroke-linecap="round" pathLength="100" stroke-dasharray="46 54" transform="rotate(135 30 30)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#4CC9E8">Hâ‚‚O</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px">4d 06h</span></div>
+          <div style="background:#0A0C0D;border:1px solid #232729;border-radius:16px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px"><svg width="52" height="52" viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="#181C1E" stroke-width="4.5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 30 30)"></circle><circle cx="30" cy="30" r="24" fill="none" stroke="#8A7FA8" stroke-width="4.5" stroke-linecap="round" pathLength="100" stroke-dasharray="33 67" transform="rotate(135 30 30)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#8A7FA8">GRY</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px">3d 02h</span></div>
+          <div style="background:#0A0C0D;border:1px solid #232729;border-radius:16px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px"><svg width="52" height="52" viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="#181C1E" stroke-width="4.5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 30 30)"></circle><circle cx="30" cy="30" r="24" fill="none" stroke="#E4FF54" stroke-width="4.5" stroke-linecap="round" pathLength="100" stroke-dasharray="56 44" transform="rotate(135 30 30)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#E4FF54">PWR</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px">5d 08h</span></div>
+          <div style="background:#0A0C0D;border:1px solid #232729;border-radius:16px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px"><svg width="52" height="52" viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="#181C1E" stroke-width="4.5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 30 30)"></circle><circle cx="30" cy="30" r="24" fill="none" stroke="#FF9E4A" stroke-width="4.5" stroke-linecap="round" pathLength="100" stroke-dasharray="75 25" transform="rotate(135 30 30)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#FF9E4A">LPG</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px">14d+</span></div>
+        </div>
+        <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:14px 16px;margin-top:12px">
+          <div style="display:flex;justify-content:space-between;margin-bottom:10px">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">Now</span><span style="width:8px;height:8px;border-radius:999px;background:#8A7FA8"></span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">Sun</span><span style="width:8px;height:8px;border-radius:999px;background:#8A7FA8;opacity:.85"></span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">Mon</span><span style="width:8px;height:8px;border-radius:999px;background:#8A7FA8;opacity:.7"></span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">Tue</span><span style="width:8px;height:8px;border-radius:999px;background:#8A7FA8;opacity:.55"></span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">Wed</span><span style="width:8px;height:8px;border-radius:999px;background:#E4FF54"></span></div>
+          </div>
+          <div style="font-size:13px;color:#9BA3A5;line-height:1.45;border-top:1px solid #232729;padding-top:10px"><span style="color:#F2F4F3;font-weight:600">Wednesday</span> â€” solar drops to 40%. Power becomes your limit instead.</div>
+        </div>
+        <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:14px 16px;margin-top:12px;display:flex;align-items:center;gap:12px">
+          <span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8;flex:none"></span>
+          <div style="flex:1"><div style="font-size:13px;color:#9BA3A5">Nearest grey dump</div><div style="font-size:15px;margin-top:2px">Aire de PÃ©rigueux Â· 40 min</div></div>
+          <span style="color:#5F686B">â€º</span>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;margin-top:14px">Log a fill or dump</div>
+      </div>
+      <div style="display:flex;border-top:1px solid #232729;padding:10px 8px 26px;background:#0A0C0D;margin-top:12px">
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#E4FF54">HOME</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">LOG</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">MAP</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">BUILD</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">VAN</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="f2" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">F2</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Resource detail â€” grey (binding)</span><span style="font-size:11.5px;color:#6b6f6d">one template; colour, tag and metrics swap per resource</span></div>
+    <div data-screen-label="F2 Resource detail grey" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="display:flex;align-items:center;gap:10px;padding:4px 20px 0"><span style="color:#9BA3A5;font-size:18px">â€¹</span><span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#8A7FA8">GRY</span><span style="font-size:17px;font-weight:600">Grey water</span><span style="flex:1"></span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1px;color:#0B0D0E;background:#8A7FA8;border-radius:999px;padding:3px 8px">YOUR LIMIT</span></div>
+      <div style="flex:1;padding:16px 20px 0;min-height:0">
+        <div style="display:flex;align-items:flex-end;gap:16px">
+          <div>
+            <div style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:56px;font-weight:500;letter-spacing:-0.04em;color:#F2F4F3;line-height:1">3d 02h</div>
+            <div style="font-size:13px;color:#9BA3A5;margin-top:6px">until the tank is full at your measured rate</div>
+          </div>
+          <div style="flex:1"></div>
+          <svg width="72" height="72" viewBox="0 0 80 80"><circle cx="40" cy="40" r="32" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 40 40)"></circle><circle cx="40" cy="40" r="32" fill="none" stroke="#8A7FA8" stroke-width="5" stroke-linecap="round" pathLength="100" stroke-dasharray="46.5 53.5" transform="rotate(135 40 40)"></circle><text x="40" y="45" text-anchor="middle" fill="#F2F4F3" font-size="14" font-family="JetBrains Mono,monospace">62%</text></svg>
+        </div>
+        <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:14px 16px;margin-top:16px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:13px;color:#9BA3A5">Last 14 days Â· L/day</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#8A7FA8">measured 9.8 avg</span></div>
+          <div style="display:flex;align-items:flex-end;gap:5px;height:64px;margin-top:12px">
+            <div style="flex:1;height:44%;background:#8A7FA8;opacity:.35;border-radius:2px"></div><div style="flex:1;height:58%;background:#8A7FA8;opacity:.4;border-radius:2px"></div><div style="flex:1;height:38%;background:#8A7FA8;opacity:.45;border-radius:2px"></div><div style="flex:1;height:66%;background:#8A7FA8;opacity:.5;border-radius:2px"></div><div style="flex:1;height:52%;background:#8A7FA8;opacity:.55;border-radius:2px"></div><div style="flex:1;height:47%;background:#8A7FA8;opacity:.6;border-radius:2px"></div><div style="flex:1;height:70%;background:#8A7FA8;opacity:.65;border-radius:2px"></div><div style="flex:1;height:41%;background:#8A7FA8;opacity:.7;border-radius:2px"></div><div style="flex:1;height:55%;background:#8A7FA8;opacity:.75;border-radius:2px"></div><div style="flex:1;height:62%;background:#8A7FA8;opacity:.8;border-radius:2px"></div><div style="flex:1;height:49%;background:#8A7FA8;opacity:.85;border-radius:2px"></div><div style="flex:1;height:58%;background:#8A7FA8;opacity:.9;border-radius:2px"></div><div style="flex:1;height:45%;background:#8A7FA8;opacity:.95;border-radius:2px"></div><div style="flex:1;height:53%;background:#8A7FA8;border-radius:2px"></div>
+          </div>
+        </div>
+        <div style="display:flex;gap:8px;margin-top:12px">
+          <div style="flex:1;background:#0A0C0D;border:1px solid #232729;border-radius:16px;padding:12px 14px"><div style="font-family:'JetBrains Mono',monospace;font-size:18px">45 L</div><div style="font-size:12px;color:#5F686B;margin-top:2px">capacity Â· cassette</div></div>
+          <div style="flex:1;background:#0A0C0D;border:1px solid #232729;border-radius:16px;padding:12px 14px"><div style="font-family:'JetBrains Mono',monospace;font-size:18px">9.8 L</div><div style="font-size:12px;color:#5F686B;margin-top:2px">/day measured <span style="color:#4ADE80">âˆ’18% vs est.</span></div></div>
+        </div>
+        <div style="font-size:13px;color:#9BA3A5;margin:16px 0 8px">Recent</div>
+        <div style="background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:2px 16px">
+          <div style="display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid #16191b"><span style="width:8px;height:8px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:14px;flex:1">Dumped grey</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B">Tue 14:20 Â· âˆ’38 L</span></div>
+          <div style="display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid #16191b"><span style="width:8px;height:8px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:14px;flex:1">Dumped grey</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B">Sat 09:05 Â· âˆ’41 L</span></div>
+          <div style="display:flex;align-items:center;gap:12px;padding:11px 0"><span style="width:8px;height:8px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:14px;flex:1">Dumped grey</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B">Wed 16:44 Â· âˆ’36 L</span></div>
+        </div>
+      </div>
+      <div style="padding:12px 20px 32px">
+        <div style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600">Log a dump</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="f3" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">F3</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Quick log sheet</span><span style="font-size:11.5px;color:#6b6f6d">56pt targets â€” used one-handed in a moving vehicle</span></div>
+    <div data-screen-label="F3 Quick log" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;box-sizing:border-box;position:relative">
+      <div style="position:absolute;inset:0;padding:18px 24px;opacity:.35;filter:blur(1px)">
+        <div style="display:flex;justify-content:space-between;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B"><span>9:41</span><span>LTE Â· 87%</span></div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:#5F686B;margin-top:28px">AUTONOMY</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:68px;font-weight:500;letter-spacing:-0.04em;color:#E4FF54;line-height:1.05;margin-top:6px">3d 02h</div>
+      </div>
+      <div style="position:absolute;inset:0;background:rgba(0,0,0,.5)"></div>
+      <div style="position:absolute;left:0;right:0;bottom:0;background:#14171A;border-top:1px solid #2E3437;border-radius:24px 24px 0 0;padding:14px 16px 44px">
+        <div style="width:36px;height:4px;border-radius:999px;background:#2E3437;margin:0 auto 14px"></div>
+        <div style="font-size:17px;font-weight:600;margin-bottom:12px">Quick log</div>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="display:flex;align-items:center;gap:12px;height:56px;padding:0 16px;background:#0A0C0D;border:1px solid #232729;border-radius:12px"><span style="width:10px;height:10px;border-radius:2px;background:#4CC9E8"></span><span style="font-size:16px;flex:1">Filled fresh water</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#5F686B">to 100%</span></div>
+          <div style="display:flex;align-items:center;gap:12px;height:56px;padding:0 16px;background:#0A0C0D;border:1px solid #232729;border-radius:12px"><span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:16px;flex:1">Dumped grey</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#5F686B">emptied</span></div>
+          <div style="display:flex;align-items:center;gap:12px;height:56px;padding:0 16px;background:#0A0C0D;border:1px solid #232729;border-radius:12px"><span style="width:10px;height:10px;border-radius:2px;background:#FF9E4A"></span><span style="font-size:16px;flex:1">Topped up propane</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#5F686B">swap bottle</span></div>
+          <div style="display:flex;align-items:center;gap:12px;height:56px;padding:0 16px;background:#0A0C0D;border:1px solid #232729;border-radius:12px"><span style="width:10px;height:10px;border-radius:2px;background:#E4FF54"></span><span style="font-size:16px;flex:1">Plugged into shore power</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#5F686B">charging</span></div>
+        </div>
+        <div style="font-size:12px;color:#5F686B;text-align:center;margin-top:12px">Light haptic on every entry. Each log trains the model.</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="f4" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">F4</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">7-day forecast</span><span style="font-size:11.5px;color:#6b6f6d">the constraint changes day by day</span></div>
+    <div data-screen-label="F4 Forecast" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="display:flex;align-items:center;gap:10px;padding:4px 20px 0"><span style="color:#9BA3A5;font-size:18px">â€¹</span><span style="font-size:17px;font-weight:600">7-day forecast</span></div>
+      <div style="flex:1;padding:16px 20px 24px">
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="background:#14171A;border:1px solid #2E3437;border-radius:16px;padding:13px 16px;display:flex;align-items:center;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;width:36px">Now</span><span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:14px;flex:1">Grey water binds</span><span style="font-family:'JetBrains Mono',monospace;font-size:14px">3d 02h</span></div>
+          <div style="background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:13px 16px;display:flex;align-items:center;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;width:36px">Sun</span><span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:14px;flex:1;color:#9BA3A5">Grey water Â· sunny, solar 96%</span><span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#9BA3A5">2d 08h</span></div>
+          <div style="background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:13px 16px;display:flex;align-items:center;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;width:36px">Mon</span><span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:14px;flex:1;color:#9BA3A5">Grey water Â· sunny, solar 92%</span><span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#9BA3A5">1d 12h</span></div>
+          <div style="background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:13px 16px;display:flex;align-items:center;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;width:36px">Tue</span><span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:14px;flex:1;color:#9BA3A5">Dump due Â· aire 40 min ahead</span><span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#FF9E4A">0d 16h</span></div>
+          <div style="background:#14171A;border:1px solid #3a4147;border-radius:16px;padding:13px 16px;display:flex;align-items:center;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3;width:36px">Wed</span><span style="width:10px;height:10px;border-radius:2px;background:#E4FF54"></span><span style="font-size:14px;flex:1">Power takes over â€” solar 40%</span><span style="font-family:'JetBrains Mono',monospace;font-size:14px">after dump</span></div>
+          <div style="background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:13px 16px;display:flex;align-items:center;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;width:36px">Thu</span><span style="width:10px;height:10px;border-radius:2px;background:#E4FF54"></span><span style="font-size:14px;flex:1;color:#9BA3A5">Power Â· overcast, solar 35%</span><span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#9BA3A5">â€”</span></div>
+          <div style="background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:13px 16px;display:flex;align-items:center;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;width:36px">Fri</span><span style="width:10px;height:10px;border-radius:2px;background:#4CC9E8"></span><span style="font-size:14px;flex:1;color:#9BA3A5">Fresh water Â· clearing</span><span style="font-family:'JetBrains Mono',monospace;font-size:14px;color:#9BA3A5">â€”</span></div>
+        </div>
+        <div style="background:#0A0C0D;border:1px solid #232729;border-radius:16px;padding:14px 16px;margin-top:14px">
+          <div style="font-size:13px;color:#9BA3A5;line-height:1.5"><span style="color:#F2F4F3;font-weight:600">Plan:</span> dump grey Tuesday at the aire in PÃ©rigueux, fill fresh at the same stop, and Wednesday's cloud cover stops mattering.</div>
+        </div>
+        <div style="font-size:12px;color:#5F686B;line-height:1.5;margin-top:12px;font-family:'JetBrains Mono',monospace">solar forecast: cached 5 days ahead Â· degrades gracefully offline</div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<section id="g7" style="margin-top:72px;scroll-margin-top:16px">
+<div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 8px">G</span><span style="font-size:18px;font-weight:700;color:#17181A">Service finder</span><span style="font-size:13px;color:#6b6f6d">filtered by what you need next Â· offline-first</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:36px;align-items:flex-start;margin-top:22px">
+
+  <div id="ga" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">G1</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Map</span><span style="font-size:11.5px;color:#6b6f6d">grey filter pre-selected â€” it's the next need</span></div>
+    <div data-screen-label="G1 Service map" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box;position:relative">
+      <div style="position:absolute;inset:0;background:repeating-linear-gradient(45deg,#0e1113 0px,#0e1113 14px,#101416 14px,#101416 28px)"></div>
+      <div style="position:absolute;top:46%;left:50%;transform:translate(-50%,-50%);font-family:'JetBrains Mono',monospace;font-size:11px;color:#3a4145;text-align:center;line-height:1.8">map tiles placeholder<br>custom dark style Â· cached offline</div>
+      <div style="position:absolute;top:34%;left:22%;display:flex;flex-direction:column;align-items:center"><span style="width:30px;height:30px;border-radius:50%;background:#8A7FA8;color:#1c1727;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">G</span><span style="width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:7px solid #8A7FA8"></span></div>
+      <div style="position:absolute;top:52%;left:58%;display:flex;flex-direction:column;align-items:center"><span style="width:34px;height:34px;border-radius:50%;background:#8A7FA8;color:#1c1727;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;box-shadow:0 0 0 3px rgba(228,255,84,.9)">G</span><span style="width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-top:7px solid #8A7FA8"></span></div>
+      <div style="position:absolute;top:26%;left:66%;display:flex;flex-direction:column;align-items:center;opacity:.55"><span style="width:26px;height:26px;border-radius:50%;background:#14171A;border:1.5px solid #8A7FA8;color:#8A7FA8;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600">G</span></div>
+      <div style="position:absolute;top:62%;left:30%;display:flex;flex-direction:column;align-items:center;opacity:.55"><span style="width:26px;height:26px;border-radius:50%;background:#14171A;border:1.5px solid #8A7FA8;color:#8A7FA8;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600">G</span></div>
+      <div style="position:absolute;top:57.5%;left:44%"><span style="display:block;width:14px;height:14px;border-radius:50%;background:#4CC9E8;border:3px solid #0B0D0E;box-shadow:0 0 0 2px #4CC9E8"></span></div>
+      <div style="position:relative;z-index:2;display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="position:relative;z-index:2;display:flex;gap:6px;padding:6px 16px;overflow:hidden">
+        <span style="background:#8A7FA8;color:#1c1727;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600;white-space:nowrap">Grey dump</span>
+        <span style="background:rgba(20,23,26,.9);border:1px solid #2E3437;border-radius:999px;padding:8px 14px;font-size:13px;color:#9BA3A5;white-space:nowrap">Water</span>
+        <span style="background:rgba(20,23,26,.9);border:1px solid #2E3437;border-radius:999px;padding:8px 14px;font-size:13px;color:#9BA3A5;white-space:nowrap">Black</span>
+        <span style="background:rgba(20,23,26,.9);border:1px solid #2E3437;border-radius:999px;padding:8px 14px;font-size:13px;color:#9BA3A5;white-space:nowrap">LPG</span>
+        <span style="background:rgba(20,23,26,.9);border:1px solid #2E3437;border-radius:999px;padding:8px 14px;font-size:13px;color:#9BA3A5;white-space:nowrap">On route</span>
+      </div>
+      <div style="flex:1"></div>
+      <div style="position:relative;z-index:2;margin:0 12px 10px;background:#14171A;border:1px solid #2E3437;border-radius:16px;padding:14px 16px">
+        <div style="display:flex;align-items:center;gap:10px"><span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:16px;font-weight:600;flex:1">Aire de PÃ©rigueux</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#9BA3A5">40 min</span></div>
+        <div style="font-size:13px;color:#9BA3A5;margin-top:6px">Grey + black dump Â· potable water Â· free Â· on your route</div>
+        <div style="display:flex;gap:8px;margin-top:12px">
+          <div style="flex:1;display:flex;align-items:center;justify-content:center;height:44px;border-radius:12px;background:#E4FF54;color:#0B0D0E;font-size:15px;font-weight:600">Directions</div>
+          <div style="flex:1;display:flex;align-items:center;justify-content:center;height:44px;border-radius:12px;background:#0A0C0D;border:1px solid #2E3437;color:#F2F4F3;font-size:15px">Details</div>
+        </div>
+      </div>
+      <div style="position:relative;z-index:2;display:flex;border-top:1px solid #232729;padding:10px 8px 26px;background:#0A0C0D">
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">HOME</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">LOG</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#E4FF54">MAP</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">BUILD</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">VAN</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="gb" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">G2</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">List &amp; filters</span><span style="font-size:11.5px;color:#6b6f6d">sorted by detour cost, not distance</span></div>
+    <div data-screen-label="G2 Service list" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="display:flex;align-items:center;gap:10px;padding:4px 20px 0"><span style="font-size:17px;font-weight:600;flex:1">Services</span><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5">map â–¸</span></div>
+      <div style="display:flex;gap:6px;padding:12px 20px 4px">
+        <span style="background:#8A7FA8;color:#1c1727;border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600">Grey dump</span>
+        <span style="border:1px solid #2E3437;border-radius:999px;padding:8px 14px;font-size:13px;color:#9BA3A5">Water</span>
+        <span style="border:1px solid #2E3437;border-radius:999px;padding:8px 14px;font-size:13px;color:#9BA3A5">LPG</span>
+        <span style="background:#14171A;border:1px solid #2E3437;border-radius:999px;padding:8px 14px;font-size:13px;color:#F2F4F3">On route âœ“</span>
+      </div>
+      <div style="flex:1;padding:10px 20px 24px;display:flex;flex-direction:column;gap:8px">
+        <div style="background:#14171A;border:1px solid #2E3437;border-radius:16px;padding:14px 16px">
+          <div style="display:flex;align-items:center;gap:10px"><span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:15px;font-weight:600;flex:1">Aire de PÃ©rigueux</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#9BA3A5">40 min</span></div>
+          <div style="font-size:13px;color:#9BA3A5;margin-top:4px">Grey + black Â· potable water Â· free Â· <span style="color:#4ADE80">confirmed this week</span></div>
+        </div>
+        <div style="background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:14px 16px">
+          <div style="display:flex;align-items:center;gap:10px"><span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:15px;font-weight:600;flex:1">Camping Le Moulin</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#9BA3A5">55 min</span></div>
+          <div style="font-size:13px;color:#9BA3A5;margin-top:4px">Grey dump Â· water Â· â‚¬5 for non-guests Â· +12 min detour</div>
+        </div>
+        <div style="background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:14px 16px">
+          <div style="display:flex;align-items:center;gap:10px"><span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:15px;font-weight:600;flex:1">IntermarchÃ© Sarlat</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#9BA3A5">1h 10</span></div>
+          <div style="font-size:13px;color:#9BA3A5;margin-top:4px">Euro-relais borne Â· grey + water Â· â‚¬2 jeton Â· +25 min detour</div>
+        </div>
+        <div style="background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:14px 16px;opacity:.6">
+          <div style="display:flex;align-items:center;gap:10px"><span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:15px;font-weight:600;flex:1">Aire de Brive</span><span style="font-family:'JetBrains Mono',monospace;font-size:13px;color:#9BA3A5">1h 40</span></div>
+          <div style="font-size:13px;color:#9BA3A5;margin-top:4px">Grey dump Â· <span style="color:#FF5C4D">reported blocked 3 days ago</span></div>
+        </div>
+        <div style="font-size:12px;color:#5F686B;font-family:'JetBrains Mono',monospace;text-align:center;margin-top:8px">sorted by detour from your route Â· data cached 200 km ahead</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="gc" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">G3</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Service point detail</span><span style="font-size:11.5px;color:#6b6f6d">community-verified facts, no fluff</span></div>
+    <div data-screen-label="G3 Service detail" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span>LTE Â· 87%</span></div>
+      <div style="display:flex;align-items:center;gap:10px;padding:4px 20px 0"><span style="color:#9BA3A5;font-size:18px">â€¹</span><span style="font-size:17px;font-weight:600">Aire de PÃ©rigueux</span></div>
+      <div style="margin:14px 20px 0;height:140px;border-radius:16px;background:repeating-linear-gradient(45deg,#0e1113 0px,#0e1113 12px,#101416 12px,#101416 24px);border:1px solid #232729;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:11px;color:#3a4145">site photo â€” community upload</div>
+      <div style="flex:1;padding:14px 20px 24px">
+        <div style="display:flex;flex-wrap:wrap;gap:6px">
+          <span style="display:flex;align-items:center;gap:6px;background:#14171A;border:1px solid #232729;border-radius:999px;padding:6px 12px;font-size:13px"><span style="width:8px;height:8px;border-radius:2px;background:#8A7FA8"></span>Grey dump</span>
+          <span style="display:flex;align-items:center;gap:6px;background:#14171A;border:1px solid #232729;border-radius:999px;padding:6px 12px;font-size:13px"><span style="width:8px;height:8px;border-radius:2px;background:#3a3f42"></span>Black / cassette</span>
+          <span style="display:flex;align-items:center;gap:6px;background:#14171A;border:1px solid #232729;border-radius:999px;padding:6px 12px;font-size:13px"><span style="width:8px;height:8px;border-radius:2px;background:#4CC9E8"></span>Potable water</span>
+          <span style="display:flex;align-items:center;gap:6px;background:#14171A;border:1px solid #232729;border-radius:999px;padding:6px 12px;font-size:13px;color:#5F686B">No LPG</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:0;margin-top:14px;background:#0A0C0D;border:1px solid #1B1F21;border-radius:16px;padding:4px 16px">
+          <div style="display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #16191b"><span style="font-size:14px;color:#9BA3A5">Cost</span><span style="font-size:14px">Free</span></div>
+          <div style="display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #16191b"><span style="font-size:14px;color:#9BA3A5">Access</span><span style="font-size:14px">24h Â· height barrier 3.1 m</span></div>
+          <div style="display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #16191b"><span style="font-size:14px;color:#9BA3A5">Water pressure</span><span style="font-size:14px">Good Â· standard hose fitting</span></div>
+          <div style="display:flex;justify-content:space-between;padding:11px 0"><span style="font-size:14px;color:#9BA3A5">Last confirmed</span><span style="font-size:14px;color:#4ADE80">3 vans this week</span></div>
+        </div>
+        <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:12px 16px;margin-top:10px">
+          <div style="font-size:13px;color:#9BA3A5;line-height:1.5">â€œBorne is behind the fuel station, easy for a 6.4 m Sprinter. Tap is on the left post.â€</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;margin-top:6px">Ducato Â· 2 days ago</div>
+        </div>
+        <div style="flex:1"></div>
+        <div style="display:flex;gap:8px;margin-top:14px">
+          <div style="flex:2;display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600">Directions Â· 40 min</div>
+          <div style="flex:1;display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#0A0C0D;border:1px solid #2E3437;color:#F2F4F3;font-size:15px">Confirm</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</section>
+
+<section id="g8" style="margin-top:72px;scroll-margin-top:16px">
+<div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 8px">H</span><span style="font-size:18px;font-weight:700;color:#17181A">Widgets &amp; notifications</span><span style="font-size:13px;color:#6b6f6d">the number lives outside the app</span></div>
+<div style="display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start;margin-top:22px">
+
+  <div id="h1" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">H1</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Home screen widgets</span><span style="font-size:11.5px;color:#6b6f6d">small Â· medium</span></div>
+    <div style="width:420px;background:repeating-linear-gradient(45deg,#101416 0px,#101416 16px,#0d1012 16px,#0d1012 32px);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:18px;box-shadow:0 20px 50px rgba(10,12,13,.3)">
+      <div style="display:flex;gap:18px;align-items:flex-start">
+        <div style="width:158px;height:158px;background:#0B0D0E;border:1px solid #232729;border-radius:28px;padding:16px;box-sizing:border-box;display:flex;flex-direction:column">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2px;color:#5F686B">AUTONOMY</div>
+          <div style="flex:1;display:flex;align-items:center"><span style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:38px;font-weight:500;letter-spacing:-0.03em;color:#E4FF54;line-height:1">3d 02h</span></div>
+          <div style="display:flex;align-items:center;gap:6px"><span style="width:7px;height:7px;border-radius:2px;background:#8A7FA8"></span><span style="font-size:11px;color:#9BA3A5">grey binds</span></div>
+        </div>
+        <div style="flex:1;height:158px;background:#0B0D0E;border:1px solid #232729;border-radius:28px;padding:16px;box-sizing:border-box;display:flex;flex-direction:column">
+          <div style="display:flex;align-items:baseline;justify-content:space-between"><span style="font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:2px;color:#5F686B">AUTONOMY</span><span style="font-family:'JetBrains Mono',monospace;font-size:9px;color:#5F686B">9:41</span></div>
+          <div style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:30px;font-weight:500;letter-spacing:-0.03em;color:#E4FF54;line-height:1.1;margin-top:6px">3d 02h</div>
+          <div style="flex:1"></div>
+          <div style="display:flex;justify-content:space-between;gap:6px">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:3px"><svg width="34" height="34" viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="none" stroke="#181C1E" stroke-width="3.5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 20 20)"></circle><circle cx="20" cy="20" r="15" fill="none" stroke="#4CC9E8" stroke-width="3.5" stroke-linecap="round" pathLength="100" stroke-dasharray="46 54" transform="rotate(135 20 20)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:1px;color:#4CC9E8">Hâ‚‚O</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:3px"><svg width="34" height="34" viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="none" stroke="#181C1E" stroke-width="3.5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 20 20)"></circle><circle cx="20" cy="20" r="15" fill="none" stroke="#8A7FA8" stroke-width="3.5" stroke-linecap="round" pathLength="100" stroke-dasharray="33 67" transform="rotate(135 20 20)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:1px;color:#8A7FA8">GRY</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:3px"><svg width="34" height="34" viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="none" stroke="#181C1E" stroke-width="3.5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 20 20)"></circle><circle cx="20" cy="20" r="15" fill="none" stroke="#E4FF54" stroke-width="3.5" stroke-linecap="round" pathLength="100" stroke-dasharray="56 44" transform="rotate(135 20 20)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:1px;color:#E4FF54">PWR</span></div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:3px"><svg width="34" height="34" viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="none" stroke="#181C1E" stroke-width="3.5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 20 20)"></circle><circle cx="20" cy="20" r="15" fill="none" stroke="#FF9E4A" stroke-width="3.5" stroke-linecap="round" pathLength="100" stroke-dasharray="75 25" transform="rotate(135 20 20)"></circle></svg><span style="font-family:'JetBrains Mono',monospace;font-size:8px;letter-spacing:1px;color:#FF9E4A">LPG</span></div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:16px;background:rgba(11,13,14,.6);border:1px solid #1B1F21;border-radius:20px;padding:14px 18px">
+        <svg width="44" height="44" viewBox="0 0 48 48"><circle cx="24" cy="24" r="19" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="4" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 24 24)"></circle><circle cx="24" cy="24" r="19" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" pathLength="100" stroke-dasharray="33 67" transform="rotate(135 24 24)"></circle><text x="24" y="29" text-anchor="middle" fill="#fff" font-size="13" font-weight="600" font-family="JetBrains Mono,monospace">3d</text></svg>
+        <div style="font-size:12px;color:#9BA3A5;line-height:1.5">Lock Screen circular â€” days remaining, monochrome per system tint. Tap opens home.</div>
+      </div>
+    </div>
+  </div>
+
+  <div id="h2" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">H2</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Notification set</span><span style="font-size:11.5px;color:#6b6f6d">numbers over adjectives Â· name the constraint</span></div>
+    <div style="width:420px;background:#0B0D0E;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:10px;box-shadow:0 20px 50px rgba(10,12,13,.3)">
+      <div style="background:#14171A;border:1px solid #2E3437;border-radius:16px;padding:13px 15px">
+        <div style="display:flex;align-items:center;gap:8px"><span style="width:18px;height:18px;border-radius:4px;background:#E4FF54;color:#0B0D0E;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700">V</span><span style="font-size:12px;font-weight:600">VANTERA</span><span style="flex:1"></span><span style="font-size:11px;color:#5F686B">push Â· low water</span></div>
+        <div style="font-size:13.5px;line-height:1.45;margin-top:7px;color:#F2F4F3">Water is your limit now. 1 day, 6 hours.</div>
+        <div style="font-size:13.5px;line-height:1.45;color:#9BA3A5">Nearest tap: 12 km ahead on your route.</div>
+      </div>
+      <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:13px 15px">
+        <div style="display:flex;align-items:center;gap:8px"><span style="width:18px;height:18px;border-radius:4px;background:#E4FF54;color:#0B0D0E;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700">V</span><span style="font-size:12px;font-weight:600">VANTERA</span><span style="flex:1"></span><span style="font-size:11px;color:#5F686B">push Â· grey near full</span></div>
+        <div style="font-size:13.5px;line-height:1.45;margin-top:7px;color:#F2F4F3">Grey tank at 88%.</div>
+        <div style="font-size:13.5px;line-height:1.45;color:#9BA3A5">There's a dump point at the aire in PÃ©rigueux, 40 minutes away.</div>
+      </div>
+      <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:13px 15px">
+        <div style="display:flex;align-items:center;gap:8px"><span style="width:18px;height:18px;border-radius:4px;background:#E4FF54;color:#0B0D0E;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700">V</span><span style="font-size:12px;font-weight:600">VANTERA</span><span style="flex:1"></span><span style="font-size:11px;color:#5F686B">push Â· solar shortfall</span></div>
+        <div style="font-size:13.5px;line-height:1.45;margin-top:7px;color:#F2F4F3">Three cloudy days ahead.</div>
+        <div style="font-size:13.5px;line-height:1.45;color:#9BA3A5">Power becomes your limit on Thursday instead of water.</div>
+      </div>
+      <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:13px 15px">
+        <div style="display:flex;align-items:center;gap:8px"><span style="width:18px;height:18px;border-radius:4px;background:#E4FF54;color:#0B0D0E;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:700">V</span><span style="font-size:12px;font-weight:600">VANTERA</span><span style="flex:1"></span><span style="font-size:11px;color:#5F686B">weekly value receipt Â· Sunday</span></div>
+        <div style="font-size:13.5px;line-height:1.45;margin-top:7px;color:#F2F4F3">Two unplanned drives avoided this week.</div>
+      </div>
+      <div style="border-top:1px solid #232729;padding-top:14px;margin-top:4px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:2px;color:#5F686B;margin-bottom:8px">IN-APP Â· MODEL MATURED (DAY 4 AHA)</div>
+        <div style="background:#0A0C0D;border:1px solid #2E3437;border-radius:14px;padding:14px 16px">
+          <div style="font-size:14px;line-height:1.5;color:#F2F4F3">Your actual water use is <span style="font-family:'JetBrains Mono',monospace;color:#4CC9E8">9 L/day</span>, not the 12 L we assumed. Your number just got <span style="color:#E4FF54">2 days longer</span>.</div>
+          <div style="font-size:12px;color:#5F686B;margin-top:8px">We've got enough data. Switching from estimates to your actual consumption.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="h3" style="display:flex;flex-direction:column;gap:10px;scroll-margin-top:16px">
+    <div style="display:flex;align-items:baseline;gap:8px;max-width:393px"><span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;background:#17181A;color:#fff;border-radius:5px;padding:3px 7px">H3</span><span style="font-size:13px;font-weight:600;color:#1c1e1f">Empty &amp; offline states</span><span style="font-size:11.5px;color:#6b6f6d">offline is a mode, not an error</span></div>
+    <div data-screen-label="H3 Empty log" style="width:393px;height:852px;background:#0B0D0E;border-radius:32px;overflow:hidden;box-shadow:0 20px 50px rgba(10,12,13,.3),0 0 0 1px rgba(10,12,13,.9);color:#F2F4F3;display:flex;flex-direction:column;box-sizing:border-box">
+      <div style="display:flex;justify-content:space-between;padding:18px 24px 8px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;flex:none"><span>9:41</span><span style="display:flex;align-items:center;gap:6px"><span style="width:5px;height:5px;border-radius:999px;background:#5F686B"></span>OFFLINE</span></div>
+      <div style="display:flex;align-items:center;gap:10px;padding:4px 20px 0"><span style="font-size:17px;font-weight:600">Log</span></div>
+      <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:0 40px;text-align:center">
+        <svg width="64" height="64" viewBox="0 0 80 80"><circle cx="40" cy="40" r="32" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 40 40)"></circle><circle cx="40" cy="40" r="32" fill="none" stroke="#5F686B" stroke-width="5" pathLength="100" stroke-dasharray="2 2.5" stroke-dashoffset="25" transform="rotate(135 40 40)" opacity=".6"></circle></svg>
+        <div style="font-size:17px;font-weight:600;line-height:1.4">Nothing logged yet.</div>
+        <div style="font-size:15px;color:#9BA3A5;line-height:1.5">Log your first fill and we'll start learning your van. Until then, your number runs on estimates from your setup.</div>
+        <div style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:16px;font-weight:600;padding:0 28px;margin-top:6px">Log a fill or dump</div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;margin-top:4px">works offline Â· syncs later</div>
+      </div>
+      <div style="display:flex;border-top:1px solid #232729;padding:10px 8px 26px;background:#0A0C0D">
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">HOME</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#E4FF54">LOG</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">MAP</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">BUILD</span>
+        <span style="flex:1;text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1.5px;color:#5F686B">VAN</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:#F7F6F3;border-radius:20px;padding:24px;width:300px;box-sizing:border-box;border:1px solid #d5d7d1">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#8a8e89;margin-bottom:14px">STATE RULES (ALL DATA SCREENS)</div>
+    <div style="font-size:13px;color:#3c403d;line-height:1.7">
+      <div style="margin-bottom:8px"><span style="font-weight:600">Offline</span> â€” quiet mono pill in the header, cached data shown at full strength, actions queue. Never a red banner or blocking dialog.</div>
+      <div style="margin-bottom:8px"><span style="font-weight:600">Learning</span> â€” dashed gauge + â€œestâ€ prefix until the model has data; copy says â€œestimatedâ€, then â€œmeasuredâ€.</div>
+      <div style="margin-bottom:8px"><span style="font-weight:600">Error</span> â€” inline card, states what's known: â€œSolar forecast unavailable. Using Tuesday's yield.â€</div>
+      <div><span style="font-weight:600">Loading</span> â€” instrument warm-up: tracks visible immediately, values settle in. No spinners on the dashboard.</div>
+    </div>
+  </div>
+
+</div>
+
+<div style="margin-top:56px;max-width:860px;background:#fff;border:1px solid #d5d7d1;border-radius:16px;padding:22px 26px">
+  <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#8a8e89;margin-bottom:10px">NOT ON THIS BOARD YET â€” NEXT ROUNDS</div>
+  <div style="font-size:13.5px;color:#3c403d;line-height:1.8">Build phase (build hub, electrical designer + wiring diagram, payload tracker, dossier + PDF export) Â· ownership (trip &amp; cost log, maintenance, vehicle profile, subscription with Pause-first cancel flow) Â· light-mode passes of home / reveal / paywall / map Â· Dynamic Type stress tests. Say which to take next, or reference any card by its badge (e.g. â€œmake <span style="font-family:'JetBrains Mono',monospace">D2</span>'s headline colderâ€).</div>
+</div>
+
+</div>
+</x-dc>
+</body>
+</html>

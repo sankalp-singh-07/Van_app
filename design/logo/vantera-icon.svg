@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- App icon, prod (unbadged). Dev adds a 16-unit lime #E4FF54 bottom band,
+       staging an orange #FF9E4A band, with the mark shifted up 7 units. -->
+  <defs>
+    <mask id="v" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100">
+      <rect width="100" height="100" fill="#fff"/>
+      <polygon points="29,0 50,37 71,0" fill="#000"/>
+    </mask>
+  </defs>
+  <rect width="100" height="100" rx="23" fill="#0B0D0E"/>
+  <g transform="translate(21,21) scale(0.58)">
+    <g mask="url(#v)">
+      <circle cx="50" cy="50" r="32" fill="none" stroke="#E4FF54" stroke-width="13"
+        pathLength="360" stroke-dasharray="265 6 9 6 9 6 9 6 44 0" stroke-dashoffset="90"/>
+    </g>
+    <circle cx="50" cy="50" r="6.5" fill="#E4FF54"/>
+  </g>
+</svg>

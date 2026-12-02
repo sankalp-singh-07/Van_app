@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#060708}
+a{color:#E4FF54;text-decoration:none}a:hover{color:#F0FF8A}
+@keyframes screenIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes stripUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+input[type=range]{-webkit-appearance:none;appearance:none;background:transparent;width:100%;height:26px;margin:0;padding:0}
+input[type=range]::-webkit-slider-runnable-track{height:4px;border-radius:2px;background:#232729}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#F2F4F3;border:1px solid #2E3437;margin-top:-9px;box-shadow:0 1px 5px rgba(0,0,0,.55);cursor:pointer}
+</style>
+</helmet>
+<div style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:44px 24px;font-family:Inter,system-ui,sans-serif">
+<x-import component-from-global-scope="IOSDevice" from="./ios-frame.jsx" dark="{{ true }}" hint-size="402px,874px">
+<div style="width:100%;height:100%;background:#0B0D0E;color:#F2F4F3;position:relative;font-family:Inter,system-ui,sans-serif">
+
+<sc-if value="{{ isCold }}" hint-placeholder-val="{{ true }}">
+<div data-screen-label="Cold open" style="position:absolute;inset:0;display:flex;flex-direction:column;padding:70px 24px 40px;animation:screenIn 240ms ease-out">
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px">
+    <div style="font-size:12px;font-family:'JetBrains Mono',monospace;letter-spacing:3px;color:#5F686B">VANTERA</div>
+    <div style="font-size:34px;font-weight:600;letter-spacing:-0.02em;line-height:1.15;text-wrap:pretty">How many days until you have to move?</div>
+    <div style="font-size:17px;color:#9BA3A5;line-height:1.45">Most van dwellers guess. You're about to know.</div>
+  </div>
+  <div onClick="{{ goRig }}" style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;cursor:pointer" style-hover="filter:brightness(1.06)">Set up my van</div>
+  <div style="text-align:center;font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;margin-top:12px">60 seconds Â· no account needed</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isRig }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="Rig picker" style="position:absolute;inset:0;display:flex;flex-direction:column;padding:64px 20px 24px;animation:screenIn 240ms ease-out">
+  <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B;margin-bottom:8px">STEP 1 / 4</div>
+  <div style="font-size:24px;font-weight:600;letter-spacing:-0.02em">Which van?</div>
+  <div style="font-size:15px;color:#9BA3A5;margin:4px 0 14px">Pick your base vehicle â€” we already know its specs.</div>
+  <input value="{{ search }}" onChange="{{ setSearch }}" placeholder="Search vans" style="background:#0A0C0D;border:1px solid #232729;border-radius:12px;color:#F2F4F3;font-size:16px;padding:12px 14px;outline:none;font-family:Inter,system-ui,sans-serif">
+  <div style="flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:8px;margin-top:12px;padding-bottom:8px">
+    <sc-for list="{{ rigs }}" as="r" hint-placeholder-count="5">
+      <div onClick="{{ r.pick }}" style="{{ r.style }}">
+        <svg width="56" height="26" viewBox="0 0 72 30" style="flex:none"><path d="M3 24 L3 12 Q3 8 7 8 L34 8 L42 2 L64 2 Q69 2 69 7 L69 24" fill="none" stroke="#5F686B" stroke-width="2" stroke-linejoin="round"></path><circle cx="17" cy="24" r="4.5" fill="none" stroke="#5F686B" stroke-width="2"></circle><circle cx="55" cy="24" r="4.5" fill="none" stroke="#5F686B" stroke-width="2"></circle></svg>
+        <div style="flex:1;min-width:0">
+          <div style="font-size:16px;font-weight:500">{{ r.name }}</div>
+          <div style="font-size:12px;color:#5F686B;font-family:'JetBrains Mono',monospace;margin-top:2px">{{ r.sub }}</div>
+        </div>
+        <sc-if value="{{ r.sel }}" hint-placeholder-val="{{ false }}"><div style="width:20px;height:20px;border-radius:999px;background:#E4FF54;color:#0B0D0E;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex:none">âœ“</div></sc-if>
+      </div>
+    </sc-for>
+  </div>
+  <sc-if value="{{ rigPicked }}" hint-placeholder-val="{{ false }}">
+    <div style="animation:fadeIn 300ms ease-out">
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px">
+        <sc-for list="{{ rigFacts }}" as="f" hint-placeholder-count="4">
+          <div style="background:#14171A;border:1px solid #232729;border-radius:999px;padding:5px 10px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">{{ f.k }} <span style="color:#F2F4F3">{{ f.v }}</span></div>
+        </sc-for>
+      </div>
+      <div style="font-size:11px;color:#5F686B;margin-bottom:12px;font-family:'JetBrains Mono',monospace">confirmed from factory data</div>
+      <div onClick="{{ goSystems }}" style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;cursor:pointer" style-hover="filter:brightness(1.06)">Continue</div>
+    </div>
+  </sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isSystems }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="Systems" style="position:absolute;inset:0;display:flex;flex-direction:column;padding:64px 0 24px;animation:screenIn 240ms ease-out">
+  <div style="padding:0 20px">
+    <div style="display:flex;align-items:baseline;justify-content:space-between">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B">STEP 2 / 4</div>
+      <div style="display:flex;border:1px solid #232729;border-radius:999px;overflow:hidden">
+        <div onClick="{{ setL }}" style="{{ unitLStyle }}">L</div>
+        <div onClick="{{ setGal }}" style="{{ unitGalStyle }}">gal</div>
+      </div>
+    </div>
+    <div style="font-size:24px;font-weight:600;letter-spacing:-0.02em;margin-top:8px">Your systems</div>
+    <div style="font-size:15px;color:#9BA3A5;margin:4px 0 12px">Defaults are typical for a {{ rigShort }} build. Adjust to yours.</div>
+  </div>
+  <div style="flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:10px;padding:2px 20px 12px">
+    <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:15px;font-weight:500">Fresh water</span><span style="font-family:'JetBrains Mono',monospace;font-size:17px;color:#4CC9E8">{{ freshVal }}</span></div>
+      <input type="range" min="40" max="300" step="5" value="{{ fresh }}" onChange="{{ setFresh }}">
+    </div>
+    <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:15px;font-weight:500">Grey tank</span><span style="font-family:'JetBrains Mono',monospace;font-size:17px;color:#8A7FA8">{{ greyVal }}</span></div>
+      <input type="range" min="20" max="150" step="5" value="{{ grey }}" onChange="{{ setGrey }}">
+      <div style="display:flex;gap:6px;margin-top:10px">
+        <sc-for list="{{ greyTypes }}" as="o" hint-placeholder-count="3"><div onClick="{{ o.pick }}" style="{{ o.style }}">{{ o.label }}</div></sc-for>
+      </div>
+    </div>
+    <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:15px;font-weight:500">Leisure battery</span><span style="font-family:'JetBrains Mono',monospace;font-size:17px;color:#E4FF54">{{ battVal }}</span></div>
+      <input type="range" min="50" max="600" step="10" value="{{ batt }}" onChange="{{ setBatt }}">
+      <div style="display:flex;gap:6px;margin-top:10px">
+        <sc-for list="{{ chems }}" as="o" hint-placeholder-count="3"><div onClick="{{ o.pick }}" style="{{ o.style }}">{{ o.label }}</div></sc-for>
+      </div>
+      <div style="font-size:13px;color:#9BA3A5;margin-top:10px;line-height:1.4">{{ chemNote }}</div>
+    </div>
+    <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline"><span style="font-size:15px;font-weight:500">Solar array</span><span style="font-family:'JetBrains Mono',monospace;font-size:17px;color:#E4FF54">{{ solarVal }}</span></div>
+      <input type="range" min="0" max="1200" step="20" value="{{ solar }}" onChange="{{ setSolar }}">
+    </div>
+    <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px"><span style="font-size:15px;font-weight:500">Propane</span><span style="font-family:'JetBrains Mono',monospace;font-size:17px;color:#FF9E4A">{{ propaneVal }}</span></div>
+      <div style="display:flex;gap:6px"><sc-for list="{{ bottleSizes }}" as="o" hint-placeholder-count="3"><div onClick="{{ o.pick }}" style="{{ o.style }}">{{ o.label }}</div></sc-for></div>
+      <div style="display:flex;gap:6px;margin-top:6px"><sc-for list="{{ bottleCounts }}" as="o" hint-placeholder-count="2"><div onClick="{{ o.pick }}" style="{{ o.style }}">{{ o.label }}</div></sc-for></div>
+    </div>
+  </div>
+  <div style="padding:0 20px"><div onClick="{{ goCrew }}" style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;cursor:pointer" style-hover="filter:brightness(1.06)">Continue</div></div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isCrew }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="Crew" style="position:absolute;inset:0;display:flex;flex-direction:column;padding:64px 20px 24px;animation:screenIn 240ms ease-out">
+  <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B;margin-bottom:8px">STEP 3 / 4</div>
+  <div style="font-size:24px;font-weight:600;letter-spacing:-0.02em">Who's aboard?</div>
+  <div style="font-size:15px;color:#9BA3A5;margin:4px 0 20px">Water and power scale with people.</div>
+  <div style="display:flex;flex-direction:column;gap:8px">
+    <sc-for list="{{ crews }}" as="o" hint-placeholder-count="3"><div onClick="{{ o.pick }}" style="{{ o.bigStyle }}">{{ o.label }}</div></sc-for>
+  </div>
+  <div onClick="{{ toggleDog }}" style="{{ dogStyle }}">+ dog</div>
+  <div style="flex:1"></div>
+  <div onClick="{{ goLocation }}" style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;cursor:pointer" style-hover="filter:brightness(1.06)">Continue</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isLocation }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="Location permission" style="position:absolute;inset:0;display:flex;flex-direction:column;padding:64px 24px 32px;animation:screenIn 240ms ease-out">
+  <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:2px;color:#5F686B;margin-bottom:8px">STEP 4 / 4</div>
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px">
+    <svg width="64" height="64" viewBox="0 0 64 64"><circle cx="32" cy="32" r="11" fill="none" stroke="#E4FF54" stroke-width="2.5"></circle><g stroke="#E4FF54" stroke-width="2.5" stroke-linecap="round"><line x1="32" y1="6" x2="32" y2="14"></line><line x1="32" y1="50" x2="32" y2="58"></line><line x1="6" y1="32" x2="14" y2="32"></line><line x1="50" y1="32" x2="58" y2="32"></line><line x1="13.6" y1="13.6" x2="19.3" y2="19.3"></line><line x1="44.7" y1="44.7" x2="50.4" y2="50.4"></line><line x1="13.6" y1="50.4" x2="19.3" y2="44.7"></line><line x1="44.7" y1="19.3" x2="50.4" y2="13.6"></line></g></svg>
+    <div style="font-size:24px;font-weight:600;letter-spacing:-0.02em;line-height:1.2">We need your location for one thing: sunlight.</div>
+    <div style="font-size:16px;color:#9BA3A5;line-height:1.5">Solar yield changes enormously by latitude and season. Without it we'd be guessing at your power.</div>
+    <div style="font-size:14px;color:#5F686B;line-height:1.5">Nothing is uploaded. Your position never leaves the phone.</div>
+  </div>
+  <div onClick="{{ goReveal }}" style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;cursor:pointer" style-hover="filter:brightness(1.06)">Allow location</div>
+  <div onClick="{{ goReveal }}" style="text-align:center;font-size:15px;color:#9BA3A5;padding:14px;cursor:pointer">Enter it manually</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isReveal }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="The Reveal" onClick="{{ revealSkip }}" style="position:absolute;inset:0;background:#070809;display:flex;flex-direction:column;align-items:center;padding:70px 24px 32px;cursor:pointer;overflow:hidden">
+  <div style="{{ arcsWrapStyle }}">
+    <svg width="200" height="200" viewBox="0 0 220 220">
+      <sc-for list="{{ arcs }}" as="a" hint-placeholder-count="4">
+        <circle cx="110" cy="110" r="{{ a.r }}" fill="none" stroke="#181C1E" stroke-width="5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 110 110)"></circle>
+        <circle cx="110" cy="110" r="{{ a.r }}" fill="none" stroke="{{ a.color }}" stroke-width="5" stroke-linecap="round" pathLength="100" transform="rotate(135 110 110)" style="{{ a.style }}"></circle>
+      </sc-for>
+    </svg>
+    <div style="display:flex;justify-content:center;gap:16px;margin-top:2px">
+      <sc-for list="{{ arcs }}" as="a" hint-placeholder-count="4">
+        <div style="{{ a.labelStyle }}"><span style="{{ a.tagStyle }}">{{ a.tag }}</span></div>
+      </sc-for>
+    </div>
+  </div>
+  <div style="{{ heroWrapStyle }}">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:#5F686B;margin-bottom:10px">YOUR AUTONOMY</div>
+    <div style="font-family:'JetBrains Mono',monospace;font-variant-numeric:tabular-nums;font-size:88px;font-weight:500;letter-spacing:-0.04em;color:#E4FF54;line-height:1">{{ heroText }}</div>
+  </div>
+  <div style="{{ constraintStyle }}">
+    <div style="font-size:20px;font-weight:600;color:#F2F4F3">{{ c1 }}</div>
+    <div style="font-size:15px;color:#9BA3A5;margin-top:6px">{{ c2 }}</div>
+  </div>
+  <div style="flex:1"></div>
+  <sc-if value="{{ revealDone }}" hint-placeholder-val="{{ false }}">
+    <div style="width:100%;animation:stripUp 500ms cubic-bezier(.2,.8,.3,1)">
+      <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:14px 16px;width:100%;box-sizing:border-box">
+        <div style="display:flex;justify-content:space-between;margin-bottom:10px">
+          <sc-for list="{{ forecast }}" as="d" hint-placeholder-count="5">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">{{ d.name }}</span><span style="{{ d.dotStyle }}"></span></div>
+          </sc-for>
+        </div>
+        <div style="font-size:13px;color:#9BA3A5;line-height:1.45;border-top:1px solid #232729;padding-top:10px"><span style="color:#F2F4F3;font-weight:600">{{ flipDay }}</span> â€” cloud cover drops solar to 40%. Power becomes your limit instead.</div>
+      </div>
+      <div onClick="{{ goExplain }}" style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;cursor:pointer;margin-top:12px" style-hover="filter:brightness(1.06)">How we got this</div>
+    </div>
+  </sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ isExplain }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="Constraint explainer" style="position:absolute;inset:0;display:flex;flex-direction:column;padding:64px 20px 24px;animation:screenIn 240ms ease-out">
+  <div style="font-size:24px;font-weight:600;letter-spacing:-0.02em">The arithmetic</div>
+  <div style="font-size:15px;color:#9BA3A5;margin:4px 0 16px">We show our work. You'd check it anyway.</div>
+  <div style="flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:8px">
+    <sc-for list="{{ explainRows }}" as="e" hint-placeholder-count="4">
+      <div style="{{ e.style }}">
+        <div style="display:flex;align-items:center;gap:8px"><span style="{{ e.tagStyle }}">{{ e.tag }}</span><span style="font-size:15px;font-weight:500">{{ e.label }}</span><span style="flex:1"></span><span style="font-family:'JetBrains Mono',monospace;font-size:15px;color:#F2F4F3">{{ e.days }}</span></div>
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;margin-top:8px;line-height:1.6">{{ e.line1 }}<br>{{ e.line2 }}</div>
+      </div>
+    </sc-for>
+    <div style="font-size:13px;color:#5F686B;line-height:1.5;padding:8px 4px">These are estimates from your setup. Log your first few fills and this gets specific to you â€” most users are within 8% after two weeks.</div>
+  </div>
+  <div onClick="{{ goPaywall }}" style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;cursor:pointer" style-hover="filter:brightness(1.06)">Keep my number live</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isPaywall }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="Paywall" style="position:absolute;inset:0;display:flex;flex-direction:column;padding:56px 0 0;animation:screenIn 240ms ease-out">
+  <div style="display:flex;justify-content:flex-end;padding:0 16px"><div onClick="{{ dismissPaywall }}" style="width:32px;height:32px;border-radius:999px;display:flex;align-items:center;justify-content:center;color:#5F686B;font-size:16px;cursor:pointer" style-hover="color:#9BA3A5">âœ•</div></div>
+  <div style="flex:1;overflow-y:auto;padding:0 20px 28px">
+    <div style="display:inline-flex;align-items:center;gap:7px;background:#14171A;border:1px solid #232729;border-radius:999px;padding:5px 12px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5;margin-bottom:14px"><span style="color:#4ADE80">âœ“</span>{{ rigShort }} â€” set up</div>
+    <sc-if value="{{ ineligible }}" hint-placeholder-val="{{ false }}"><div style="font-size:13px;color:#9BA3A5;margin-bottom:10px">Welcome back. Your 12 logs and your consumption model are still here.</div></sc-if>
+    <div style="font-size:28px;font-weight:600;letter-spacing:-0.02em;line-height:1.15;text-wrap:pretty">{{ pwH1 }}</div>
+    <div style="font-size:17px;color:#9BA3A5;margin:6px 0 18px">{{ pwH2 }}</div>
+    <div style="display:flex;flex-direction:column;gap:12px;margin-bottom:18px">
+      <sc-for list="{{ benefits }}" as="b" hint-placeholder-count="4">
+        <div style="display:flex;gap:10px"><span style="color:#E4FF54;font-size:13px;line-height:22px">â€”</span><div style="font-size:14px;line-height:1.45;color:#9BA3A5"><span style="color:#F2F4F3;font-weight:600">{{ b.t }}</span> Â· {{ b.d }}</div></div>
+      </sc-for>
+    </div>
+    <div style="font-size:12px;color:#5F686B;line-height:1.5;margin-bottom:10px">One ZTL fine in Italy is â‚¬100. One wasted drive looking for a tap is half a tank of diesel.</div>
+    <div onClick="{{ pickAnnual }}" style="{{ annualStyle }}">
+      <div style="display:flex;align-items:center;gap:8px"><span style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">ANNUAL</span><span style="flex:1"></span><span style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1px;background:#E4FF54;color:#0B0D0E;border-radius:999px;padding:3px 8px;font-weight:600">BEST VALUE</span></div>
+      <div style="font-size:15px;margin-top:6px">{{ annualLine }}</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#9BA3A5;margin-top:3px">$5.00/mo Â· save 50%</div>
+    </div>
+    <div onClick="{{ pickMonthly }}" style="{{ monthlyStyle }}">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600">MONTHLY</div>
+      <div style="font-size:15px;margin-top:6px">{{ monthlyLine }}</div>
+    </div>
+    <div onClick="{{ startTrial }}" style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;cursor:pointer;margin-top:14px" style-hover="filter:brightness(1.06)">{{ ctaText }}</div>
+    <sc-if value="{{ eligible }}" hint-placeholder-val="{{ true }}"><div style="font-size:13px;color:#9BA3A5;line-height:1.5;margin-top:10px;text-align:center">No charge today. We'll remind you on {{ remindDate }}, two days before your trial ends. Cancel any time in Settings.</div></sc-if>
+    <div style="font-size:11px;color:#5F686B;line-height:1.5;margin-top:8px;text-align:center">{{ termsLine }}</div>
+    <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px;margin-top:22px">
+      <div style="font-size:14px;line-height:1.5;color:#F2F4F3">â€œFirst app that tells me the one thing I actually need to know: when I have to move.â€</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;margin-top:8px">Sprinter full-timer Â· 14 months on the road</div>
+    </div>
+    <div style="display:flex;justify-content:center;gap:18px;padding:18px 0 6px;font-size:12px;color:#5F686B"><span style="cursor:pointer">Restore purchases</span><span style="cursor:pointer">Terms</span><span style="cursor:pointer">Privacy</span></div>
+  </div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isConfirmed }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="Trial confirmed" style="position:absolute;inset:0;display:flex;flex-direction:column;padding:70px 24px 32px;animation:screenIn 240ms ease-out">
+  <div style="flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px">
+    <div style="font-size:30px;font-weight:600;letter-spacing:-0.02em">You're in. 7 days, on us.</div>
+    <div style="font-size:16px;color:#9BA3A5;line-height:1.5">Your trial ends on <span style="color:#F2F4F3;font-weight:600">{{ trialEnd }}</span>. We'll remind you on {{ remindDate }}.</div>
+    <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:16px;font-size:15px;line-height:1.5;color:#9BA3A5">One thing to do first: log your current water level. That's what turns our estimate into <span style="color:#F2F4F3">your</span> number.</div>
+  </div>
+  <div onClick="{{ logNow }}" style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;cursor:pointer" style-hover="filter:brightness(1.06)">Log my levels</div>
+  <div onClick="{{ goHome }}" style="text-align:center;font-size:15px;color:#9BA3A5;padding:14px;cursor:pointer">I'll do it later</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="Home dashboard" style="position:absolute;inset:0;display:flex;flex-direction:column;padding:60px 0 0;animation:screenIn 240ms ease-out">
+  <div style="display:flex;align-items:center;justify-content:space-between;padding:0 20px">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:#5F686B">VANTERA</div>
+    <div style="display:flex;align-items:center;gap:6px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:1px;color:#5F686B;border:1px solid #232729;border-radius:999px;padding:4px 10px"><span style="width:5px;height:5px;border-radius:999px;background:#5F686B;display:inline-block"></span>OFFLINE Â· MAPS CACHED</div>
+  </div>
+  <div style="flex:1;overflow-y:auto;padding:14px 20px 16px">
+    <div style="padding:10px 0 4px">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:3px;color:#5F686B">AUTONOMY</div>
+      <div style="{{ homeHeroStyle }}">{{ homeHero }}</div>
+      <sc-if value="{{ locked }}" hint-placeholder-val="{{ false }}"><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#5F686B;margin-top:4px">last updated {{ trialEnd }}</div></sc-if>
+      <div style="display:flex;align-items:center;gap:8px;margin-top:10px"><span style="{{ bindDotStyle }}"></span><span style="font-size:15px;color:#9BA3A5">{{ c1 }} <span style="color:#5F686B">{{ c2short }}</span></span></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px">
+      <sc-for list="{{ arcs }}" as="g" hint-placeholder-count="4">
+        <div style="background:#0A0C0D;border:1px solid #232729;border-radius:16px;padding:10px 6px;display:flex;flex-direction:column;align-items:center;gap:4px">
+          <svg width="52" height="52" viewBox="0 0 60 60"><circle cx="30" cy="30" r="24" fill="none" stroke="#181C1E" stroke-width="4.5" pathLength="100" stroke-dasharray="75 100" transform="rotate(135 30 30)"></circle><circle cx="30" cy="30" r="24" fill="none" stroke="{{ g.color }}" stroke-width="4.5" stroke-linecap="round" pathLength="100" stroke-dasharray="{{ g.gaugeDash }}" transform="rotate(135 30 30)"></circle></svg>
+          <span style="{{ g.tagStyle }}">{{ g.tag }}</span>
+          <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#F2F4F3">{{ g.daysText }}</span>
+        </div>
+      </sc-for>
+    </div>
+    <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:14px 16px;margin-top:12px">
+      <div style="display:flex;justify-content:space-between;margin-bottom:10px">
+        <sc-for list="{{ forecast }}" as="d" hint-placeholder-count="5">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:6px"><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#9BA3A5">{{ d.name }}</span><span style="{{ d.dotStyle }}"></span></div>
+        </sc-for>
+      </div>
+      <div style="font-size:13px;color:#9BA3A5;line-height:1.45;border-top:1px solid #232729;padding-top:10px"><span style="color:#F2F4F3;font-weight:600">{{ flipDay }}</span> â€” solar drops to 40%. Power becomes your limit instead.</div>
+    </div>
+    <div style="background:#14171A;border:1px solid #232729;border-radius:16px;padding:14px 16px;margin-top:12px;display:flex;align-items:center;gap:12px;cursor:pointer" style-hover="border-color:#2E3437">
+      <span style="width:10px;height:10px;border-radius:2px;background:#8A7FA8;flex:none"></span>
+      <div style="flex:1"><div style="font-size:13px;color:#9BA3A5">Nearest grey dump</div><div style="font-size:15px;color:#F2F4F3;margin-top:2px">Aire de PÃ©rigueux Â· 40 min</div></div>
+      <span style="color:#5F686B">â€º</span>
+    </div>
+    <div onClick="{{ openSheet }}" style="display:flex;align-items:center;justify-content:center;height:56px;border-radius:16px;background:#E4FF54;color:#0B0D0E;font-size:17px;font-weight:600;cursor:pointer;margin-top:14px" style-hover="filter:brightness(1.06)">Log a fill or dump</div>
+    <div style="text-align:center;font-family:'JetBrains Mono',monospace;font-size:11px;color:#5F686B;margin-top:10px">{{ logsLine }}</div>
+  </div>
+  <sc-if value="{{ locked }}" hint-placeholder-val="{{ false }}">
+    <div style="margin:0 12px 8px;background:#14171A;border:1px solid #2E3437;border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:12px">
+      <div style="flex:1;font-size:13px;color:#9BA3A5;line-height:1.4">Your number stopped updating. Your model and your 12 logs are still here.</div>
+      <div onClick="{{ restartSub }}" style="color:#E4FF54;font-size:14px;font-weight:600;cursor:pointer;flex:none">Restart â†’</div>
+    </div>
+  </sc-if>
+  <div style="display:flex;border-top:1px solid #232729;padding:10px 8px 26px;background:#0A0C0D">
+    <sc-for list="{{ tabs }}" as="t" hint-placeholder-count="5">
+      <div onClick="{{ t.pick }}" style="{{ t.style }}">{{ t.label }}</div>
+    </sc-for>
+  </div>
+  <sc-if value="{{ sheet }}" hint-placeholder-val="{{ false }}">
+    <div onClick="{{ closeSheet }}" style="position:absolute;inset:0;background:rgba(0,0,0,.55);animation:fadeIn 200ms ease-out;cursor:pointer"></div>
+    <div style="position:absolute;left:0;right:0;bottom:0;background:#14171A;border-top:1px solid #2E3437;border-radius:24px 24px 0 0;padding:14px 16px 40px;animation:stripUp 260ms cubic-bezier(.2,.8,.3,1)">
+      <div style="width:36px;height:4px;border-radius:999px;background:#2E3437;margin:0 auto 14px"></div>
+      <div style="font-size:17px;font-weight:600;margin-bottom:12px">Quick log</div>
+      <div style="display:flex;flex-direction:column;gap:8px">
+        <sc-for list="{{ logActions }}" as="l" hint-placeholder-count="3">
+          <div onClick="{{ l.pick }}" style="display:flex;align-items:center;gap:12px;height:56px;padding:0 16px;background:#0A0C0D;border:1px solid #232729;border-radius:12px;cursor:pointer" style-hover="border-color:#2E3437"><span style="{{ l.dotStyle }}"></span><span style="font-size:16px">{{ l.label }}</span></div>
+        </sc-for>
+      </div>
+    </div>
+  </sc-if>
+</div>
+</sc-if>
+
+<sc-if value="{{ hasToast }}" hint-placeholder-val="{{ false }}">
+  <div style="position:absolute;left:20px;right:20px;bottom:100px;background:#14171A;border:1px solid #2E3437;border-radius:12px;padding:12px 16px;font-size:14px;color:#F2F4F3;text-align:center;animation:stripUp 240ms ease-out;box-shadow:0 8px 30px rgba(0,0,0,.5);z-index:40">{{ toast }}</div>
+</sc-if>
+
+</div>
+</x-import>
+<div style="display:flex;align-items:center;gap:14px;font-size:13px;color:#8b9194">
+  <span style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:1px;color:#5F686B">{{ screenLabel }}</span>
+  <span style="color:#2E3437">Â·</span>
+  <span onClick="{{ restartFlow }}" style="cursor:pointer;color:#9BA3A5" style-hover="color:#F2F4F3">â†º Restart flow</span>
+</div>
+<div style="font-size:12px;color:#4a5053;max-width:420px;text-align:center;line-height:1.5">Tap through the full onboarding â†’ reveal â†’ paywall arc. The reveal is skippable by tap. Dismissing the paywall (âœ•) shows the soft-lock home state.</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;: {&quot;width&quot;: 620, &quot;height&quot;: 1060}, &quot;trialEligible&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Paywall&quot;}, &quot;paywallFraming&quot;: {&quot;editor&quot;: &quot;enum&quot;, &quot;options&quot;: [&quot;personal&quot;, &quot;loss&quot;, &quot;social&quot;], &quot;default&quot;: &quot;personal&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Paywall&quot;}, &quot;reduceMotion&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: false, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Motion&quot;}}">
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = this.initial();
+    this.timers = []; this.raf = null;
+  }
+  initial() {
+    return { screen: 'cold', search: '', rigIdx: -1, units: 'L', fresh: 100, grey: 45, greyType: 'cassette', batt: 200, chem: 'lifepo4', solar: 400, bottle: 11, bottles: 2, crew: 'duo', dog: false, plan: 'annual', phase: 0, heroCount: 0, locked: false, sheet: false, logs: 0, toast: '' };
+  }
+  componentWillUnmount() { this.clearT(); }
+  clearT() { this.timers.forEach(clearTimeout); this.timers = []; if (this.raf) cancelAnimationFrame(this.raf); }
+  T(fn, ms) { this.timers.push(setTimeout(fn, ms)); }
+  go(s) { this.clearT(); this.setState({ screen: s, phase: 0, heroCount: 0 }); if (s === 'reveal') this.startReveal(); }
+  startReveal() {
+    const m = this.model();
+    if (this.props.reduceMotion ?? false) { this.setState({ phase: 4, heroCount: m.totalHours }); return; }
+    this.T(() => this.setState({ phase: 1 }), 120);
+    this.T(() => this.setState({ phase: 2 }), 1750);
+    this.T(() => this.countUp(m.totalHours, 1100, () => { this.setState({ phase: 3 }); this.T(() => this.setState({ phase: 4 }), 1000); }), 2050);
+  }
+  countUp(target, dur, done) {
+    const t0 = performance.now();
+    const tick = (t) => { const p = Math.min((t - t0) / dur, 1); const e = 1 - Math.pow(1 - p, 4); this.setState({ heroCount: Math.round(target * e) }); if (p < 1) this.raf = requestAnimationFrame(tick); else if (done) done(); };
+    this.raf = requestAnimationFrame(tick);
+  }
+  revealSkip() { if (this.state.phase >= 4) return; this.clearT(); this.setState({ phase: 4, heroCount: this.model().totalHours }); }
+  rigsData() {
+    return [
+      { name: 'Mercedes Sprinter', sub: 'L2H2 Â· LWB', wb: '3,924 mm', roof: '2.43 m', kerb: 2140, gvwr: 3500 },
+      { name: 'Fiat Ducato', sub: 'also Boxer / Jumper Â· L3H2', wb: '4,035 mm', roof: '2.52 m', kerb: 1885, gvwr: 3500 },
+      { name: 'Ford Transit', sub: 'L3H2', wb: '3,750 mm', roof: '2.55 m', kerb: 2027, gvwr: 3500 },
+      { name: 'VW Crafter', sub: 'also MAN TGE Â· L3H3', wb: '3,640 mm', roof: '2.59 m', kerb: 2036, gvwr: 3500 },
+      { name: 'VW T6.1', sub: 'SWB Â· pop-top common', wb: '3,000 mm', roof: '1.99 m', kerb: 1786, gvwr: 3080 },
+      { name: 'Renault Master', sub: 'also Movano / NV400 Â· L2H2', wb: '3,682 mm', roof: '2.49 m', kerb: 1904, gvwr: 3500 },
+      { name: 'Mercedes Vito', sub: 'L2 Â· compact', wb: '3,200 mm', roof: '1.91 m', kerb: 1795, gvwr: 3050 },
+      { name: 'Renault Trafic', sub: 'also Talento Â· L2H1', wb: '3,498 mm', roof: '1.97 m', kerb: 1715, gvwr: 3070 },
+      { name: 'Something else', sub: 'enter specs manually', wb: null }
+    ];
+  }
+  model() {
+    const s = this.state;
+    const people = { solo: 1, duo: 2, kids: 3 }[s.crew];
+    const freshUse = 11 * people + (s.dog ? 2 : 0);
+    const greyGen = 6 * people;
+    const dod = { lifepo4: 0.9, agm: 0.5, lead: 0.5 }[s.chem];
+    const usableWh = Math.round(s.batt * 12.8 * dod);
+    const dailyWh = 850 * people;
+    const solarWh = Math.round(s.solar * 3.2);
+    const deficit = Math.max(dailyWh - solarWh, 0);
+    const res = [
+      { key: 'water', label: 'Fresh water', tag: 'Hâ‚‚O', color: '#4CC9E8', days: s.fresh / freshUse, cap: s.fresh + ' L capacity', rate: 'est. ' + freshUse + ' L/day Â· ' + this.peopleLabel() },
+      { key: 'grey', label: 'Grey water', tag: 'GRY', color: '#8A7FA8', days: s.greyType === 'none' ? 99 : s.grey / greyGen, cap: s.grey + ' L capacity Â· ' + s.greyType, rate: 'est. ' + greyGen + ' L/day Â· ' + this.peopleLabel() },
+      { key: 'power', label: 'Power', tag: 'PWR', color: '#E4FF54', days: deficit === 0 ? 21 : usableWh / deficit, cap: usableWh.toLocaleString() + ' Wh usable (' + Math.round(dod * 100) + '% DoD)', rate: deficit === 0 ? 'solar covers daily use' : 'est. ' + deficit + ' Wh/day net of solar' },
+      { key: 'propane', label: 'Propane', tag: 'LPG', color: '#FF9E4A', days: (s.bottle * s.bottles) / 0.3, cap: s.bottles + ' Ã— ' + s.bottle + ' kg bottles', rate: 'est. 0.3 kg/day Â· cooking + heat' }
+    ];
+    const binding = res.reduce((a, b) => (b.days < a.days ? b : a));
+    return { res, binding, totalHours: Math.floor(binding.days * 24), usableWh };
+  }
+  peopleLabel() { return { solo: 'one person', duo: 'two people', kids: 'two + kids' }[this.state.crew] + (this.state.dog ? ' + dog' : ''); }
+  fmtH(h) { return Math.floor(h / 24) + 'd ' + Math.round(h % 24) + 'h'; }
+  daysText(d) { return d >= 14 ? '14d+' : this.fmtH(Math.floor(d * 24)); }
+  vol(l) { return this.state.units === 'L' ? l + ' L' : Math.round(l * 0.264) + ' gal'; }
+  showToast(msg) { this.clearToastT && clearTimeout(this.clearToastT); this.setState({ toast: msg }); this.clearToastT = setTimeout(() => this.setState({ toast: '' }), 2600); }
+  segStyle(sel, extra) {
+    return Object.assign({ flex: 1, padding: '10px 6px', borderRadius: 10, textAlign: 'center', fontSize: 13, cursor: 'pointer', background: sel ? '#232729' : 'transparent', color: sel ? '#F2F4F3' : '#9BA3A5', border: sel ? '1px solid #2E3437' : '1px solid #1B1F21', fontWeight: sel ? 600 : 400, transition: 'all .15s', fontFamily: 'Inter,system-ui,sans-serif' }, extra || {});
+  }
+  fmtDate(d) { const M = ['January','February','March','April','May','June','July','August','September','October','November','December']; return d.getDate() + ' ' + M[d.getMonth()]; }
+  renderVals() {
+    const s = this.state, m = this.model();
+    const framing = this.props.paywallFraming ?? 'personal';
+    const eligible = this.props.trialEligible ?? true;
+    const hero = this.fmtH(m.totalHours);
+    const now = new Date();
+    const trialEnd = this.fmtDate(new Date(now.getTime() + 7 * 864e5));
+    const remindDate = this.fmtDate(new Date(now.getTime() + 5 * 864e5));
+    const dn = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+    const flipIdx = 4;
+    const flipDay = dn[(now.getDay() + flipIdx) % 7];
+    const power = m.res.find(r => r.key === 'power');
+    const forecast = m.res && [0,1,2,3,4].map(i => ({ name: i === 0 ? 'Now' : dn[(now.getDay() + i) % 7], dotStyle: { width: 8, height: 8, borderRadius: 999, background: i === flipIdx ? power.color : m.binding.color, display: 'inline-block', opacity: i === flipIdx ? 1 : 0.55 + 0.45 * (1 - i / 4) } }));
+    let c1, c2;
+    if (m.binding.key === 'grey') { c1 = 'Grey water runs out first.'; c2 = 'Not power. Most people get this wrong.'; }
+    else if (m.binding.key === 'water') { c1 = 'Fresh water runs out first.'; c2 = 'Not power. Most people get this wrong.'; }
+    else if (m.binding.key === 'power') { const g = m.res.find(r => r.key === 'grey'); c1 = 'Power runs out first.'; c2 = 'Your grey tank has ' + Math.round(g.days - m.binding.days) + ' days of headroom you\u2019re not using.'; }
+    else { c1 = 'Propane runs out first.'; c2 = 'Not water â€” your tanks outlast your bottles.'; }
+    const filtered = this.rigsData().map((r, i) => ({ r, i })).filter(x => x.r.name.toLowerCase().includes(s.search.toLowerCase()) || (x.r.sub || '').toLowerCase().includes(s.search.toLowerCase()));
+    const rigs = filtered.map(({ r, i }) => ({
+      name: r.name, sub: r.sub, sel: s.rigIdx === i,
+      style: { display: 'flex', alignItems: 'center', gap: 14, padding: '12px 14px', borderRadius: 16, cursor: 'pointer', background: s.rigIdx === i ? '#14171A' : 'transparent', border: s.rigIdx === i ? '1px solid #2E3437' : '1px solid #1B1F21', transition: 'all .15s' },
+      pick: () => this.setState({ rigIdx: i })
+    }));
+    const rig = s.rigIdx >= 0 ? this.rigsData()[s.rigIdx] : null;
+    const rigFacts = rig && rig.wb ? [ { k: 'wheelbase', v: rig.wb }, { k: 'roof', v: rig.roof }, { k: 'kerb', v: rig.kerb.toLocaleString() + ' kg' }, { k: 'GVWR', v: rig.gvwr.toLocaleString() + ' kg' }, { k: 'payload', v: (rig.gvwr - rig.kerb).toLocaleString() + ' kg' } ] : [];
+    const chemNotes = { lifepo4: 'LiFePO\u2084 gives you ~90% of that \u2014 ' + Math.round(s.batt * 0.9) + ' Ah usable.', agm: 'AGM gives you ~50% of that \u2014 ' + Math.round(s.batt * 0.5) + ' Ah usable.', lead: 'Lead-acid gives you ~50%, and hates deep cycles.' };
+    const seg = (list, cur, key) => list.map(o => ({ label: o.label, pick: () => this.setState({ [key]: o.v }), style: this.segStyle(cur === o.v) }));
+    const arcVisible = s.phase >= 1;
+    const arcs = m.res.map((r, i) => {
+      const pct = Math.min(r.days / 7, 1);
+      const v = arcVisible ? Math.max(pct * 75, 2) : 0.01;
+      return {
+        r: 92 - i * 15, color: r.color, tag: r.tag, daysText: this.daysText(r.days),
+        style: { strokeDasharray: v + ' ' + (100 - v), transition: 'stroke-dasharray 900ms cubic-bezier(.3,1.35,.4,1) ' + (i * 180) + 'ms' },
+        labelStyle: { opacity: arcVisible ? 1 : 0, transition: 'opacity 500ms ' + (400 + i * 180) + 'ms' },
+        tagStyle: { fontFamily: "'JetBrains Mono',monospace", fontSize: 11, letterSpacing: 1, color: r.color },
+        gaugeDash: Math.max(pct * 75, 2) + ' ' + (100 - Math.max(pct * 75, 2))
+      };
+    });
+    const heroText = this.fmtH(s.screen === 'reveal' ? s.heroCount : m.totalHours);
+    const pw = {
+      personal: { h1: 'You\u2019re at ' + hero + '.', h2: 'Now let\u2019s keep it that way.' },
+      loss: { h1: 'Getting stuck costs more than knowing.', h2: 'A botched power system: $12,000. A wasted drive: half a tank of diesel.' },
+      social: { h1: '\u201CThe water anxiety is just\u2026 gone.\u201D', h2: 'What full-timers tell us after the first fortnight.' }
+    }[framing];
+    const price = s.plan === 'annual' ? '$59.99/year' : '$9.99/month';
+    const planCard = (sel) => ({ borderRadius: 16, padding: '14px 16px', cursor: 'pointer', marginTop: 8, background: '#14171A', border: sel ? '1.5px solid #E4FF54' : '1px solid #232729', boxShadow: sel ? '0 0 0 1px rgba(228,255,84,.15), 0 0 28px rgba(228,255,84,.07)' : 'none', transition: 'all .2s' });
+    const tabs = ['HOME','LOG','MAP','BUILD','VAN'].map((t, i) => ({
+      label: t,
+      pick: i === 0 ? () => {} : i === 1 ? () => this.setState({ sheet: true }) : () => this.showToast('That screen is next on the build list.'),
+      style: { flex: 1, textAlign: 'center', fontFamily: "'JetBrains Mono',monospace", fontSize: 11, letterSpacing: 1.5, padding: '8px 0', cursor: 'pointer', color: i === 0 ? '#E4FF54' : '#5F686B' }
+    }));
+    const logActions = [
+      { label: 'Filled fresh water', color: '#4CC9E8' }, { label: 'Dumped grey', color: '#8A7FA8' }, { label: 'Topped up propane', color: '#FF9E4A' }
+    ].map(a => ({ label: a.label, dotStyle: { width: 10, height: 10, borderRadius: 2, background: a.color, flex: 'none' }, pick: () => { this.setState({ sheet: false, logs: s.logs + 1 }); this.showToast('Logged. The model is learning your van.'); } }));
+    const sortedExplain = [...m.res].sort((a, b) => a.days - b.days);
+    const explainRows = sortedExplain.map((r, i) => ({
+      tag: r.tag, label: r.label, days: '\u2248 ' + (Math.round(r.days * 10) / 10) + ' days', line1: r.cap, line2: r.rate,
+      tagStyle: { fontFamily: "'JetBrains Mono',monospace", fontSize: 11, letterSpacing: 1, color: r.color },
+      style: { background: i === 0 ? '#14171A' : '#0A0C0D', border: i === 0 ? '1px solid #2E3437' : '1px solid #1B1F21', borderRadius: 16, padding: '14px 16px', opacity: i === 0 ? 1 : 0.75 }
+    }));
+    const screenLabels = { cold: '01 Â· COLD OPEN', rig: '02 Â· RIG PICKER', systems: '03 Â· SYSTEMS', crew: '04 Â· CREW', location: '05 Â· LOCATION', reveal: '06 Â· THE REVEAL', explain: '07 Â· CONSTRAINT EXPLAINER', paywall: eligible ? '08 Â· PAYWALL (TRIAL)' : '08 Â· PAYWALL (NO TRIAL)', confirmed: '09 Â· TRIAL CONFIRMED', home: s.locked ? '10 Â· HOME â€” SOFT LOCK' : '10 Â· HOME' };
+    return {
+      isCold: s.screen === 'cold', isRig: s.screen === 'rig', isSystems: s.screen === 'systems', isCrew: s.screen === 'crew', isLocation: s.screen === 'location', isReveal: s.screen === 'reveal', isExplain: s.screen === 'explain', isPaywall: s.screen === 'paywall', isConfirmed: s.screen === 'confirmed', isHome: s.screen === 'home',
+      goRig: () => this.go('rig'), goSystems: () => this.go('systems'), goCrew: () => this.go('crew'), goLocation: () => this.go('location'), goReveal: () => this.go('reveal'), goExplain: () => this.go('explain'), goPaywall: () => this.go('paywall'), goHome: () => this.go('home'),
+      search: s.search, setSearch: (e) => this.setState({ search: e.target.value }),
+      rigs, rigPicked: !!rig, rigFacts, rigShort: rig ? rig.name : 'Sprinter',
+      fresh: s.fresh, grey: s.grey, batt: s.batt, solar: s.solar,
+      setFresh: (e) => this.setState({ fresh: +e.target.value }), setGrey: (e) => this.setState({ grey: +e.target.value }), setBatt: (e) => this.setState({ batt: +e.target.value }), setSolar: (e) => this.setState({ solar: +e.target.value }),
+      freshVal: this.vol(s.fresh), greyVal: this.vol(s.grey), battVal: s.batt + ' Ah', solarVal: s.solar + ' W', propaneVal: s.bottles * s.bottle + ' kg',
+      setL: () => this.setState({ units: 'L' }), setGal: () => this.setState({ units: 'gal' }),
+      unitLStyle: { padding: '5px 12px', fontSize: 12, fontFamily: "'JetBrains Mono',monospace", cursor: 'pointer', background: s.units === 'L' ? '#232729' : 'transparent', color: s.units === 'L' ? '#F2F4F3' : '#5F686B' },
+      unitGalStyle: { padding: '5px 12px', fontSize: 12, fontFamily: "'JetBrains Mono',monospace", cursor: 'pointer', background: s.units === 'gal' ? '#232729' : 'transparent', color: s.units === 'gal' ? '#F2F4F3' : '#5F686B' },
+      greyTypes: seg([{ label: 'Cassette', v: 'cassette' }, { label: 'Black tank', v: 'black' }, { label: 'None', v: 'none' }], s.greyType, 'greyType'),
+      chems: seg([{ label: 'LiFePO\u2084', v: 'lifepo4' }, { label: 'AGM', v: 'agm' }, { label: 'Lead-acid', v: 'lead' }], s.chem, 'chem'),
+      chemNote: chemNotes[s.chem],
+      bottleSizes: seg([{ label: '6 kg', v: 6 }, { label: '11 kg', v: 11 }, { label: '13 kg', v: 13 }], s.bottle, 'bottle'),
+      bottleCounts: seg([{ label: '1 bottle', v: 1 }, { label: '2 bottles', v: 2 }], s.bottles, 'bottles'),
+      crews: [{ label: 'Just me', v: 'solo' }, { label: 'Two of us', v: 'duo' }, { label: 'Two + kids', v: 'kids' }].map(o => ({ label: o.label, pick: () => this.setState({ crew: o.v }), bigStyle: this.segStyle(s.crew === o.v, { padding: '16px', fontSize: 16, textAlign: 'left', borderRadius: 14, background: s.crew === o.v ? '#14171A' : 'transparent', border: s.crew === o.v ? '1px solid #2E3437' : '1px solid #1B1F21' }) })),
+      toggleDog: () => this.setState({ dog: !s.dog }),
+      dogStyle: this.segStyle(s.dog, { marginTop: 8, padding: '13px 16px', fontSize: 15, textAlign: 'left', borderRadius: 14, flex: 'none', background: s.dog ? '#14171A' : 'transparent', border: s.dog ? '1px solid #2E3437' : '1px solid #1B1F21' }),
+      arcs, revealSkip: () => this.revealSkip(), revealDone: s.phase >= 4,
+      arcsWrapStyle: { display: 'flex', flexDirection: 'column', alignItems: 'center', marginTop: 8, opacity: s.phase >= 2 ? 0.28 : 1, transform: s.phase >= 2 ? 'scale(.92)' : 'none', transition: 'opacity 700ms, transform 700ms cubic-bezier(.3,1,.4,1)' },
+      heroWrapStyle: { textAlign: 'center', marginTop: 18, opacity: s.phase >= 2 ? 1 : 0, transition: 'opacity 350ms' },
+      heroText,
+      constraintStyle: { textAlign: 'center', marginTop: 22, opacity: s.phase >= 3 ? 1 : 0, transition: 'opacity 900ms ease-out' },
+      c1, c2, c2short: c2,
+      forecast, flipDay,
+      pwH1: pw.h1, pwH2: pw.h2, eligible, ineligible: !eligible,
+      benefits: [
+        { t: 'Never hunt for water again', d: 'service points filtered by what you actually need, on your route, offline' },
+        { t: 'Know before you\u2019re stuck', d: 'a nudge two days out, not two hours' },
+        { t: 'It learns your van', d: 'after a fortnight it\u2019s using your real consumption, not our estimate' },
+        { t: 'Design your electrics properly', d: 'the average botched power system costs $12,000 to redo' }
+      ],
+      pickAnnual: () => this.setState({ plan: 'annual' }), pickMonthly: () => this.setState({ plan: 'monthly' }),
+      annualStyle: planCard(s.plan === 'annual'), monthlyStyle: planCard(s.plan === 'monthly'),
+      annualLine: eligible ? '7 days free, then $59.99 / year' : '$59.99 / year', monthlyLine: eligible ? '7 days free, then $9.99 / month' : '$9.99 / month',
+      ctaText: eligible ? 'Start 7 days free' : 'Subscribe \u2014 ' + price,
+      termsLine: (eligible ? '7 days free, then ' + price + '. ' : price + '. ') + 'Renews automatically. Cancel any time.',
+      remindDate, trialEnd,
+      startTrial: () => { this.setState({ locked: false }); this.go(eligible ? 'confirmed' : 'home'); },
+      dismissPaywall: () => { this.setState({ locked: true }); this.go('home'); },
+      restartSub: () => this.go('paywall'),
+      logNow: () => { this.go('home'); this.setState({ sheet: true }); },
+      locked: s.locked,
+      homeHero: hero,
+      homeHeroStyle: { fontFamily: "'JetBrains Mono',monospace", fontVariantNumeric: 'tabular-nums', fontSize: 68, fontWeight: 500, letterSpacing: '-0.04em', color: '#E4FF54', lineHeight: 1.05, marginTop: 6, opacity: s.locked ? 0.4 : 1, transition: 'opacity .4s' },
+      bindDotStyle: { width: 10, height: 10, borderRadius: 2, background: m.binding.color, flex: 'none', display: 'inline-block' },
+      tabs, sheet: s.sheet, openSheet: () => this.setState({ sheet: true }), closeSheet: () => this.setState({ sheet: false }), logActions,
+      logsLine: s.logs === 0 ? 'Nothing logged yet. Estimates until you log a fill.' : s.logs + (s.logs === 1 ? ' entry' : ' entries') + ' logged \u00B7 model accuracy improving',
+      explainRows,
+      toast: s.toast, hasToast: !!s.toast,
+      screenLabel: screenLabels[s.screen],
+      restartFlow: () => { this.clearT(); this.setState(this.initial()); }
+    };
+  }
+}
+</script>
+</body>
+</html>
