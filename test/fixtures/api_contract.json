@@ -1,0 +1,43 @@
+{
+  "_comment": [
+    "P28 · the wire shape of the sync API, named once.",
+    "",
+    "Read by test/contract_test.dart (the Dart client) and by",
+    "workers/test/wire.test.ts (the Worker). Renaming a field on either side",
+    "without changing this file fails both suites; changing this file without",
+    "changing both sides fails both suites. That is the whole mechanism.",
+    "",
+    "Shapes only — no values. The behavioural contract (idempotency, cursor",
+    "ordering, the account claim) is asserted against real semantics in",
+    "test/convergence_test.dart and workers/test/contract.test.ts. What lives",
+    "here is the thing those two suites cannot catch: both sides being right",
+    "about behaviour and wrong about a field name."
+  ],
+  "version": "v1",
+  "endpoints": {
+    "push": {
+      "method": "POST",
+      "path": "/sync/push",
+      "headers": ["idempotency-key"],
+      "identityHeaders": ["authorization", "x-anonymous-id"],
+      "requestFields": ["entity", "entityId", "payload"],
+      "payloadIsPreEncodedString": true,
+      "entities": ["log_entry", "van_profile", "service_report"],
+      "serviceReportPayloadFields": ["id", "servicePointId", "verdict", "note", "occurredAt", "hasPhoto"]
+    },
+    "pull": {
+      "method": "GET",
+      "path": "/sync/pull",
+      "queryParameters": ["cursor"],
+      "responseFields": ["changes", "cursor", "hasMore"],
+      "changeFields": ["entity", "entityId", "payload", "deleted"]
+    },
+    "diagnostics": {
+      "method": "POST",
+      "path": "/diagnostics",
+      "identityHeaders": ["authorization", "x-anonymous-id"]
+    }
+  },
+  "transientStatusCodes": [408, 429, 500, 502, 503, 504],
+  "permanentStatusCodes": [400, 401, 403, 404, 409, 422]
+}
