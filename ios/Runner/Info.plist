@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key>
+	<true/>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>de</string>
+		<string>es</string>
+		<string>fr</string>
+		<string>it</string>
+		<string>ja</string>
+		<string>ko</string>
+		<string>pt</string>
+		<string>pt-BR</string>
+		<string>zh</string>
+	</array>
+	<key>CFBundleDisplayName</key>
+	<string>$(BUNDLE_DISPLAY_NAME)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>vantera</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<!-- sqlite3mc bundles SQLCipher AES-256, non-exempt; TLS itself is exempt.
+	     Self-classify annually; see https://www.bis.doc.gov/encryption -->
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<true/>
+	<!-- P19/P20. The App Group container the snapshot lives in. Read by
+	     `AutonomyIntent`, which answers "what's my autonomy" without launching
+	     the app — so it needs the same key the widget extension has. -->
+	<key>AppGroupId</key>
+	<string>$(APP_GROUP_ID)</string>
+	<!-- Without this the Live Activity silently never starts. -->
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	<!-- Shown in the system dialog. It names the single use, because that is
+	     what the primer screen just promised and a mismatch between the two is
+	     what makes people tap Don't Allow. There is deliberately no
+	     NSLocationAlwaysAndWhenInUseUsageDescription: the app never asks for
+	     background location, and shipping the key would invite it. -->
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>To work out how much sun your solar panels will get. Your position stays on this phone.</string>
+	<!-- iOS 14+ lets the user grant reduced (~5 km) accuracy. That is entirely
+	     sufficient for a solar model, so this purpose key exists to offer
+	     precise accuracy only if it is ever genuinely needed — the app does not
+	     request a temporary upgrade today. -->
+	<!-- A report may carry a photo of the tap or the barrier. Both keys are
+	     mandatory: iOS terminates the process — not an exception, a kill — the
+	     moment a picker is presented without the matching key, and review
+	     rejects the binary before that can happen. The copy matches
+	     `photoConsentText`, which is shown before the picker opens, because a
+	     system dialog that contradicts the primer is what makes people tap
+	     Don't Allow. -->
+	<key>NSCameraUsageDescription</key>
+	<string>To attach a photo of a service point to your report. Location and camera information is removed before the photo is saved, and nothing is uploaded.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>To attach an existing photo of a service point to your report. Location and camera information is removed before the photo is saved, and nothing is uploaded.</string>
+	<!-- Deliberately absent: NSPhotoLibraryAddUsageDescription. The app never
+	     writes to the user's library; photos it keeps live in its own
+	     container. -->
+	<key>NSLocationTemporaryUsageDescriptionDictionary</key>
+	<dict>
+		<key>PreciseSolar</key>
+		<string>Precise location is not required — approximate location is enough for a solar forecast.</string>
+	</dict>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+		<key>UISceneConfigurations</key>
+		<dict>
+			<key>UIWindowSceneSessionRoleApplication</key>
+			<array>
+				<dict>
+					<key>UISceneClassName</key>
+					<string>UIWindowScene</string>
+					<key>UISceneConfigurationName</key>
+					<string>flutter</string>
+					<key>UISceneDelegateClassName</key>
+					<string>$(PRODUCT_MODULE_NAME).SceneDelegate</string>
+					<key>UISceneStoryboardFile</key>
+					<string>Main</string>
+				</dict>
+			</array>
+		</dict>
+	</dict>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+	<key>UILaunchStoryboardName</key>
+	<string>LaunchScreen</string>
+	<key>UIMainStoryboardFile</key>
+	<string>Main</string>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<!-- Without this key Flutter never forwards application:openURL: to the
+	     navigation channel, so every vantera:// URL — Siri Shortcuts, widget
+	     taps, App Actions — opened the app on the cold route and silently went
+	     nowhere. The scheme declaration below is necessary but not sufficient. -->
+	<key>FlutterDeepLinkingEnabled</key>
+	<true/>
+	<!-- Read by `Deeplink.url` so every URL a surface emits carries this
+	     flavor's scheme rather than a hardcoded `vantera`. -->
+	<key>DeeplinkScheme</key>
+	<string>$(DEEPLINK_SCHEME)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>$(DEEPLINK_SCHEME)</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

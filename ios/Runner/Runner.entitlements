@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- P19. The container the app writes the snapshot into and the widget
+	     extension reads it out of. Per flavor, via APP_GROUP_ID — the suffixed
+	     bundle ids are separate apps to iOS, and a dev build writing into
+	     prod's container would put a test van's number on the real home
+	     screen. -->
+	<key>com.apple.security.application-groups</key>
+	<array>
+		<string>$(APP_GROUP_ID)</string>
+	</array>
+</dict>
+</plist>
