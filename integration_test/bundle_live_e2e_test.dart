@@ -157,52 +157,6 @@ void main() {
         maxLat: c.box.maxLat,
         maxLon: c.box.maxLon,
       );
-      if (c.slug == null) {
-        // Null-resolution path (historically US Georgia when prod index row
-        // carried the Caucasus bbox; fixed 2026-09-20): canonical
-        // resolution must answer null -> visible StateError, never a
-        // neighbour's bundle.
-        Object? error;
-        try {
-          await source.loadInto(box);
-        } on Object catch (e) {
-          error = e;
-        }
-        // ignore: avoid_print
-        print('E2E case=${c.label} resolution=null error=$error');
-        expect(error, isStateError, reason: '${c.label} must fail visibly');
-
-        // The published file itself is correct: fetch it by canonical name.
-        final direct = HttpServiceBundleSource.fileUrl(_base, 'us-georgia.ndjson');
-        final lines = await _loggedLines(direct).toList();
-        final bundle = decodeBundle(lines);
-        final manifest = jsonDecode(lines.first) as Map<String, Object?>;
-        // ignore: avoid_print
-        print(
-          'E2E case=${c.label} direct=$direct '
-          'status=${_fileStatus[direct.toString()]} '
-          'bytes=${_fileBytes[direct.toString()]} '
-          'manifest=${lines.first}',
-        );
-        expect(bundle.records.length, 1001);
-        final bbox = (manifest['bbox'] as List).cast<num>();
-        expect(bbox[0].toDouble(), closeTo(30.35, 0.01));
-        expect(bbox[1].toDouble(), closeTo(-85.6, 0.01));
-        var inside = 0;
-        for (final line in lines.skip(1).take(50)) {
-          final r = jsonDecode(line) as Map<String, Object?>;
-          final lat = (r['lat'] as num).toDouble();
-          final lon = (r['lon'] as num).toDouble();
-          if (lat >= c.lat.$1 && lat <= c.lat.$2 && lon >= c.lon.$1 && lon <= c.lon.$2) {
-            inside++;
-          }
-        }
-        // ignore: avoid_print
-        print('E2E case=${c.label} sampled US-coords inside=$inside/50');
-        expect(inside, 50);
-        continue;
-      }
-
       final written = await source.loadInto(box);
       final rows = await services.inBox(
         minLat: c.box.minLat,
@@ -237,7 +191,7 @@ void main() {
         'inBox=${rows.length} sampledInside=$inside/$sampled '
         'attribution=${manifest['attribution']}',
       );
-      expect(fileUrl, endsWith('/${c.slug!}'));
+      expect(fileUrl, endsWith('/${c.slug}'));
       expect(written, greaterThan(0));
       expect(rows.length, greaterThan(0));
       expect(inside, sampled);

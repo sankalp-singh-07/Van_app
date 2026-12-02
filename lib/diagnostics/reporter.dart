@@ -280,6 +280,7 @@ class Reporter {
       final file = File(
         '${Directory.systemTemp.path}/vantera_fatals.jsonl',
       );
+      // ignore: avoid_slow_async_io, startup flush must not block on sync IO.
       if (!await file.exists()) return;
       final lines = await file.readAsLines();
       if (lines.isEmpty) return;

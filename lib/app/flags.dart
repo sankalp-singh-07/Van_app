@@ -69,9 +69,11 @@ enum Flag {
 /// worker, the notification scheduler, the surface push — can read it without
 /// a `ref`. Those are exactly the subsystems the kill switches exist for.
 class Flags {
-  // ignore: prefer_initializing_formals, public API is `installId:`.
+  // Public API is `installId:`; the field is private, so an
+  // initializing formal would rename the named parameter.
   Flags({Map<Flag, bool>? overrides, String installId = ''})
     : _local = {...?overrides},
+      // ignore: prefer_initializing_formals
       _installId = installId {
     // Wire variant suppression without an import cycle (Flags→Analytics only).
     Analytics.installIdProvider = () => _installId;

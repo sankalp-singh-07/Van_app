@@ -134,6 +134,7 @@ List<Widget> _paywallIntro({
 
 /// Proof, benefits, trial timeline, offer, legal links — everything below
 /// the argument, in page order.
+// ignore: unused_element
 List<Widget> _paywallTail({
   required bool eligible,
   required Key offerKey,
