@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Autonomy</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>XPC!</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<!-- Which App Group container to read the snapshot out of. Driven by the
+	     APP_GROUP_ID build setting so the dev, staging and prod widgets read
+	     their own app's number rather than each other's. -->
+	<key>AppGroupId</key>
+	<string>$(APP_GROUP_ID)</string>
+	<!-- Read by `Deeplink.url` so widget and Live Activity taps open this
+	     flavor's app rather than a hardcoded `vantera`. -->
+	<key>DeeplinkScheme</key>
+	<string>$(DEEPLINK_SCHEME)</string>
+	<!-- The same three weights the Flutter app bundles. Without these the
+	     widget renders the hero number in the system font, which is not
+	     tabular — the digits jitter as the number counts down. -->
+	<key>UIAppFonts</key>
+	<array>
+		<string>JetBrainsMono-Medium.ttf</string>
+		<string>JetBrainsMono-SemiBold.ttf</string>
+		<string>Inter-Regular.ttf</string>
+	</array>
+	<key>NSExtension</key>
+	<dict>
+		<key>NSExtensionPointIdentifier</key>
+		<string>com.apple.widgetkit-extension</string>
+	</dict>
+</dict>
+</plist>
