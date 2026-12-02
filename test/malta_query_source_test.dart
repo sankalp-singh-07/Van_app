@@ -86,7 +86,7 @@ Set<String> nwrClauses(String source) => RegExp(r'nwr\[([^\]]+)\]')
 void main() {
   test('malta-only: refuses any other slug', () {
     expect(_q, contains('malta'));
-    expect(_q, contains(r"refusing slug"));
+    expect(_q, contains(r'refusing slug'));
     expect(_q, contains(r'$Slug -ne "malta"'));
   });
 

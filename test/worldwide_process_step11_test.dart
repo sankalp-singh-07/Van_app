@@ -128,7 +128,7 @@ void main() {
     // Data-anchored tile must contain its anchor point.
     expect(ps1, contains('does not contain its anchor point'));
     // Licence/attribution checks retained.
-    expect(ps1, contains("licence"));
+    expect(ps1, contains('licence'));
     expect(ps1, contains('OpenStreetMap'));
   });
 

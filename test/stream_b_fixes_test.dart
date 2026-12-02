@@ -52,16 +52,21 @@ void main() {
       expect(Routes.previous(Routes.crew), Routes.systems);
     });
 
-    test('next hands summary to reveal', () {
-      expect(Routes.next(Routes.summary), Routes.reveal);
+    test('next hands summary to the intro-map loader', () {
+      expect(Routes.next(Routes.summary), Routes.introMap);
       expect(Routes.next(Routes.rig), Routes.systems);
     });
 
     test('isForwardStep allows back-edits and one step ahead', () {
-      // Stored summary: back to rig/systems/crew/summary, forward to reveal.
+      // Stored summary: back to rig/systems/crew/summary, forward one step is
+      // the intro-map loader that builds the first real path.
       expect(Routes.isForwardStep(Routes.summary, Routes.rig), isTrue);
       expect(Routes.isForwardStep(Routes.summary, Routes.summary), isTrue);
-      expect(Routes.isForwardStep(Routes.summary, Routes.reveal), isTrue);
+      expect(Routes.isForwardStep(Routes.summary, Routes.introMap), isTrue);
+      expect(Routes.isForwardStep(Routes.summary, Routes.reveal), isFalse);
+      // Stored loader: forward to the number, back to the review.
+      expect(Routes.isForwardStep(Routes.introMap, Routes.reveal), isTrue);
+      expect(Routes.isForwardStep(Routes.introMap, Routes.summary), isTrue);
       // Stored summary: jumping to tune/paywall bounces.
       expect(Routes.isForwardStep(Routes.summary, Routes.tune), isFalse);
       expect(Routes.isForwardStep(Routes.summary, Routes.paywall), isFalse);

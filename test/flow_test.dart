@@ -78,20 +78,20 @@ void main() {
     expect(find.textContaining('sunlight'), findsOneWidget);
 
     await tap('Not now');
-    // Re-entering the reveal builds a fresh State, but the guess is
-    // session-scoped rather than screen-scoped, so it survives the round trip.
-    await tester.tap(find.text('YOU SAID A WEEK'));
-    await tester.pumpAndSettle();
-    expect(find.text('3d 18h'), findsOneWidget);
-
-    await tap('What would give me longer?');
+    // Declining the prompt moves on to the what-if, with the number and its
+    // binding limit carrying across unchanged.
     expect(find.text('What would give you longer?'), findsOneWidget);
+    expect(find.text('3d 18h'), findsOneWidget);
 
     await tap('How we got this');
     expect(find.text('The arithmetic'), findsOneWidget);
 
     await tap('Start my free trial');
-    await tester.scrollUntilVisible(find.text('Start 7 days free'), 200);
+    await tester.scrollUntilVisible(
+      find.text('Start 7 days free'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
     await tester.pumpAndSettle();
 
     await tap('Start 7 days free');

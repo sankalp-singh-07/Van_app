@@ -85,7 +85,9 @@ void main() {
           // rig-less first run off the later steps — lets this pump through.
           resumedProfileProvider.overrideWithValue((
             van: const VanState(rigIdx: 0),
-            step: Routes.summary,
+            // A finished profile: the guard needs the rig, and a non-null
+            // draft step would bounce the post-summary funnel back here.
+            step: null,
           )),
         ],
       );
@@ -163,6 +165,9 @@ void main() {
       await pickAWeek(tester);
       await tester.tap(find.text('Show me the number'));
       await tester.pumpAndSettle();
+      // Reduce motion freezes the loader's progress bar, so pumpAndSettle
+      // has no scheduled frames to advance; step past its minimum build.
+      await tester.pump(const Duration(milliseconds: 1500));
 
       final total = container.read(autonomyProvider).totalHours;
       final gap = guessGap(aWeek, total, f)!;

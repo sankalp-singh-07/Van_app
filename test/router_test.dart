@@ -118,7 +118,11 @@ void main() {
       find.text('That’s your van’s number, not a rule of thumb.'),
       findsOneWidget,
     );
-    await tester.scrollUntilVisible(find.text('Start 7 days free'), 200);
+    await tester.scrollUntilVisible(
+      find.text('Start 7 days free'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
     await tester.pumpAndSettle();
     expect(find.text('Start 7 days free'), findsOneWidget);
   });
