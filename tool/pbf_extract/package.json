@@ -1,0 +1,10 @@
+{
+  "name": "pbf-extract",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OSM PBF extract to Overpass-shaped elements JSON for ingest_services.dart",
+  "type": "commonjs",
+  "dependencies": {
+    "osm-read": "0.7.0"
+  }
+}
