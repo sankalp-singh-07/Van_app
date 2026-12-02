@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>$(BUNDLE_DISPLAY_NAME)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<!-- Single-target watch app. -->
+	<key>WKApplication</key>
+	<true/>
+	<!-- Which iOS app this watch app belongs to — per flavor, or the dev
+	     watch app pairs itself with the prod phone app. -->
+	<key>WKCompanionAppBundleIdentifier</key>
+	<string>$(COMPANION_BUNDLE_ID)</string>
+	<!-- The container `WatchStore` shares with the complication extension.
+	     On-watch only; the snapshot itself arrives over WCSession. -->
+	<key>AppGroupId</key>
+	<string>$(APP_GROUP_ID)</string>
+</dict>
+</plist>
