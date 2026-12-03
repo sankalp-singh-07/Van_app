@@ -250,7 +250,7 @@ jobs:
           # multi-line `for ... do ... done` is split across three shells and
           # `done` fails with a syntax error. Keep the loop on one line.
           script: |
-            for target in reveal_jank scroll_jank arc; do flutter drive --driver=test_driver/integration_test.dart --target=integration_test/${target}_test.dart --profile --flavor dev || exit $?; done
+            for target in reveal_jank scroll_jank arc; do flutter drive --driver=test_driver/integration_test.dart --target=integration_test/${target}_test.dart --profile --flavor dev --no-dds || exit $?; done
             # P26 · cold start is measured by the SDK, not by a test: a test
             # cannot observe its own process starting. `--trace-startup` writes
             # build/start_up_info.json on the way up.
