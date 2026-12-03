@@ -23,7 +23,7 @@ other place gets fixed.
 | --- | --- | --- | --- |
 | `VANTERA_API_URL` | `lib/sync/api_client.dart` | empty (fake backend) | worker URL per env |
 | `VANTERA_TILE_URL` | `lib/features/map/map_style.dart` | empty (ranked list) | versioned OpenFreeMap template below (§4) |
-| `VANTERA_BUNDLE_URL` | `lib/features/map/bundle_source.dart` | empty (no point source) | staging: `https://vantera-api-staging.faides-sidd.workers.dev/bundles/v1` (Worker-served private R2; prod URL is PROD-GATED) |
+| `VANTERA_BUNDLE_URL` | `lib/features/map/bundle_source.dart` | empty (no point source) | staging: `https://vantera-api-staging.faides-sankalp.workers.dev/bundles/v1` (Worker-served private R2; prod URL is PROD-GATED) |
 | `REVENUECAT_IOS_KEY` | `lib/app/account_providers.dart` | empty (fake store) | `appl_…` per env (sandbox vs live) |
 | `REVENUECAT_ANDROID_KEY` | same | empty | `goog_…` per env |
 | `VANTERA_SENTRY_DSN` | `lib/diagnostics/sentry_sink.dart` | empty (never posts) | Sentry project DSN (§5); empty until the project exists |

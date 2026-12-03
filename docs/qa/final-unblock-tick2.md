@@ -5,14 +5,14 @@ Date: 2026-09-19. Coordinator-owned. No new worldwide ingestion.
 ## B1 Worker bbox guard — DEPLOYED
 - Deployment ID: `3b88ae75-756f-4928-8b51-b5a13b93ecdf`
 - Previous: `75ce6393-94c9-46e3-8178-c9fbe925daaa`
-- URL: `https://vantera-api.faides-sidd.workers.dev`
+- URL: `https://vantera-api.faides-sankalp.workers.dev`
 - Files: `workers/src/service.ts`, `workers/test/contract.test.ts` only (6 out-of-scope workers files stashed, 2 untracked tests set aside, tree restored post-deploy).
 - Tests: `tsc --noEmit` PASS, contract 23/23 PASS, full release-tree 54 PASS.
 - Bindings: D1 `vantera`, R2 `vantera-bundles`, `ENVIRONMENT=production`, `/health` ok.
 - Smoke (prod, GET-only, no D1 writes): small bbox 200 / 3x3deg 200 / >3deg 400 `bbox too large` / missing param 400 `bbox required` / mid-ocean empty 200 `[]` / ODbL+OSM attribution preserved / no 5xx.
 
 ## B2 In-app bundle E2E — PROVEN AT RUNTIME (4/5 green, 5th = prod data defect, not client)
-- Device: Medium_Phone_API_36.0 (emulator-5554). Base: `https://vantera-api.faides-sidd.workers.dev/bundles/v1` asserted on-device.
+- Device: Medium_Phone_API_36.0 (emulator-5554). Base: `https://vantera-api.faides-sankalp.workers.dev/bundles/v1` asserted on-device.
 - Real `HttpServiceBundleSource.loadInto` on-device, manifest 200 63,427 bytes.
 - georgia.ndjson 200 727,997b 3583 written / rwanda 200 194,278b 927 / us-oregon 200 442,738b 2037 / seychelles 200 876b 3 — all ODbL, in-geography samples ok.
 - us-georgia: `resolveBundleName` returns null for true US box → visible `StateError: no published bundle covers...` (correct fail). Direct `us-georgia.ndjson` 200 219,883b 1001 correct US coords. Root cause: prod `manifest.json` us-georgia row duplicates Caucasus bbox `[41.05,39.88,43.58,46.73]`. Fix = republish index row only, no client change, no ingestion.

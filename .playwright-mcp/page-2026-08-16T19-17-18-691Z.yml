@@ -71,16 +71,16 @@
       - paragraph [ref=f1e56]: Pre-release
       - paragraph [ref=f1e57]:
         - text: VANTERA is in build, not yet on the App Store or Google Play. If you want a TestFlight or Play beta invite, mail
-        - link "sidd.develops@gmail.com" [ref=f1e58] [cursor=pointer]:
-          - /url: mailto:sidd.develops@gmail.com?subject=VANTERA%20beta
+        - link "sankalp.singh.somvanshi@gmail.com" [ref=f1e58] [cursor=pointer]:
+          - /url: mailto:sankalp.singh.somvanshi@gmail.com?subject=VANTERA%20beta
         - text: and say which platform.
     - heading "The developer" [level=2] [ref=f1e59]
     - paragraph [ref=f1e60]:
       - text: VANTERA is built by
-      - strong [ref=f1e61]: Siddhant Singh
+      - strong [ref=f1e61]: Sankalp Singh
       - text: ", an independent developer. There is no company behind it, no ad network in it, and nobody to sell your data to. Questions, bugs, feature arguments and licence complaints all go to the same place:"
-      - link "sidd.develops@gmail.com" [ref=f1e62] [cursor=pointer]:
-        - /url: mailto:sidd.develops@gmail.com
+      - link "sankalp.singh.somvanshi@gmail.com" [ref=f1e62] [cursor=pointer]:
+        - /url: mailto:sankalp.singh.somvanshi@gmail.com
       - text: .
   - contentinfo [ref=f1e63]:
     - navigation [ref=f1e64]:
@@ -94,4 +94,4 @@
         - /url: delete-account.html
       - link "Licences" [ref=f1e69] [cursor=pointer]:
         - /url: licenses.html
-    - paragraph [ref=f1e70]: © 2026 Siddhant Singh. Map data © OpenStreetMap contributors, ODbL. Weather by Open-Meteo, CC BY 4.0.
+    - paragraph [ref=f1e70]: © 2026 Sankalp Singh. Map data © OpenStreetMap contributors, ODbL. Weather by Open-Meteo, CC BY 4.0.

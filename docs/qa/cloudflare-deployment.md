@@ -87,7 +87,7 @@ GET /bundles/v1/manifest.json   # versioned index, additive
 `VANTERA_BUNDLE_URL` is the Worker prefix, per environment:
 
 ```
-staging: https://vantera-api-staging.faides-sidd.workers.dev/bundles/v1
+staging: https://vantera-api-staging.faides-sankalp.workers.dev/bundles/v1
 prod:    https://vantera-api.<account>.workers.dev/bundles/v1   # PROD-GATED, not deployed
 ```
 

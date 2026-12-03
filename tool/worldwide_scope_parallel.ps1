@@ -32,8 +32,8 @@
 .EXAMPLE
   powershell -ExecutionPolicy Bypass -File tool/worldwide_scope_parallel.ps1 `
     -StagingDb vantera-staging `
-    -StagingWorker https://vantera-api-staging.faides-sidd.workers.dev `
-    -BundleBase https://vantera-api-staging.faides-sidd.workers.dev/bundles/v1
+    -StagingWorker https://vantera-api-staging.faides-sankalp.workers.dev `
+    -BundleBase https://vantera-api-staging.faides-sankalp.workers.dev/bundles/v1
 #>
 param(
   [string[]]$Queue = @("saint-helena-ascension-and-tristan-da-cunha","togo","tunisia","uganda","zambia","zimbabwe","reunion","mayotte"),

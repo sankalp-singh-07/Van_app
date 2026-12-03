@@ -42,8 +42,8 @@
   powershell -ExecutionPolicy Bypass -File tool/worldwide_bulk_parallel.ps1 `
     -Batch S3,S7,S4 -MaxParallel 3 `
     -StagingDb vantera-staging `
-    -StagingWorker https://vantera-api-staging.faides-sidd.workers.dev `
-    -BundleBase https://vantera-api-staging.faides-sidd.workers.dev/bundles/v1
+    -StagingWorker https://vantera-api-staging.faides-sankalp.workers.dev `
+    -BundleBase https://vantera-api-staging.faides-sankalp.workers.dev/bundles/v1
 #>
 param(
   [string[]]$Batch = @("S3", "S7", "S4", "S5", "S8", "S6", "S2", "S1"),

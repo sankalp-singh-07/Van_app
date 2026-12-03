@@ -6,7 +6,7 @@ proven end to end.
 
 ## State (2026-09-05: real OSM data, no longer fixtures only)
 
-- Staging Worker: `https://vantera-api-staging.faides-sidd.workers.dev`
+- Staging Worker: `https://vantera-api-staging.faides-sankalp.workers.dev`
 - Route: `GET /v1/service/points?south=&west=&north=&east=` (identified:
   Bearer session **or** `x-anonymous-id: <uuid>` header — the route lives in
   `ROUTES`, so a bare curl 401s by design)
@@ -46,21 +46,21 @@ Europe (expect `osm:node/250001`, `osm:node/250002`):
 
 ```sh
 curl -s -H "x-anonymous-id: $ANON" \
- "https://vantera-api-staging.faides-sidd.workers.dev/v1/service/points?south=47.5&west=1.0&north=49.5&east=3.5"
+ "https://vantera-api-staging.faides-sankalp.workers.dev/v1/service/points?south=47.5&west=1.0&north=49.5&east=3.5"
 ```
 
 North America (expect `osm:node/250004` only — SF is outside this box):
 
 ```sh
 curl -s -H "x-anonymous-id: $ANON" \
- "https://vantera-api-staging.faides-sidd.workers.dev/v1/service/points?south=39.5&west=-75.5&north=41.5&east=-73.0"
+ "https://vantera-api-staging.faides-sankalp.workers.dev/v1/service/points?south=39.5&west=-75.5&north=41.5&east=-73.0"
 ```
 
 Asia (expect `osm:node/250006`):
 
 ```sh
 curl -s -H "x-anonymous-id: $ANON" \
- "https://vantera-api-staging.faides-sidd.workers.dev/v1/service/points?south=34.5&west=138.5&north=36.5&east=140.5"
+ "https://vantera-api-staging.faides-sankalp.workers.dev/v1/service/points?south=34.5&west=138.5&north=36.5&east=140.5"
 ```
 
 Each response must carry `"licence":"ODbL"` and the OSM attribution.

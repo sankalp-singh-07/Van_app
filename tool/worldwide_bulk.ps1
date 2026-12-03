@@ -33,8 +33,8 @@
     -SourceUrl https://download.geofabrik.de/central-america-latest.osm.pbf `
     -Units belize,guatemala,el-salvador,honduras,nicaragua,costa-rica,panama,bahamas,cuba,jamaica,haiti-and-domrep `
     -StagingDb vantera-staging `
-    -StagingWorker https://vantera-api-staging.faides-sidd.workers.dev `
-    -BundleBase https://vantera-api-staging.faides-sidd.workers.dev/bundles/v1
+    -StagingWorker https://vantera-api-staging.faides-sankalp.workers.dev `
+    -BundleBase https://vantera-api-staging.faides-sankalp.workers.dev/bundles/v1
 #>
 param(
   [Parameter(Mandatory = $true)][string]$SourceName,

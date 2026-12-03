@@ -1,12 +1,12 @@
 # Every PR needs a review from the owner. Replace with a team handle once
 # there is more than one engineer on the repo.
-* @Siddhant654321
+* @sankalp-singh-07
 
 # The autonomy arithmetic is the product. Changes here need extra care —
 # if this drifts, the one number the app exists to show is wrong.
-/packages/vantera_domain/ @Siddhant654321
+/packages/vantera_domain/ @sankalp-singh-07
 
 # Release identity, signing and CI.
-/.github/ @Siddhant654321
-/android/app/build.gradle.kts @Siddhant654321
-/ios/Runner.xcodeproj/ @Siddhant654321
+/.github/ @sankalp-singh-07
+/android/app/build.gradle.kts @sankalp-singh-07
+/ios/Runner.xcodeproj/ @sankalp-singh-07

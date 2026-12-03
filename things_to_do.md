@@ -69,7 +69,7 @@ upload, so decide it consciously rather than by deleting a check.
 - [ ] **Decide.** `com.vantera.app` reads as the `vantera` subdomain of the
       `com` TLD, which nobody can own. The conventional shape is
       `<tld>.<domain>.<product>` — e.g. `app.vantera.mobile` if you own
-      `vantera.app`, or `io.adityasingh.vantera` on a domain you already hold.
+      `vantera.app`, or `io.sankalp.vantera` on a domain you already hold.
       Apple and Google do not verify domain ownership, so `com.vantera.app`
       will be accepted by both stores; the cost of keeping it is aesthetic and
       permanent, not functional.

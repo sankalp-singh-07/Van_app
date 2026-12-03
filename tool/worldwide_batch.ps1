@@ -33,8 +33,8 @@
 .EXAMPLE
   powershell -ExecutionPolicy Bypass -File tool/worldwide_batch.ps1 `
     -StagingDb vantera-staging `
-    -StagingWorker https://vantera-api-staging.faides-sidd.workers.dev `
-    -BundleBase https://vantera-api-staging.faides-sidd.workers.dev/bundles/v1
+    -StagingWorker https://vantera-api-staging.faides-sankalp.workers.dev `
+    -BundleBase https://vantera-api-staging.faides-sankalp.workers.dev/bundles/v1
 #>
 param(
   [int]$BatchSize = 20,

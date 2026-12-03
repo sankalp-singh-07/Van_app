@@ -9,7 +9,7 @@
 //
 // Run on the emulator (Medium_Phone_API_36.0):
 //   flutter test -d emulator-5554 integration_test/bundle_live_e2e_test.dart \
-//     --dart-define=VANTERA_BUNDLE_URL=https://vantera-api.faides-sidd.workers.dev/bundles/v1
+//     --dart-define=VANTERA_BUNDLE_URL=https://vantera-api.faides-sankalp.workers.dev/bundles/v1
 //
 // The fetch wrappers below use real sockets (same timeouts as _getLines /
 // _getIndex) and only add logging + byte counting; every URL, name and parse
@@ -30,7 +30,7 @@ import 'package:vantera/repo/service_bundle_repo.dart';
 import 'package:vantera/repo/service_repo.dart';
 import 'package:vantera_domain/vantera_domain.dart';
 
-const _prodBase = 'https://vantera-api.faides-sidd.workers.dev/bundles/v1';
+const _prodBase = 'https://vantera-api.faides-sankalp.workers.dev/bundles/v1';
 
 String get _base {
   const defined = String.fromEnvironment('VANTERA_BUNDLE_URL');

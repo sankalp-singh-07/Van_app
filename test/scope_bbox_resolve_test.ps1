@@ -32,7 +32,7 @@ function New-FixtureManifest() {
   {"macro": 7, "units": [
     {"slug": "georgia", "bbox": "41.05117,39.88093,43.5899,46.73959",
      "bboxSource": "official Geofabrik georgia.poly (https://download.geofabrik.de/europe/georgia.poly), south/west/north/east = min/max of 549 polygon vertices",
-     "bundleUrls": ["https://vantera-api-staging.faides-sidd.workers.dev/bundles/v1/georgia.ndjson"]}
+     "bundleUrls": ["https://vantera-api-staging.faides-sankalp.workers.dev/bundles/v1/georgia.ndjson"]}
   ]},
   {"macro": 3, "units": [
     {"slug": "us-STATES-SEQUENTIAL", "completedSubunits": {}}
@@ -61,13 +61,13 @@ foreach ($coord in @('tool/worldwide_scope_us_parallel.ps1', 'tool/worldwide_sco
   # 3. claimed bundle key names the claimant.
   $mf2 = New-FixtureManifest
   if ($scopeSlug -eq 'africa-REMAINING-SEQUENTIAL') { $mf2.macros[1].units[0].slug = 'africa-REMAINING-SEQUENTIAL' }
-  $c1 = Test-SubunitBundleKeyFree -Slug 'georgia' -BundleBase 'https://vantera-api-staging.faides-sidd.workers.dev/bundles/v1' -manifest $mf2 -ScopeSlug $scopeSlug
+  $c1 = Test-SubunitBundleKeyFree -Slug 'georgia' -BundleBase 'https://vantera-api-staging.faides-sankalp.workers.dev/bundles/v1' -manifest $mf2 -ScopeSlug $scopeSlug
   Assert "$coord key conflict named" ($c1 -eq 'georgia') "got '$c1'"
   # 4. free key passes; own same-slug resume passes.
-  $c2 = Test-SubunitBundleKeyFree -Slug 'nevada' -BundleBase 'https://vantera-api-staging.faides-sidd.workers.dev/bundles/v1' -manifest $mf2 -ScopeSlug $scopeSlug
+  $c2 = Test-SubunitBundleKeyFree -Slug 'nevada' -BundleBase 'https://vantera-api-staging.faides-sankalp.workers.dev/bundles/v1' -manifest $mf2 -ScopeSlug $scopeSlug
   Assert "$coord free key passes" ($null -eq $c2) "got '$c2'"
-  $mf2.macros[1].units[0].completedSubunits | Add-Member -NotePropertyName 'nevada' -NotePropertyValue ([PSCustomObject]@{ bundleUrls = @('https://vantera-api-staging.faides-sidd.workers.dev/bundles/v1/nevada.ndjson') }) -Force
-  $c3 = Test-SubunitBundleKeyFree -Slug 'nevada' -BundleBase 'https://vantera-api-staging.faides-sidd.workers.dev/bundles/v1' -manifest $mf2 -ScopeSlug $scopeSlug
+  $mf2.macros[1].units[0].completedSubunits | Add-Member -NotePropertyName 'nevada' -NotePropertyValue ([PSCustomObject]@{ bundleUrls = @('https://vantera-api-staging.faides-sankalp.workers.dev/bundles/v1/nevada.ndjson') }) -Force
+  $c3 = Test-SubunitBundleKeyFree -Slug 'nevada' -BundleBase 'https://vantera-api-staging.faides-sankalp.workers.dev/bundles/v1' -manifest $mf2 -ScopeSlug $scopeSlug
   Assert "$coord own-resume passes" ($null -eq $c3) "got '$c3'"
 }
 if ($failures -gt 0) { Write-Error "$failures focused test(s) failed"; exit 1 }
