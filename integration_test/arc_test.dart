@@ -8,6 +8,7 @@ import 'package:integration_test/integration_test.dart';
 import 'package:vantera/app/data_providers.dart';
 import 'package:vantera/app/router.dart';
 import 'package:vantera/data/app_db.dart';
+import 'package:vantera/l10n/app_localizations.dart';
 
 import '../tool/budgets.dart';
 
@@ -32,6 +33,8 @@ void main() {
         overrides: [maybeAppDbProvider.overrideWithValue(db)],
         child: MaterialApp.router(
           debugShowCheckedModeBanner: false,
+          localizationsDelegates: L.localizationsDelegates,
+          supportedLocales: L.supportedLocales,
           routerConfig: createRouter(initialLocation: at ?? Routes.cold),
           theme: ThemeData(brightness: Brightness.dark),
         ),

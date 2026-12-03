@@ -7,6 +7,7 @@ import 'package:vantera/app/data_providers.dart';
 import 'package:vantera/app/router.dart';
 import 'package:vantera/data/app_db.dart';
 import 'package:vantera/data/tables.dart';
+import 'package:vantera/l10n/app_localizations.dart';
 import 'package:vantera/repo/log_repo.dart';
 
 /// P26 · "jank-free scroll on the home and log screens", measured on hardware.
@@ -61,6 +62,8 @@ void main() {
         overrides: [maybeAppDbProvider.overrideWithValue(db)],
         child: MaterialApp.router(
           debugShowCheckedModeBanner: false,
+          localizationsDelegates: L.localizationsDelegates,
+          supportedLocales: L.supportedLocales,
           routerConfig: createRouter(initialLocation: route),
           theme: ThemeData(brightness: Brightness.dark),
         ),

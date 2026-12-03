@@ -7,6 +7,7 @@ import 'package:vantera/app/data_providers.dart';
 import 'package:vantera/app/router.dart';
 import 'package:vantera/data/app_db.dart';
 import 'package:vantera/features/reveal/presentation/reveal_timing.dart';
+import 'package:vantera/l10n/app_localizations.dart';
 
 /// P8 · "Frame timing captured on a low-end Android device: zero dropped frames
 /// during the sequence, verified in CI with `flutter drive --profile` and a
@@ -39,6 +40,8 @@ void main() {
         overrides: [maybeAppDbProvider.overrideWithValue(db)],
         child: MaterialApp.router(
           debugShowCheckedModeBanner: false,
+          localizationsDelegates: L.localizationsDelegates,
+          supportedLocales: L.supportedLocales,
           routerConfig: createRouter(initialLocation: Routes.reveal),
           theme: ThemeData(brightness: Brightness.dark),
         ),
