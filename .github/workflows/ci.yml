@@ -230,8 +230,10 @@ jobs:
           cache: true
       - run: flutter pub get
 
-      # KVM, or the emulator falls back to software rendering and every frame
-      # misses the budget for reasons that have nothing to do with our code.
+      # KVM keeps CPU emulation at native speed. Rendering still goes through
+      # SwiftShader on the host CPU, so the perf AVD below is a low-end
+      # 480x800 device: at 1080p the software rasterizer alone costs ~50 ms
+      # per frame, which is an emulator fact, not an app fact.
       - name: Enable KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"'             | sudo tee /etc/udev/rules.d/99-kvm4all.rules
@@ -243,7 +245,7 @@ jobs:
         with:
           api-level: 26
           arch: x86_64
-          profile: pixel_2
+          profile: Nexus S
           force-avd-creation: false
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           disable-animations: false
