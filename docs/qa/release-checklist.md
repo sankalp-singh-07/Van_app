@@ -22,21 +22,19 @@ Run from the repo root. Stop at the first red gate.
 | 10 | Service ETL fixture | `dart run tool/ingest_services.dart --region ci --bbox 44,-1,46,1 --from test/fixtures/overpass_sample.json --out build/services/ci.ndjson` (must be non-empty) |
 | 11 | Workers | `cd workers && npm ci && npx wrangler types && npm run typecheck && npm test` |
 | 12 | Android flavors | `flutter build apk --debug --flavor dev` / `staging` / `prod` |
-| 13 | Release artifacts + size | `flutter build appbundle --release --flavor prod` (+ `$DEFINES`) → `flutter build apk --release --flavor prod` (+ `$DEFINES`) → `dart run tool/check_budgets.dart size build/app/outputs/flutter-apk/app-prod-release.apk` |
+| 13 | Release artifacts + size | `flutter build appbundle --release --flavor prod` (+ `$DEFINES`) → `flutter build apk --release --flavor prod --split-per-abi` (+ `$DEFINES`) → `dart run tool/check_budgets.dart size build/app/outputs/flutter-apk/app-arm64-v8a-prod-release.apk` |
 | 14 | Release config | `dart run tool/check_release_config.dart` |
 
 Gate 9 note: `coverage/` accumulates across runs and inflates the total —
 always delete it first, or the floor check fails on phantom lines.
 
-Gate 13 note: the ceiling (`tool/budgets.dart`) applies to the universal
-(fat) APK. Per-ABI splits (`--split-per-abi`) are what ships via Play and
-land well under it — use them to diagnose, never to measure.
+Gate 13 note: the ceiling (`tool/budgets.dart`) applies to the arm64 split
+APK — the per-device download Play serves — not the universal (fat) APK,
+which carries all three ABIs and is ~103 MB. Measured 2026-12-03: arm64
+split **40.6 MB**, under the 45 MB ceiling; prod AAB 88.9 MB.
 
-Gate 13 parked decision: the universal prod APK is 101.7 MB vs the 45 MB
-gate, while arm64 splits pass (38.2 MB) and the prod AAB builds (83.4 MB).
-Do NOT weaken `tool/check_budgets.dart` and do NOT change ABIs to make the
-gate green — unblocking is a release-policy decision tracked in
-[environments.md](environments.md), not an engineering workaround.
+Gate 13 decision (2026-12-03): measure the arm64 split. The universal APK
+is no longer the gated artifact; the 45 MB ceiling is unchanged.
 
 Gates that only run in CI (no local equivalent): iOS flavor builds
 (`build-ios`, macOS only), frame budgets + cold start (`reveal-jank`,

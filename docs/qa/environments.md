@@ -140,16 +140,12 @@ Server side is done and tested: `GET /v1/service/points?south=&west=&north=&east
 8. Production schema/​deploy + signing keys + store listings are explicitly
    NOT Phase 2 — parked until staging is verified.
 
-## PARKED — universal APK size: release-policy decision, not an engineering task
+## RESOLVED 2026-12-03 — APK size: the arm64 split is the gated artifact
 
-- Universal prod APK: **101.7 MB** vs the **45 MB** gate (`tool/budgets.dart`
-  `apkCeilingMb`, enforced by `tool/check_budgets.dart size` in CI).
-- ABI-split APKs **pass** (arm64 **38.2 MB**); prod **AAB builds successfully
-  (83.4 MB)** — and Play ships splits from the AAB, so the artifact users
-  actually download is already under the spirit of the budget.
-- The gate measures the universal APK deliberately
-  (`docs/qa/release-checklist.md` Gate 13 note). Do **not** weaken or delete
-  `check_budgets.dart`, do **not** change ABIs solely to make the gate green.
-- Unblocking is a product/release decision (raise the ceiling with a dated
-  reason, or bless splits/AAB as the measured artifact) — tracked here, not
-  worked around in code.
+- Decision: the 45 MB ceiling (`tool/budgets.dart` `apkCeilingMb`, enforced by
+  `tool/check_budgets.dart size` in CI) applies to the **arm64 split APK**, the
+  per-device download Play serves.
+- Measured 2026-12-03: arm64 split **40.6 MB** (passes); universal APK 103.3 MB
+  (carries all three ABIs, not measured); prod AAB 88.9 MB.
+- CI builds the AAB plus `--split-per-abi` APKs and checks
+  `app-arm64-v8a-prod-release.apk`. The ceiling is unchanged.

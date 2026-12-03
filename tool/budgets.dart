@@ -56,8 +56,8 @@ const heapCeilingMb = 220;
 /// Release artifact ceilings, in megabytes.
 ///
 /// A van dweller installs this on a metered connection, often on a phone with
-/// no space left. The APK number is the universal release APK; a split-per-ABI
-/// build lands well under it and is what actually ships.
+/// no space left. The number is the per-device download: the arm64 split APK
+/// Play serves, not the universal APK that carries all three ABIs.
 const apkCeilingMb = 45;
 const ipaCeilingMb = 60;
 

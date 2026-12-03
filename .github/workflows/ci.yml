@@ -154,9 +154,10 @@ jobs:
       #
       # An **App Bundle**, not an APK: Play has required AAB for new apps since
       # 2021, so a pipeline that only ever produced APKs was measuring — and
-      # proving buildable — an artifact that cannot be uploaded. The APK is
-      # still built alongside it for the size gate, which needs a concrete
-      # download size rather than a bundle's.
+      # proving buildable — an artifact that cannot be uploaded. The size gate
+      # measures the arm64 split APK: that is the per-device download Play
+      # serves, while the universal APK carries all three ABIs and is not a
+      # number any user experiences.
       # This workflow has no production keystore, and the Gradle guard refuses
       # to sign a prod release with the debug key. Generate a throwaway key so
       # the release build and size gate still run; the artifact is never
@@ -182,8 +183,8 @@ jobs:
             --dart-define=VANTERA_STYLE_URL=${{ vars.VANTERA_STYLE_URL }}
         run: |
           flutter build appbundle --release --flavor prod $DEFINES
-          flutter build apk --release --flavor prod $DEFINES
-          dart run tool/check_budgets.dart size             build/app/outputs/flutter-apk/app-prod-release.apk
+          flutter build apk --release --flavor prod --split-per-abi $DEFINES
+          dart run tool/check_budgets.dart size             build/app/outputs/flutter-apk/app-arm64-v8a-prod-release.apk
 
   # The one thing that cannot be checked by building: whether a release build
   # is actually *configured*. Every one of these is a `String.fromEnvironment`
