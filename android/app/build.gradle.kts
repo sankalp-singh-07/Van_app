@@ -41,7 +41,13 @@ android {
     // fails with "package identifier or launch activity not found".
     namespace = "com.vantera.app"
     // flutter_secure_storage requires 37; AGP only warns about being ahead.
-    compileSdk = 37
+    // API 37 is published as `android-37.0`, not `android-37`, so the minor
+    // level has to be explicit or AGP looks for a platform that cannot exist.
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 0
+        }
+    }
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
