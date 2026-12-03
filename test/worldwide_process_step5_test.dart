@@ -18,17 +18,20 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 
 String get _single => File('tool/worldwide_process.ps1').readAsStringSync();
-String get _extractJs =>
-    File('tool/pbf_extract/extract.js').readAsStringSync();
+String get _extractJs => File('tool/pbf_extract/extract.js').readAsStringSync();
 
 void main() {
   test('step 5 gates on the real extractor exit code', () {
     final call = _single.indexOf(
-        r'node tool/pbf_extract/extract.js --in $pbf --out $elements');
+      r'node tool/pbf_extract/extract.js --in $pbf --out $elements',
+    );
     expect(call, isNot(-1));
     final gate = _single.indexOf(r'if ($LASTEXITCODE -ne 0)', call);
-    expect(gate, isNot(-1),
-        reason: 'LASTEXITCODE gate must immediately follow the extract call');
+    expect(
+      gate,
+      isNot(-1),
+      reason: 'LASTEXITCODE gate must immediately follow the extract call',
+    );
     expect(
       _single.indexOf('extract produced no', gate),
       isNot(-1),
@@ -45,7 +48,10 @@ void main() {
     // The summary + memory lines are the per-unit audit trail (Norway keeps
     // them in extract.stderr.log). The fix is caller-side Continue, never
     // swallowing stderr here.
-    expect(_single, contains(r'node tool/pbf_extract/extract.js --in $pbf --out $elements'));
+    expect(
+      _single,
+      contains(r'node tool/pbf_extract/extract.js --in $pbf --out $elements'),
+    );
     expect(_single, isNot(contains('extract.js" 2>')));
     expect(_single, isNot(contains('extract.js 2>')));
     expect(_extractJs, contains('process.stderr.write'));

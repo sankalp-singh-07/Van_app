@@ -144,76 +144,76 @@ class _OnboardingScaffoldState extends ConsumerState<OnboardingScaffold> {
       onPopInvokedWithResult: (didPop, _) {
         if (!didPop) _back();
       },
-    child: Scaffold(
-      backgroundColor: C.bg,
-      body: SafeArea(
-        child: Center(
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 560),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                _Header(
-                  stepLabel: _eyebrow,
-                  spokenStep: _spokenStep(),
-                  progress: _progress,
-                  onBack: _back,
-                ),
-                Expanded(
-                  child: CustomScrollView(
-                    keyboardDismissBehavior:
-                        ScrollViewKeyboardDismissBehavior.onDrag,
-                    slivers: [
-                      SliverToBoxAdapter(
-                        child: Padding(
-                          padding: const EdgeInsets.fromLTRB(20, 4, 20, 14),
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Semantics(
-                                header: true,
-                                child: Text(
-                                  widget.title,
-                                  style: sans(
-                                    size: 24,
-                                    weight: FontWeight.w600,
-                                    spacing: -0.5,
-                                    height: 1.2,
+      child: Scaffold(
+        backgroundColor: C.bg,
+        body: SafeArea(
+          child: Center(
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 560),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  _Header(
+                    stepLabel: _eyebrow,
+                    spokenStep: _spokenStep(),
+                    progress: _progress,
+                    onBack: _back,
+                  ),
+                  Expanded(
+                    child: CustomScrollView(
+                      keyboardDismissBehavior:
+                          ScrollViewKeyboardDismissBehavior.onDrag,
+                      slivers: [
+                        SliverToBoxAdapter(
+                          child: Padding(
+                            padding: const EdgeInsets.fromLTRB(20, 4, 20, 14),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Semantics(
+                                  header: true,
+                                  child: Text(
+                                    widget.title,
+                                    style: sans(
+                                      size: 24,
+                                      weight: FontWeight.w600,
+                                      spacing: -0.5,
+                                      height: 1.2,
+                                    ),
                                   ),
                                 ),
-                              ),
-                              const SizedBox(height: 4),
-                              Text(
-                                widget.subtitle,
-                                style: sans(color: C.muted, height: 1.4),
-                              ),
-                            ],
+                                const SizedBox(height: 4),
+                                Text(
+                                  widget.subtitle,
+                                  style: sans(color: C.muted, height: 1.4),
+                                ),
+                              ],
+                            ),
                           ),
                         ),
-                      ),
-                      ...widget.slivers,
-                      // Keeps the last row clear of the pinned footer's shadow.
-                      const SliverToBoxAdapter(child: SizedBox(height: 12)),
-                    ],
+                        ...widget.slivers,
+                        // Keeps the last row clear of the pinned footer's shadow.
+                        const SliverToBoxAdapter(child: SizedBox(height: 12)),
+                      ],
+                    ),
                   ),
-                ),
-                Padding(
-                  padding: EdgeInsets.fromLTRB(
-                    20,
-                    0,
-                    20,
-                    12 + MediaQuery.viewInsetsOf(context).bottom,
+                  Padding(
+                    padding: EdgeInsets.fromLTRB(
+                      20,
+                      0,
+                      20,
+                      12 + MediaQuery.viewInsetsOf(context).bottom,
+                    ),
+                    child: widget.footer,
                   ),
-                  child: widget.footer,
-                ),
-              ],
+                ],
+              ),
             ),
           ),
         ),
       ),
-    ),
-  );
-}
+    );
+  }
 }
 
 class _Header extends StatelessWidget {

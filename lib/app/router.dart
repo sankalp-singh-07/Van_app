@@ -266,7 +266,10 @@ String? _lockedIntentRedirect(BuildContext context, GoRouterState state) {
 /// Never unconditional: plain `/home` otherwise keeps rendering the blurred
 /// `ProGate`, so a dismiss never loops. Diagnostics and account are ungated
 /// and untouched; locked intents stay unified in [_lockedIntentRedirect].
-String? _paywallInterstitialRedirect(BuildContext context, GoRouterState state) {
+String? _paywallInterstitialRedirect(
+  BuildContext context,
+  GoRouterState state,
+) {
   if (state.matchedLocation != Routes.home) return null;
   if (state.uri.path != Routes.home) return null;
   late ProfileDraft? resumed;
@@ -284,12 +287,7 @@ String? _paywallInterstitialRedirect(BuildContext context, GoRouterState state) 
     // STRATEGY 2 · [Routes.introMap] is deliberately absent: reaching the
     // loader is not value, staying for the number is. A kill mid-loader
     // resumes onto the loader itself (via funnelResume), never the paywall.
-    const aha = {
-      Routes.reveal,
-      Routes.tune,
-      Routes.explain,
-      Routes.location,
-    };
+    const aha = {Routes.reveal, Routes.tune, Routes.explain, Routes.location};
     final revealSeen =
         (liveStep != null && aha.contains(liveStep)) ||
         (resumed.step != null && aha.contains(resumed.step));
@@ -441,10 +439,7 @@ class _RouteNotFound extends ConsumerWidget {
   String _fallback(WidgetRef ref) {
     try {
       final resumed = ref.watch(resumedProfileProvider);
-      return Routes.resumeTarget(
-        resumed?.step,
-        hasProfile: resumed != null,
-      );
+      return Routes.resumeTarget(resumed?.step, hasProfile: resumed != null);
     } catch (_) {
       return Routes.home;
     }
@@ -455,10 +450,7 @@ class _RouteNotFound extends ConsumerWidget {
     final l = L.of(context);
     // Operational log: unknown link asked for, with the raw location bucketed
     // out — the exact id is PII-adjacent, the fact of a miss is not.
-    Analytics.instance.track(
-      Event.degraded,
-      params: {'kind': 'routeNotFound'},
-    );
+    Analytics.instance.track(Event.degraded, params: {'kind': 'routeNotFound'});
     final fallback = _fallback(ref);
     return Scaffold(
       backgroundColor: C.bg,

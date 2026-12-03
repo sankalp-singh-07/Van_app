@@ -186,11 +186,11 @@ class _MapTabState extends ConsumerState<MapTab> with ServiceWarmth {
                         // avoid.
                         if (first) setState(() {});
                       },
-                      onClearFilters:
-                          ref.read(mapFilterProvider.notifier).clear,
+                      onClearFilters: ref
+                          .read(mapFilterProvider.notifier)
+                          .clear,
                       onRetry: retryNearby,
-                      onAddLocation: () =>
-                          context.push(Routes.location),
+                      onAddLocation: () => context.push(Routes.location),
                       // Pull-to-refresh: forced sync, then re-read so the list
                       // picks up the new rows. Same two halves as `retryNearbyFor`.
                       onRefresh: () async {
@@ -213,8 +213,8 @@ class _MapTabState extends ConsumerState<MapTab> with ServiceWarmth {
                         routed: selectedRanked.isRouted,
                         formats: formats,
                         onDismiss: () => setState(() => _selectedId = null),
-                        onOpen: () => context.push(
-                            Routes.serviceDetailFor(selected.id)),
+                        onOpen: () =>
+                            context.push(Routes.serviceDetailFor(selected.id)),
                       ),
                   ],
                 );
@@ -230,8 +230,7 @@ class _MapTabState extends ConsumerState<MapTab> with ServiceWarmth {
                           centre: at,
                           fallbackCentre: fallbackCentre,
                           fills: fills,
-                          onSelected: (id) =>
-                              setState(() => _selectedId = id),
+                          onSelected: (id) => setState(() => _selectedId = id),
                           onCameraIdle: (box) {
                             final first = _visible == null;
                             _visible = box;
@@ -244,14 +243,13 @@ class _MapTabState extends ConsumerState<MapTab> with ServiceWarmth {
                         if (selected != null && selectedRanked != null)
                           _SelectedCard(
                             point: selected,
-                            detourMinutes:
-                                selectedRanked.detourMinutes(),
+                            detourMinutes: selectedRanked.detourMinutes(),
                             routed: selectedRanked.isRouted,
                             formats: formats,
-                            onDismiss: () =>
-                                setState(() => _selectedId = null),
+                            onDismiss: () => setState(() => _selectedId = null),
                             onOpen: () => context.push(
-                                Routes.serviceDetailFor(selected.id)),
+                              Routes.serviceDetailFor(selected.id),
+                            ),
                           ),
                       ],
                     ),
@@ -267,11 +265,11 @@ class _MapTabState extends ConsumerState<MapTab> with ServiceWarmth {
                       hasPosition: at != null,
                       nearbyCount: nearbyCount,
                       filtered: filtered,
-                      onClearFilters:
-                          ref.read(mapFilterProvider.notifier).clear,
+                      onClearFilters: ref
+                          .read(mapFilterProvider.notifier)
+                          .clear,
                       onRetry: retryNearby,
-                      onAddLocation: () =>
-                          context.push(Routes.location),
+                      onAddLocation: () => context.push(Routes.location),
                       onRefresh: () async {
                         await ref
                             .read(serviceSyncProvider)
@@ -282,8 +280,7 @@ class _MapTabState extends ConsumerState<MapTab> with ServiceWarmth {
                           ref.invalidate(nearbyServicesProvider(pos));
                         }
                       },
-                      onSelected: (id) =>
-                          setState(() => _selectedId = id),
+                      onSelected: (id) => setState(() => _selectedId = id),
                     ),
                   ),
                 ],

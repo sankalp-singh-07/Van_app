@@ -344,10 +344,7 @@ void main() {
       // only Readable in the shell: every other tab manages width itself.
       final logColumn = find.byType(Readable, skipOffstage: false);
       expect(logColumn, findsOneWidget);
-      expect(
-        tester.widget<Readable>(logColumn).maxWidth,
-        kWideContentWidth,
-      );
+      expect(tester.widget<Readable>(logColumn).maxWidth, kWideContentWidth);
       final logButton = find.descendant(
         of: logColumn,
         matching: find.byType(AccentButton, skipOffstage: false),
@@ -381,11 +378,7 @@ void main() {
 
       tester.view.physicalSize = const Size(320, 1366) * 2;
       await tester.pumpAndSettle();
-      expect(
-        tester.takeException(),
-        isNull,
-        reason: 'landscape → slide over',
-      );
+      expect(tester.takeException(), isNull, reason: 'landscape → slide over');
       expect(find.byType(TabBarNav), findsOneWidget);
 
       await drain(tester);

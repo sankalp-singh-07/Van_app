@@ -77,11 +77,7 @@ class _ExplainScreenState extends ConsumerState<ExplainScreen> {
                     focusRadius: 12,
                     child: const Padding(
                       padding: EdgeInsets.all(14),
-                      child: Icon(
-                        Icons.arrow_back,
-                        size: 20,
-                        color: C.muted,
-                      ),
+                      child: Icon(Icons.arrow_back, size: 20, color: C.muted),
                     ),
                   ),
                 ),

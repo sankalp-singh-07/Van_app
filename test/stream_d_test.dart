@@ -18,15 +18,13 @@ void main() {
     });
 
     test('systemUiOverlayFor respects platform brightness', () {
-      expect(
-        systemUiOverlayFor(Brightness.dark),
-        C.systemUiOverlayStyle,
-      );
+      expect(systemUiOverlayFor(Brightness.dark), C.systemUiOverlayStyle);
       final light = systemUiOverlayFor(Brightness.light);
       expect(
         light.statusBarIconBrightness,
         Brightness.dark,
-        reason: 'light chrome must keep the status bar legible; '
+        reason:
+            'light chrome must keep the status bar legible; '
             'no full light theme is built (out of scope)',
       );
       // Dark surfaces are kept and documented — same bg, light icons below.
@@ -97,8 +95,9 @@ void main() {
       expect(text.style?.fontSize, 12.0);
     });
 
-    testWidgets('TankSlider builds labelled with 6 dp track / 14 dp thumb',
-        (tester) async {
+    testWidgets('TankSlider builds labelled with 6 dp track / 14 dp thumb', (
+      tester,
+    ) async {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
@@ -120,14 +119,12 @@ void main() {
       expect(theme.trackHeight, 6.0);
       final thumb = theme.thumbShape;
       expect(thumb, isA<RoundSliderThumbShape>());
-      expect(
-        (thumb as RoundSliderThumbShape).enabledThumbRadius,
-        14.0,
-      );
+      expect((thumb as RoundSliderThumbShape).enabledThumbRadius, 14.0);
     });
 
-    testWidgets('CountUpHours announces the passed semantic label',
-        (tester) async {
+    testWidgets('CountUpHours announces the passed semantic label', (
+      tester,
+    ) async {
       final handle = tester.ensureSemantics();
       try {
         await tester.pumpWidget(
@@ -141,10 +138,7 @@ void main() {
             ),
           ),
         );
-        expect(
-          find.bySemanticsLabel('You can stay out 3d 0h'),
-          findsOneWidget,
-        );
+        expect(find.bySemanticsLabel('You can stay out 3d 0h'), findsOneWidget);
       } finally {
         handle.dispose();
       }
@@ -165,8 +159,9 @@ void main() {
       expect(find.text('MAP'), findsOneWidget);
     });
 
-    testWidgets('SideNav upper-cases labels with explicit ARB labels',
-        (tester) async {
+    testWidgets('SideNav upper-cases labels with explicit ARB labels', (
+      tester,
+    ) async {
       await tester.pumpWidget(
         MaterialApp(
           home: Scaffold(
@@ -204,8 +199,7 @@ void main() {
                 textDirection: dir,
                 child: CardFlow(
                   children: [
-                    for (var i = 0; i < 3; i++)
-                      Panel(child: Text('card $i')),
+                    for (var i = 0; i < 3; i++) Panel(child: Text('card $i')),
                   ],
                 ),
               ),

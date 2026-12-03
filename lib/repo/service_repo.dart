@@ -195,16 +195,15 @@ Future<({List<ServicePoint> points, bool stale})> _onlineInBox(
   bool cache = true,
 }) async {
   final repo = ServiceRepo(db, serviceApi: api);
-  Future<({List<ServicePoint> points, bool stale})> local(bool stale) async =>
-      (
-        points: await repo.inBox(
-          minLat: minLat,
-          minLon: minLon,
-          maxLat: maxLat,
-          maxLon: maxLon,
-        ),
-        stale: stale,
-      );
+  Future<({List<ServicePoint> points, bool stale})> local(bool stale) async => (
+    points: await repo.inBox(
+      minLat: minLat,
+      minLon: minLon,
+      maxLat: maxLat,
+      maxLon: maxLon,
+    ),
+    stale: stale,
+  );
   if (api == null) {
     return local(true);
   }
@@ -283,16 +282,16 @@ Future<void> _cacheOnline(AppDb db, List<ServicePoint> points) async {
 /// are soft-deleted and hard-deleted by bundle reloads, and a hard constraint
 /// would turn either into a write failure. Call after bundle loads instead.
 Future<int> sweepOrphanReports(AppDb db) async {
-  final rows = await db.customSelect(
-    'SELECT r.id AS id FROM service_reports r '
-    'LEFT JOIN service_points p ON p.id = r.service_point_id '
-    'WHERE p.id IS NULL',
-  ).get();
+  final rows = await db
+      .customSelect(
+        'SELECT r.id AS id FROM service_reports r '
+        'LEFT JOIN service_points p ON p.id = r.service_point_id '
+        'WHERE p.id IS NULL',
+      )
+      .get();
   if (rows.isEmpty) return 0;
   final ids = [for (final r in rows) r.read<String>('id')];
-  return (db.delete(db.serviceReports)
-        ..where((t) => t.id.isIn(ids)))
-      .go();
+  return (db.delete(db.serviceReports)..where((t) => t.id.isIn(ids))).go();
 }
 
 /// One point, with its display-only attributes decoded.

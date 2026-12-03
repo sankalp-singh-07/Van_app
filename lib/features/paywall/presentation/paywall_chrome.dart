@@ -199,6 +199,8 @@ class _OfflineBack extends ConsumerWidget {
   const _OfflineBack();
 
   @override
-  Widget build(BuildContext context, WidgetRef ref) =>
-      QuietButton(L.of(context).onboardingBack, onTap: () => context.go(Routes.reveal));
+  Widget build(BuildContext context, WidgetRef ref) => QuietButton(
+    L.of(context).onboardingBack,
+    onTap: () => context.go(Routes.reveal),
+  );
 }

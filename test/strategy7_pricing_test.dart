@@ -119,9 +119,7 @@ void main() {
   ) async {
     final c = ProviderContainer(
       overrides: [
-        billingProvider.overrideWithValue(
-          FakeBilling()..catalogue = shelf(),
-        ),
+        billingProvider.overrideWithValue(FakeBilling()..catalogue = shelf()),
       ],
     );
     addTearDown(c.dispose);

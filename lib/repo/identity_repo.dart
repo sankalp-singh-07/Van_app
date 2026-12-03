@@ -55,7 +55,8 @@ class IdentityRepo {
   /// completes the write from it with no network. Memory + best-effort prefs
   /// (prefs may be unavailable in unit tests — memory still covers same-process
   /// resume, and cross-process resume is safe anyway via idempotent re-link).
-  static ({String accountId, String token, AuthMethod method})? _pendingLinkMemory;
+  static ({String accountId, String token, AuthMethod method})?
+  _pendingLinkMemory;
 
   Stream<IdentityRow?> watch() => (_db.select(
     _db.identities,

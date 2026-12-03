@@ -165,10 +165,7 @@ Future<bool> confirmRegionDelete(
         constraints: const BoxConstraints(maxWidth: 480),
         child: AlertDialog(
           backgroundColor: C.panel,
-          title: Text(
-            l.deleteRegionTitle(region.name),
-            style: sans(size: 16),
-          ),
+          title: Text(l.deleteRegionTitle(region.name), style: sans(size: 16)),
           content: Text(
             l.deleteRegionBody(
               formatBytes(_RegionsScreenState._size(region), formats),

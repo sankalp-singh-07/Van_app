@@ -130,8 +130,7 @@ class MapFilterBar extends ConsumerWidget {
                 // ponytail: plain English until an l10n key exists — no new ARB keys on this stream.
                 label: 'My fills',
                 on: fillsVisible,
-                onTap: () =>
-                    ref.read(fillsVisibleProvider.notifier).toggle(),
+                onTap: () => ref.read(fillsVisibleProvider.notifier).toggle(),
               ),
             ],
           ),
@@ -145,8 +144,7 @@ class MapFilterBar extends ConsumerWidget {
         if (constraints.maxWidth < 600) return bar;
         return Center(
           child: ConstrainedBox(
-            constraints:
-                const BoxConstraints(maxWidth: kMaxContentWidth),
+            constraints: const BoxConstraints(maxWidth: kMaxContentWidth),
             child: bar,
           ),
         );

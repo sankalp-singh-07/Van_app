@@ -62,9 +62,7 @@ Map<String, Object?> fillsFeatures(Iterable<FillFix> fills) {
             'type': 'Point',
             'coordinates': [f.lon, f.lat],
           },
-          'properties': {
-            'id': 'log:${f.id}',
-          },
+          'properties': {'id': 'log:${f.id}'},
         },
     ],
   };
@@ -100,8 +98,9 @@ class FillsVisibleNotifier extends Notifier<bool> {
   void toggle() => state = !state;
 }
 
-final fillsVisibleProvider =
-    NotifierProvider<FillsVisibleNotifier, bool>(FillsVisibleNotifier.new);
+final fillsVisibleProvider = NotifierProvider<FillsVisibleNotifier, bool>(
+  FillsVisibleNotifier.new,
+);
 
 /// The user's fills that have coordinates, newest first. Entries without a
 /// fix are skipped — an entry with no coordinates is already fully supported

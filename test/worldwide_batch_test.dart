@@ -19,10 +19,11 @@ bool isComplete(Map<String, dynamic> u) =>
 
 /// Manifest order: macro-major, unit-minor. Returns first [n] queued slugs.
 List<String> selectBatch(Map<String, dynamic> manifest, int n) {
-  final macros = (manifest['macros'] as List)
-      .map((m) => m as Map<String, dynamic>)
-      .toList()
-    ..sort((a, b) => (a['macro'] as int).compareTo(b['macro'] as int));
+  final macros =
+      (manifest['macros'] as List)
+          .map((m) => m as Map<String, dynamic>)
+          .toList()
+        ..sort((a, b) => (a['macro'] as int).compareTo(b['macro'] as int));
   final ordered = <Map<String, dynamic>>[];
   for (final m in macros) {
     for (final u in (m['units'] as List)) {
@@ -37,25 +38,33 @@ List<String> selectBatch(Map<String, dynamic> manifest, int n) {
 }
 
 Map<String, dynamic> fixtureManifest() => {
-      'macros': [
+  'macros': [
+    {
+      'macro': 1,
+      'units': [
         {
-          'macro': 1,
-          'units': [
-            {'slug': 'a', 'd1ImportStatus': 'staging-imported', 'validationStatus': 'passed'},
-            {'slug': 'b'},
-            {'slug': 'c'},
-          ],
+          'slug': 'a',
+          'd1ImportStatus': 'staging-imported',
+          'validationStatus': 'passed',
         },
-        {
-          'macro': 2,
-          'units': [
-            {'slug': 'd'},
-            {'slug': 'e', 'd1ImportStatus': 'staging-imported', 'validationStatus': 'passed'},
-            {'slug': 'f'},
-          ],
-        },
+        {'slug': 'b'},
+        {'slug': 'c'},
       ],
-    };
+    },
+    {
+      'macro': 2,
+      'units': [
+        {'slug': 'd'},
+        {
+          'slug': 'e',
+          'd1ImportStatus': 'staging-imported',
+          'validationStatus': 'passed',
+        },
+        {'slug': 'f'},
+      ],
+    },
+  ],
+};
 
 void main() {
   test('batch size configurable, default 20', () {
@@ -170,7 +179,9 @@ void main() {
     // batch once Batch 1 starts completing). Macro 0 leads with the four
     // pilots (faroe-islands..sweden), so Batch 1 is units 5..24.
     final macros =
-        (manifest['macros'] as List).map((m) => m as Map<String, dynamic>).toList()
+        (manifest['macros'] as List)
+            .map((m) => m as Map<String, dynamic>)
+            .toList()
           ..sort((a, b) => (a['macro'] as int).compareTo(b['macro'] as int));
     final ordered = <String>[];
     for (final m in macros) {
@@ -178,31 +189,28 @@ void main() {
         ordered.add((u as Map)['slug'] as String);
       }
     }
-    expect(
-      ordered.skip(4).take(20).toList(),
-      [
-        'finland',
-        'denmark',
-        'united-kingdom',
-        'ireland-and-northern-ireland',
-        'netherlands',
-        'belgium',
-        'luxembourg',
-        'germany',
-        'france',
-        'switzerland',
-        'austria',
-        'monaco',
-        'liechtenstein',
-        'andorra',
-        'guernsey-jersey',
-        'isle-of-man',
-        'italy',
-        'spain',
-        'portugal',
-        'greece',
-      ],
-    );
+    expect(ordered.skip(4).take(20).toList(), [
+      'finland',
+      'denmark',
+      'united-kingdom',
+      'ireland-and-northern-ireland',
+      'netherlands',
+      'belgium',
+      'luxembourg',
+      'germany',
+      'france',
+      'switzerland',
+      'austria',
+      'monaco',
+      'liechtenstein',
+      'andorra',
+      'guernsey-jersey',
+      'isle-of-man',
+      'italy',
+      'spain',
+      'portugal',
+      'greece',
+    ]);
     // Resume position: completed Batch-1 units are never reprocessed.
     // Completion is monotonic, so these absences never rot.
     final batch = selectBatch(manifest, 20);
@@ -220,7 +228,10 @@ void main() {
     // take the verdict from the child exit code only.
     final i = _ps1.indexOf('@args 2>&1 | Tee-Object');
     expect(i, isNot(-1));
-    final block = _ps1.substring(_ps1.lastIndexOf(r'$code = 0', i), _ps1.indexOf(r'$used = Disk-UsedGB', i));
+    final block = _ps1.substring(
+      _ps1.lastIndexOf(r'$code = 0', i),
+      _ps1.indexOf(r'$used = Disk-UsedGB', i),
+    );
     expect(block, contains(r'$prevEAP = $ErrorActionPreference'));
     expect(block, contains(r'$ErrorActionPreference = "Continue"'));
     expect(block, contains(r'2>&1 | Tee-Object -FilePath $log'));

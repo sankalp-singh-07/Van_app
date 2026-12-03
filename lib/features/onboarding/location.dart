@@ -74,7 +74,11 @@ Future<LocationResult> requestLocation(GeolocatorPlatform geo) async {
     // dismissing under the system dialog, a channel error on a cheap phone)
     // is a failed fix, not a crash. `unavailable` offers a retry and no
     // settings jump, which is the honest answer when the OS never answered.
-    return (outcome: LocationOutcome.unavailable, latitude: null, longitude: null);
+    return (
+      outcome: LocationOutcome.unavailable,
+      latitude: null,
+      longitude: null,
+    );
   }
 }
 

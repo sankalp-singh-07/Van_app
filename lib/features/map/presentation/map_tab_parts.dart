@@ -94,8 +94,7 @@ class _MoveGate {
 /// A fixed 0.05° is ~5 km at the equator but ~2.5 km at 60°N, refetching
 /// twice as often where vans actually winter. Scales with cos(lat) like
 /// [downloadBox] does. Top-level so the correction is unit-testable.
-double moveGateLonThreshold(double lat) =>
-    0.05 / (cosDeg(lat).clamp(0.2, 1.0));
+double moveGateLonThreshold(double lat) => 0.05 / (cosDeg(lat).clamp(0.2, 1.0));
 
 /// Cosine of degrees, for longitude correction.
 double cosDeg(double deg) {
@@ -414,9 +413,10 @@ class _MapEmptyOverlay extends StatelessWidget {
         l.listEmptyFilteredTitle,
         l.listEmptyFilteredBody(hiddenByFilters),
       ),
-      (true, _) => _hasPointSource
-          ? (l.listEmptyNoDataTitle, l.listEmptyNoDataBody)
-          : (l.listEmptyNoDataTitle, l.downloadNoPointSource),
+      (true, _) =>
+        _hasPointSource
+            ? (l.listEmptyNoDataTitle, l.listEmptyNoDataBody)
+            : (l.listEmptyNoDataTitle, l.downloadNoPointSource),
     };
     return Positioned(
       left: 16,
@@ -527,8 +527,7 @@ class _SelectedCard extends StatelessWidget {
           }
           return Center(
             child: ConstrainedBox(
-              constraints:
-                  const BoxConstraints(maxWidth: kMaxContentWidth),
+              constraints: const BoxConstraints(maxWidth: kMaxContentWidth),
               child: ServiceCard(
                 point: point,
                 formats: formats,

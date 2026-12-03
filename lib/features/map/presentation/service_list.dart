@@ -93,10 +93,9 @@ class _ServiceListState extends State<ServiceList> {
           if (list.isEmpty) {
             return _Empty(
               hasPosition: widget.hasPosition,
-              hiddenByFilters:
-                  widget.filtered && widget.nearbyCount > 0
-                      ? widget.nearbyCount
-                      : 0,
+              hiddenByFilters: widget.filtered && widget.nearbyCount > 0
+                  ? widget.nearbyCount
+                  : 0,
               onClearFilters: widget.onClearFilters,
               onAddLocation: widget.onAddLocation,
             );
@@ -130,10 +129,9 @@ class _ServiceListState extends State<ServiceList> {
     if (_ranked.isEmpty) {
       return _Empty(
         hasPosition: widget.hasPosition,
-        hiddenByFilters:
-            widget.filtered && widget.nearbyCount > 0
-                ? widget.nearbyCount
-                : 0,
+        hiddenByFilters: widget.filtered && widget.nearbyCount > 0
+            ? widget.nearbyCount
+            : 0,
         onClearFilters: widget.onClearFilters,
         onAddLocation: widget.onAddLocation,
       );
@@ -142,10 +140,9 @@ class _ServiceListState extends State<ServiceList> {
   }
 
   Widget _buildList(List<RankedService> list, BuildContext context) {
-    final capped =
-        !_showAll && list.length > ServiceList.maxInitialRows
-            ? list.sublist(0, ServiceList.maxInitialRows)
-            : list;
+    final capped = !_showAll && list.length > ServiceList.maxInitialRows
+        ? list.sublist(0, ServiceList.maxInitialRows)
+        : list;
     final remaining = list.length - capped.length;
     final listView = ListView.builder(
       // Always scrollable so pull-to-refresh works on short lists too.
@@ -194,8 +191,7 @@ class _ServiceListState extends State<ServiceList> {
         if (constraints.maxWidth < 600) return content;
         return Center(
           child: ConstrainedBox(
-            constraints:
-                const BoxConstraints(maxWidth: kMaxContentWidth),
+            constraints: const BoxConstraints(maxWidth: kMaxContentWidth),
             child: content,
           ),
         );
@@ -245,9 +241,10 @@ class _Empty extends StatelessWidget {
       (true, _, false) => (l.listEmptyNoTilesTitle, l.listEmptyNoTilesBody),
       // No point source: a download writes zero stops (see bundle_source),
       // so name the build problem instead of prescribing the dead remedy.
-      (true, _, true) => hasBundleSource
-          ? (l.listEmptyNoDataTitle, l.listEmptyNoDataBody)
-          : (l.listEmptyNoDataTitle, l.downloadNoPointSource),
+      (true, _, true) =>
+        hasBundleSource
+            ? (l.listEmptyNoDataTitle, l.listEmptyNoDataBody)
+            : (l.listEmptyNoDataTitle, l.downloadNoPointSource),
     };
 
     return Center(

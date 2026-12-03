@@ -57,8 +57,7 @@ bool complete({required int required, required int ok}) => ok == required;
 
 // --- pure-Dart mirror of the merge policy (first-wins, type-then-id) --------
 
-List<Map<String, Object?>> mergeTiles(
-    List<List<Map<String, Object?>>> tiles) {
+List<Map<String, Object?>> mergeTiles(List<List<Map<String, Object?>>> tiles) {
   final merged = <String, Map<String, Object?>>{};
   for (final t in tiles) {
     for (final e in t) {
@@ -76,11 +75,13 @@ List<Map<String, Object?>> mergeTiles(
 
 Set<String> nwrClauses(String source) => RegExp(r'nwr\[([^\]]+)\]')
     .allMatches(source)
-    .map((m) => m
-        .group(1)!
-        .replaceAll('`', '')
-        .replaceAll('"', '')
-        .replaceAll(RegExp(r'\$\{TileBbox\}|\(\$bbox\)'), ''))
+    .map(
+      (m) => m
+          .group(1)!
+          .replaceAll('`', '')
+          .replaceAll('"', '')
+          .replaceAll(RegExp(r'\$\{TileBbox\}|\(\$bbox\)'), ''),
+    )
     .toSet();
 
 void main() {
@@ -231,44 +232,47 @@ void main() {
     expect(_q, isNot(contains('TileBbox}]')));
   });
 
-  test('query covers every VANTERA service category (Malta gap regression)', () {
-    // 2026-09 Malta reconciliation: 44 electric + 3 propane PBF-only records
-    // because the query lacked the charging/socket and propane clauses that
-    // keep() (tool/pbf_extract/extract.js) admits and servicesFromTags
-    // (packages/vantera_domain/lib/src/osm.dart) normalises. Every
-    // keep()-admitted tag class must have a clause in BOTH query layers
-    // (the parity test above pins the two layers together, so asserting
-    // both here fails loudly whichever side loses a category next time).
-    const dump = {
-      'amenity=sanitary_dump_station',
-      'sanitary_dump_station',
-      'waste_disposal=chemical_toilet',
-      'tourism=caravan_site',
-    };
-    const water = {
-      'amenity=drinking_water',
-      'amenity=water_point',
-      'man_made=water_tap',
-      'man_made=water_well',
-      'amenity=fountain',
-    };
-    const propane = {
-      'fuel:lpg=yes',
-      'amenity=gas',
-      'shop=gas',
-      'fuel:propane=yes',
-    };
-    const electric = {
-      'amenity=charging_station',
-      'power_supply=yes',
-      'socket:schuko',
-      'socket:cee_blue',
-    };
-    final all = {...dump, ...water, ...propane, ...electric};
-    expect(all, hasLength(17));
-    expect(nwrClauses(_q), containsAll(all));
-    expect(nwrClauses(_ingest), containsAll(all));
-  });
+  test(
+    'query covers every VANTERA service category (Malta gap regression)',
+    () {
+      // 2026-09 Malta reconciliation: 44 electric + 3 propane PBF-only records
+      // because the query lacked the charging/socket and propane clauses that
+      // keep() (tool/pbf_extract/extract.js) admits and servicesFromTags
+      // (packages/vantera_domain/lib/src/osm.dart) normalises. Every
+      // keep()-admitted tag class must have a clause in BOTH query layers
+      // (the parity test above pins the two layers together, so asserting
+      // both here fails loudly whichever side loses a category next time).
+      const dump = {
+        'amenity=sanitary_dump_station',
+        'sanitary_dump_station',
+        'waste_disposal=chemical_toilet',
+        'tourism=caravan_site',
+      };
+      const water = {
+        'amenity=drinking_water',
+        'amenity=water_point',
+        'man_made=water_tap',
+        'man_made=water_well',
+        'amenity=fountain',
+      };
+      const propane = {
+        'fuel:lpg=yes',
+        'amenity=gas',
+        'shop=gas',
+        'fuel:propane=yes',
+      };
+      const electric = {
+        'amenity=charging_station',
+        'power_supply=yes',
+        'socket:schuko',
+        'socket:cee_blue',
+      };
+      final all = {...dump, ...water, ...propane, ...electric};
+      expect(all, hasLength(17));
+      expect(nwrClauses(_q), containsAll(all));
+      expect(nwrClauses(_ingest), containsAll(all));
+    },
+  );
 
   test('merge: first-wins dedupe, type-then-id sort', () {
     final merged = mergeTiles([
@@ -281,10 +285,11 @@ void main() {
         {'type': 'way', 'id': 2, 'v': 'a'},
       ],
     ]);
-    expect(
-      merged.map((e) => '${e['type']}/${e['id']}').toList(),
-      ['node/10', 'way/2', 'way/3'],
-    );
+    expect(merged.map((e) => '${e['type']}/${e['id']}').toList(), [
+      'node/10',
+      'way/2',
+      'way/3',
+    ]);
     expect(merged.last['v'], 'a'); // first wins, partial repeat cannot clobber
   });
 

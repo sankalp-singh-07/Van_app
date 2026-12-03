@@ -87,9 +87,7 @@ class Analytics {
   Object? _scrubValue(Object? v) {
     if (v is String) return scrub(v);
     if (v is Map) {
-      return {
-        for (final e in v.entries) e.key: _scrubValue(e.value),
-      };
+      return {for (final e in v.entries) e.key: _scrubValue(e.value)};
     }
     if (v is Iterable && v is! String) {
       return [for (final e in v) _scrubValue(e)];
@@ -124,7 +122,9 @@ class Analytics {
 
     // Release-safe allowlist: drop unknown params and report (asserts vanish
     // in release, so without this an undeclared param would walk out).
-    final unknown = params.keys.where((k) => !event.params.contains(k)).toList();
+    final unknown = params.keys
+        .where((k) => !event.params.contains(k))
+        .toList();
     if (unknown.isNotEmpty) {
       Reporter.instance.report(
         StateError('unknown params for ${event.name}: $unknown'),

@@ -79,7 +79,8 @@ String? resolveBundleName(BBox box, List<BundleIndexEntry> index) {
     if (!_contains(entry.bbox, box)) continue;
     final area = _area(entry.bbox);
     if (area < bestArea ||
-        (area == bestArea && (best == null || entry.name.compareTo(best) < 0))) {
+        (area == bestArea &&
+            (best == null || entry.name.compareTo(best) < 0))) {
       best = entry.name;
       bestArea = area;
     }
@@ -106,5 +107,4 @@ bool _contains(BBox outer, BBox inner) =>
     outer.maxLat >= inner.maxLat &&
     outer.maxLon >= inner.maxLon;
 
-double _area(BBox box) =>
-    (box.maxLat - box.minLat) * (box.maxLon - box.minLon);
+double _area(BBox box) => (box.maxLat - box.minLat) * (box.maxLon - box.minLon);

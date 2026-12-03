@@ -129,8 +129,7 @@ class _IntroMapScreenState extends ConsumerState<IntroMapScreen>
                           value: _build.value,
                           minHeight: 3,
                           backgroundColor: C.border,
-                          valueColor:
-                              const AlwaysStoppedAnimation(C.accent),
+                          valueColor: const AlwaysStoppedAnimation(C.accent),
                         ),
                       ),
                     ),

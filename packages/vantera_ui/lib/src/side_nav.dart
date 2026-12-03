@@ -55,38 +55,38 @@ class SideNav extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-        for (final (i, label) in labels.indexed)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 4),
-            child: Pressable(
-              selected: i == activeIndex,
-              inMutuallyExclusiveGroup: true,
-              label: label,
-              onTap: () => onTap(i),
-              focusRadius: 12,
-              child: Container(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: 16,
-                  vertical: 14,
-                ),
-                decoration: BoxDecoration(
-                  color: i == activeIndex ? C.panel : null,
-                  borderRadius: BorderRadius.circular(12),
-                ),
-                child: Text(
-                  // Upper-cased here so translators write natural case.
-                  // Note Turkish i: no tr locale is supported, so the
-                  // default Unicode mapping is safe.
-                  label.toUpperCase(),
-                  style: mono(
-                    size: 12,
-                    spacing: 1.5,
-                    color: i == activeIndex ? C.accent : C.dim,
+          for (final (i, label) in labels.indexed)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 4),
+              child: Pressable(
+                selected: i == activeIndex,
+                inMutuallyExclusiveGroup: true,
+                label: label,
+                onTap: () => onTap(i),
+                focusRadius: 12,
+                child: Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 16,
+                    vertical: 14,
+                  ),
+                  decoration: BoxDecoration(
+                    color: i == activeIndex ? C.panel : null,
+                    borderRadius: BorderRadius.circular(12),
+                  ),
+                  child: Text(
+                    // Upper-cased here so translators write natural case.
+                    // Note Turkish i: no tr locale is supported, so the
+                    // default Unicode mapping is safe.
+                    label.toUpperCase(),
+                    style: mono(
+                      size: 12,
+                      spacing: 1.5,
+                      color: i == activeIndex ? C.accent : C.dim,
+                    ),
                   ),
                 ),
               ),
             ),
-          ),
         ],
       ),
     ),

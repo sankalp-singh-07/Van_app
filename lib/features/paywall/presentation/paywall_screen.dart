@@ -244,8 +244,7 @@ class _PaywallScreenState extends ConsumerState<PaywallScreen> {
     // not assume ineligibility: a lapsed install the store still calls
     // eligible gets the welcome back all the same.
     final winback =
-        settled &&
-        _isWinback(ref.read(entitlementProvider).asData?.value);
+        settled && _isWinback(ref.read(entitlementProvider).asData?.value);
     if (winback && !_winbackFired) {
       _winbackFired = true;
       final variantName = variant.name;
@@ -380,8 +379,7 @@ class _PaywallScreenState extends ConsumerState<PaywallScreen> {
                                     unawaited(
                                       ref
                                           .read(
-                                            purchaseControllerProvider
-                                                .notifier,
+                                            purchaseControllerProvider.notifier,
                                           )
                                           .manage(context: context),
                                     );
@@ -613,7 +611,10 @@ class _AnxietyBullet extends StatelessWidget {
         Text('—', style: sans(size: 13, color: C.accent, height: 1.7)),
         const SizedBox(width: 10),
         Expanded(
-          child: Text(text, style: sans(size: 14, color: C.muted, height: 1.45)),
+          child: Text(
+            text,
+            style: sans(size: 14, color: C.muted, height: 1.45),
+          ),
         ),
       ],
     ),

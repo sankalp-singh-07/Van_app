@@ -66,8 +66,7 @@ Future<DirectionsResult> openDirections(
 ///
 /// url_launcher surfaces chooser dismissal as a [PlatformException]; the code
 /// varies by platform and version, so this matches the stable part.
-bool _isCancel(PlatformException e) =>
-    e.code.toLowerCase().contains('cancel');
+bool _isCancel(PlatformException e) => e.code.toLowerCase().contains('cancel');
 
 /// The candidate URIs, in order. Separated from the launching so it can be
 /// asserted without a platform.

@@ -63,72 +63,72 @@ class _RegionsScreenState extends ConsumerState<RegionsScreen> {
         child: ref
             .watch(mapRegionsProvider)
             .when(
-            // Static, not a spinner: this state lasts one frame on any real
-            // device, and an indeterminate animation here means every widget
-            // test that pumps the screen can never settle.
-            loading: () => Center(
-              child: Text('…', style: mono(size: 14, color: C.dim)),
-            ),
-            error: (_, _) => Padding(
-              padding: const EdgeInsets.all(20),
-              child: InlineErrorCard(
-                what: l.downloadsLoadFailedWhat,
-                known: l.downloadsLoadFailedKnown,
+              // Static, not a spinner: this state lasts one frame on any real
+              // device, and an indeterminate animation here means every widget
+              // test that pumps the screen can never settle.
+              loading: () => Center(
+                child: Text('…', style: mono(size: 14, color: C.dim)),
               ),
-            ),
-            data: (regions) {
-              final total = regions.fold<int>(0, (a, r) => a + _size(r));
-              return RefreshIndicator(
-                color: C.accent,
-                backgroundColor: C.panel,
-                // Local re-read: the regions are a watched stream, so
-                // invalidating re-issues the query.
-                onRefresh: () async {
-                  ref.invalidate(mapRegionsProvider);
-                },
-                child: CardFlow(
-                  // Always scrollable so pull-to-refresh works with few
-                  // regions too — same shape as the forecast screen.
-                  physics: const AlwaysScrollableScrollPhysics(),
-                  padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
-                  spacing: 8,
-                header: Column(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    _Total(bytes: total, count: regions.length),
-                    // Partial failure, kept visible: the bytes are gone but
-                    // the row survived, and a toast alone leaves no way back.
-                    if (_rowFailed case final failed?) ...[
-                      const SizedBox(height: 8),
-                      InlineErrorCard(
-                        what: l.deleteRegionFailed,
-                        known: '',
-                        retryLabel: l.retry,
-                        onRetry: () => _retryRowDelete(failed),
-                      ),
-                    ],
-                    if (regions.isEmpty) ...[
-                      const SizedBox(height: 16),
-                      Text(
-                        l.downloadsEmpty,
-                        style: sans(size: 14, color: C.muted, height: 1.5),
-                      ),
-                    ],
-                  ],
+              error: (_, _) => Padding(
+                padding: const EdgeInsets.all(20),
+                child: InlineErrorCard(
+                  what: l.downloadsLoadFailedWhat,
+                  known: l.downloadsLoadFailedKnown,
                 ),
-                footer: _Calibration(),
-                children: [
-                  for (final r in regions)
-                    _RegionRow(
-                      region: r,
-                      deleting: _deleting.contains(r.id),
-                      onDelete: () => _confirmDelete(context, r),
+              ),
+              data: (regions) {
+                final total = regions.fold<int>(0, (a, r) => a + _size(r));
+                return RefreshIndicator(
+                  color: C.accent,
+                  backgroundColor: C.panel,
+                  // Local re-read: the regions are a watched stream, so
+                  // invalidating re-issues the query.
+                  onRefresh: () async {
+                    ref.invalidate(mapRegionsProvider);
+                  },
+                  child: CardFlow(
+                    // Always scrollable so pull-to-refresh works with few
+                    // regions too — same shape as the forecast screen.
+                    physics: const AlwaysScrollableScrollPhysics(),
+                    padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
+                    spacing: 8,
+                    header: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        _Total(bytes: total, count: regions.length),
+                        // Partial failure, kept visible: the bytes are gone but
+                        // the row survived, and a toast alone leaves no way back.
+                        if (_rowFailed case final failed?) ...[
+                          const SizedBox(height: 8),
+                          InlineErrorCard(
+                            what: l.deleteRegionFailed,
+                            known: '',
+                            retryLabel: l.retry,
+                            onRetry: () => _retryRowDelete(failed),
+                          ),
+                        ],
+                        if (regions.isEmpty) ...[
+                          const SizedBox(height: 16),
+                          Text(
+                            l.downloadsEmpty,
+                            style: sans(size: 14, color: C.muted, height: 1.5),
+                          ),
+                        ],
+                      ],
                     ),
-                ],
-                ),
-              );
-            },
-          ),
+                    footer: _Calibration(),
+                    children: [
+                      for (final r in regions)
+                        _RegionRow(
+                          region: r,
+                          deleting: _deleting.contains(r.id),
+                          onDelete: () => _confirmDelete(context, r),
+                        ),
+                    ],
+                  ),
+                );
+              },
+            ),
       ),
     );
   }

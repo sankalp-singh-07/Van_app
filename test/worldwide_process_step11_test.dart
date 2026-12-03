@@ -36,7 +36,13 @@ verificationTile(double south, double west, double north, double east) {
   final latSpan = north - south;
   final lonSpan = east - west;
   if (latSpan <= maxSpanDeg && lonSpan <= maxSpanDeg) {
-    return (south: south, west: west, north: north, east: east, spotCheck: false);
+    return (
+      south: south,
+      west: west,
+      north: north,
+      east: east,
+      spotCheck: false,
+    );
   }
   final cLat = (south + north) / 2;
   final cLon = (west + east) / 2;
@@ -44,7 +50,13 @@ verificationTile(double south, double west, double north, double east) {
   final vNorth = latSpan > maxSpanDeg ? cLat + tileHalf : north;
   final vWest = lonSpan > maxSpanDeg ? cLon - tileHalf : west;
   final vEast = lonSpan > maxSpanDeg ? cLon + tileHalf : east;
-  return (south: vSouth, west: vWest, north: vNorth, east: vEast, spotCheck: true);
+  return (
+    south: vSouth,
+    west: vWest,
+    north: vNorth,
+    east: vEast,
+    spotCheck: true,
+  );
 }
 
 /// Mirrors the Step 11 data-derived tile in tool/worldwide_process.ps1:
@@ -121,7 +133,10 @@ void main() {
     expect(ps1, contains('spot-check-no-point'));
     expect(ps1, contains('verification bbox'));
     // Honest marking: never claim a full region was API-tested from a tile.
-    expect(ps1, contains('API full-bbox not applicable because of MAX_SPAN_DEG'));
+    expect(
+      ps1,
+      contains('API full-bbox not applicable because of MAX_SPAN_DEG'),
+    );
     expect(ps1, contains('API spot-check, not a full-region API test'));
     expect(ps1, contains('regional import validated'));
     expect(ps1, contains('API spot-check validated'));
@@ -132,26 +147,32 @@ void main() {
     expect(ps1, contains('OpenStreetMap'));
   });
 
-  test('steps 12-15 execute R2/HTTP/parser verification, never print-and-continue', () {
-    final ps1 = File('tool/worldwide_process.ps1').readAsStringSync();
+  test(
+    'steps 12-15 execute R2/HTTP/parser verification, never print-and-continue',
+    () {
+      final ps1 = File('tool/worldwide_process.ps1').readAsStringSync();
 
-    // Upload executes with --remote against the staging bucket, fail-closed.
-    expect(ps1, contains('wrangler r2 object put'));
-    expect(ps1, contains('--remote'));
-    expect(ps1, contains('vantera-bundles-staging'));
-    expect(ps1, contains('R2 upload failed'));
-    // HTTP + parser verification executes and gates cleanup.
-    expect(ps1, contains('bundle parser ok'));
-    expect(ps1, contains('byte mismatch'));
-    expect(ps1, contains('malformed'));
-  });
+      // Upload executes with --remote against the staging bucket, fail-closed.
+      expect(ps1, contains('wrangler r2 object put'));
+      expect(ps1, contains('--remote'));
+      expect(ps1, contains('vantera-bundles-staging'));
+      expect(ps1, contains('R2 upload failed'));
+      // HTTP + parser verification executes and gates cleanup.
+      expect(ps1, contains('bundle parser ok'));
+      expect(ps1, contains('byte mismatch'));
+      expect(ps1, contains('malformed'));
+    },
+  );
 
   test('step 13 uses one-positional {bucket}/{key} R2 syntax with --remote', () {
     final ps1 = File('tool/worldwide_process.ps1').readAsStringSync();
     final publisher = File('tool/publish_bundles.dart').readAsStringSync();
 
     // 1. One-positional form: bucket and key joined by slash.
-    expect(ps1, contains(r'wrangler r2 object put $r2Bucket/$key --file $f --remote'));
+    expect(
+      ps1,
+      contains(r'wrangler r2 object put $r2Bucket/$key --file $f --remote'),
+    );
     // 2. --remote stays (local dev storage would silently shadow staging).
     expect(ps1, contains('--remote'));
     // 3. Two-positional `bucket key` form must not exist anywhere in the script.
@@ -173,7 +194,10 @@ void main() {
     expect(ps1, contains('R2 upload failed'));
     // The informational shell hint printed by publish_bundles.dart (never
     // executed by the pipeline) uses the same one-positional form.
-    expect(publisher, contains(r'wrangler r2 object put \$BUCKET/bundles/v1/\$(basename \$f)'));
+    expect(
+      publisher,
+      contains(r'wrangler r2 object put \$BUCKET/bundles/v1/\$(basename \$f)'),
+    );
     expect(publisher, contains('--remote'));
   });
 
@@ -192,11 +216,23 @@ void main() {
     // margin than binary-float error (~1e-12).
     const margin = 1e-6;
     final uk = dataTileForAnchor(
-      49.4192, -14.8585, 61.13564, 2.641786, 55.93893, -3.230489);
+      49.4192,
+      -14.8585,
+      61.13564,
+      2.641786,
+      55.93893,
+      -3.230489,
+    );
     expect(uk.north - uk.south, lessThan(3.0 - margin));
     expect(uk.east - uk.west, lessThan(3.0 - margin));
     final pt = dataTileForAnchor(
-      29.7, -31.6, 42.1639, -6.179513, 38.654376, -9.030855);
+      29.7,
+      -31.6,
+      42.1639,
+      -6.179513,
+      38.654376,
+      -9.030855,
+    );
     expect(pt.north - pt.south, lessThan(3.0 - margin));
     expect(pt.east - pt.west, lessThan(3.0 - margin));
     // Tiles still contain their anchors (margin did not break containment).
@@ -240,20 +276,23 @@ void main() {
     expect(t.north, lessThanOrEqualTo(65.0));
   });
 
-  test('longitude span > 3 clamps only longitude to a 3-degree center tile', () {
-    // 2° lat x 10° lon.
-    final t = verificationTile(60.0, 0.0, 62.0, 10.0);
-    expect(t.spotCheck, isTrue);
-    expect(t.north - t.south, 2.0);
-    expect(t.east - t.west, lessThanOrEqualTo(3.0 + 1e-9));
-    // Centered: source center lon 5.0 -> tile 3.501..6.499.
-    expect(t.west, closeTo(3.501, 1e-9));
-    expect(t.east, closeTo(6.499, 1e-9));
-    expect(t.south, 60.0);
-    expect(t.north, 62.0);
-    expect(t.west, greaterThanOrEqualTo(0.0));
-    expect(t.east, lessThanOrEqualTo(10.0));
-  });
+  test(
+    'longitude span > 3 clamps only longitude to a 3-degree center tile',
+    () {
+      // 2° lat x 10° lon.
+      final t = verificationTile(60.0, 0.0, 62.0, 10.0);
+      expect(t.spotCheck, isTrue);
+      expect(t.north - t.south, 2.0);
+      expect(t.east - t.west, lessThanOrEqualTo(3.0 + 1e-9));
+      // Centered: source center lon 5.0 -> tile 3.501..6.499.
+      expect(t.west, closeTo(3.501, 1e-9));
+      expect(t.east, closeTo(6.499, 1e-9));
+      expect(t.south, 60.0);
+      expect(t.north, 62.0);
+      expect(t.west, greaterThanOrEqualTo(0.0));
+      expect(t.east, lessThanOrEqualTo(10.0));
+    },
+  );
 
   test('both spans > 3 clamp to a single 3x3 center tile', () {
     // Norway-like large bbox: 57.9,4.5,71.2,31.0 (spans 13.3 x 26.5).
@@ -291,15 +330,24 @@ void main() {
     const anchorLon = 5.26639;
 
     final center = verificationTile(south, west, north, east);
-    final data = dataTileForAnchor(south, west, north, east, anchorLat, anchorLon);
+    final data = dataTileForAnchor(
+      south,
+      west,
+      north,
+      east,
+      anchorLat,
+      anchorLon,
+    );
 
     // The empty center tile the old logic used.
     expect(center.south, closeTo(63.051, 1e-9));
     expect(center.north, closeTo(66.049, 1e-9));
     // Anchor is NOT in the center tile (hence the 0-point Norway result).
     expect(
-      anchorLat >= center.south && anchorLat <= center.north &&
-          anchorLon >= center.west && anchorLon <= center.east,
+      anchorLat >= center.south &&
+          anchorLat <= center.north &&
+          anchorLon >= center.west &&
+          anchorLon <= center.east,
       isFalse,
       reason: 'anchor must lie outside the empty center tile',
     );

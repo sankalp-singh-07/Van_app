@@ -38,28 +38,28 @@ Future<void> openRegionDownloadSheet(
 }) async {
   if (!requirePro(context, ref, from: 'regions')) return;
   return showModalBottomSheet<void>(
-  context: context,
-  // A bottom sheet is full-bleed by definition, and `Readable` no longer sits
-  // above the navigator to catch it — see the note on `_route`. Without this
-  // the sheet spans a whole iPad.
-  constraints: const BoxConstraints(maxWidth: kMaxContentWidth),
-  backgroundColor: C.panel,
-  isScrollControlled: true,
-  // Not dismissible by tap-away or drag while a download is running: the
-  // gesture that means "cancel this 400 MB download" should not be the same one
-  // that means "I was done reading". The sheet closes on its own buttons.
-  isDismissible: false,
-  enableDrag: false,
-  shape: const RoundedRectangleBorder(
-    borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
-    side: BorderSide(color: C.borderLit),
-  ),
-  builder: (context) => Padding(
-    padding: EdgeInsets.only(
-      bottom: MediaQuery.of(context).viewInsets.bottom,
+    context: context,
+    // A bottom sheet is full-bleed by definition, and `Readable` no longer sits
+    // above the navigator to catch it — see the note on `_route`. Without this
+    // the sheet spans a whole iPad.
+    constraints: const BoxConstraints(maxWidth: kMaxContentWidth),
+    backgroundColor: C.panel,
+    isScrollControlled: true,
+    // Not dismissible by tap-away or drag while a download is running: the
+    // gesture that means "cancel this 400 MB download" should not be the same one
+    // that means "I was done reading". The sheet closes on its own buttons.
+    isDismissible: false,
+    enableDrag: false,
+    shape: const RoundedRectangleBorder(
+      borderRadius: BorderRadius.vertical(top: Radius.circular(24)),
+      side: BorderSide(color: C.borderLit),
     ),
-    child: _DownloadSheet(box: box),
-  ),
+    builder: (context) => Padding(
+      padding: EdgeInsets.only(
+        bottom: MediaQuery.of(context).viewInsets.bottom,
+      ),
+      child: _DownloadSheet(box: box),
+    ),
   );
 }
 

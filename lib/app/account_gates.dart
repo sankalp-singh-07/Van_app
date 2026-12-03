@@ -38,8 +38,9 @@ class DismissCountNotifier extends Notifier<int> {
   void reset() => state = 0;
 }
 
-final paywallDismissCountProvider =
-    NotifierProvider<DismissCountNotifier, int>(DismissCountNotifier.new);
+final paywallDismissCountProvider = NotifierProvider<DismissCountNotifier, int>(
+  DismissCountNotifier.new,
+);
 
 /// Max dismissals per session before the close button stops dismissing.
 /// Further taps stay on the paywall (hard gate preserved).

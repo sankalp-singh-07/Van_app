@@ -265,24 +265,24 @@ extension LogEdits on LogRepo {
 
     await _rewriteLevel(row.resource);
 
-      await _db
-          .into(_db.outbox)
-          .insert(
-            OutboxCompanion.insert(
-              entity: 'log_entry',
-              entityId: id,
-              payload: jsonEncode({
-                'id': id,
-                'deletedAt': now.toIso8601String(),
-                // Same LWW clock as the create above, later than it, so a
-                // server merging by timestamp resolves create-then-delete in
-                // the order the user did them.
-                'updatedAt': now.toIso8601String(),
-              }),
-              createdAt: now,
-              nextRetryAt: now,
-            ),
-          );
+    await _db
+        .into(_db.outbox)
+        .insert(
+          OutboxCompanion.insert(
+            entity: 'log_entry',
+            entityId: id,
+            payload: jsonEncode({
+              'id': id,
+              'deletedAt': now.toIso8601String(),
+              // Same LWW clock as the create above, later than it, so a
+              // server merging by timestamp resolves create-then-delete in
+              // the order the user did them.
+              'updatedAt': now.toIso8601String(),
+            }),
+            createdAt: now,
+            nextRetryAt: now,
+          ),
+        );
   });
 
   /// Lift a tombstone. The undo of [softDelete], and the reason deleting from

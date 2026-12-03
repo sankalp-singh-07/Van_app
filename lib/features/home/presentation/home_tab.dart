@@ -203,8 +203,7 @@ class HomeTab extends ConsumerWidget {
                     known: l.solarUnavailableKnown,
                     retryLabel: l.retry,
                   ),
-                if (!locked)
-                  NearestServicePanel(resourceKey: a.binding.key),
+                if (!locked) NearestServicePanel(resourceKey: a.binding.key),
               ],
             ),
           ),

@@ -242,17 +242,19 @@ void main() {
     expect(settingsFor(LocationOutcome.serviceDisabled), isNotNull);
   });
 
-  test('a platform throw anywhere before the fix is unavailable, not a crash',
-      () async {
-    // The store sheet dismissing under the system dialog, a channel error on
-    // a cheap phone: every call before the fix can throw, and the docstring
-    // promises none of them reach the UI.
-    for (final t in _ThrowOn.values) {
-      final result = await requestLocation(_ThrowingGeolocator(t));
-      expect(result.outcome, LocationOutcome.unavailable, reason: '$t threw');
-      expect(result.latitude, isNull);
-    }
-  });
+  test(
+    'a platform throw anywhere before the fix is unavailable, not a crash',
+    () async {
+      // The store sheet dismissing under the system dialog, a channel error on
+      // a cheap phone: every call before the fix can throw, and the docstring
+      // promises none of them reach the UI.
+      for (final t in _ThrowOn.values) {
+        final result = await requestLocation(_ThrowingGeolocator(t));
+        expect(result.outcome, LocationOutcome.unavailable, reason: '$t threw');
+        expect(result.latitude, isNull);
+      }
+    },
+  );
 }
 
 Position _position(double lat, double lon) => Position(

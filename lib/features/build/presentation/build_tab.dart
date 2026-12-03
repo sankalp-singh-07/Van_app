@@ -112,8 +112,7 @@ class _BuildTabState extends ConsumerState<BuildTab> {
                       max: 400,
                       step: 5,
                       display: f.measure(draft.freshWater),
-                      onChanged: (v) =>
-                          edit((s) => s.copyWith(freshLitres: v)),
+                      onChanged: (v) => edit((s) => s.copyWith(freshLitres: v)),
                     ),
                     WhatIfSlider(
                       label: l.buildGreyWater,
@@ -122,8 +121,7 @@ class _BuildTabState extends ConsumerState<BuildTab> {
                       max: 200,
                       step: 5,
                       display: f.measure(draft.greyWater),
-                      onChanged: (v) =>
-                          edit((s) => s.copyWith(greyLitres: v)),
+                      onChanged: (v) => edit((s) => s.copyWith(greyLitres: v)),
                     ),
                     WhatIfSlider(
                       label: l.buildBattery,
@@ -132,8 +130,7 @@ class _BuildTabState extends ConsumerState<BuildTab> {
                       max: 800,
                       step: 10,
                       display: l.buildAmpHours(f.integer(draft.batteryAh)),
-                      onChanged: (v) =>
-                          edit((s) => s.copyWith(batteryAh: v)),
+                      onChanged: (v) => edit((s) => s.copyWith(batteryAh: v)),
                     ),
                     WhatIfSlider(
                       label: l.buildSolar,
@@ -173,8 +170,7 @@ class _BuildTabState extends ConsumerState<BuildTab> {
                     max: 400,
                     step: 5,
                     display: f.measure(draft.freshWater),
-                    onChanged: (v) =>
-                        edit((s) => s.copyWith(freshLitres: v)),
+                    onChanged: (v) => edit((s) => s.copyWith(freshLitres: v)),
                   ),
                   WhatIfSlider(
                     label: l.buildGreyWater,
@@ -183,8 +179,7 @@ class _BuildTabState extends ConsumerState<BuildTab> {
                     max: 200,
                     step: 5,
                     display: f.measure(draft.greyWater),
-                    onChanged: (v) =>
-                        edit((s) => s.copyWith(greyLitres: v)),
+                    onChanged: (v) => edit((s) => s.copyWith(greyLitres: v)),
                   ),
                   WhatIfSlider(
                     label: l.buildBattery,
@@ -193,8 +188,7 @@ class _BuildTabState extends ConsumerState<BuildTab> {
                     max: 800,
                     step: 10,
                     display: l.buildAmpHours(f.integer(draft.batteryAh)),
-                    onChanged: (v) =>
-                        edit((s) => s.copyWith(batteryAh: v)),
+                    onChanged: (v) => edit((s) => s.copyWith(batteryAh: v)),
                   ),
                   WhatIfSlider(
                     label: l.buildSolar,

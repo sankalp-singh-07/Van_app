@@ -85,14 +85,14 @@ abstract class C {
 /// (documented) but flips icon brightness so the status bar stays legible.
 SystemUiOverlayStyle systemUiOverlayFor(Brightness brightness) =>
     brightness == Brightness.light
-        ? const SystemUiOverlayStyle(
-            statusBarColor: Colors.transparent,
-            statusBarIconBrightness: Brightness.dark,
-            statusBarBrightness: Brightness.light,
-            systemNavigationBarColor: C.bg,
-            systemNavigationBarIconBrightness: Brightness.light,
-          )
-        : C.systemUiOverlayStyle;
+    ? const SystemUiOverlayStyle(
+        statusBarColor: Colors.transparent,
+        statusBarIconBrightness: Brightness.dark,
+        statusBarBrightness: Brightness.light,
+        systemNavigationBarColor: C.bg,
+        systemNavigationBarIconBrightness: Brightness.light,
+      )
+    : C.systemUiOverlayStyle;
 
 /// Colour for a `Resource.key`.
 ///

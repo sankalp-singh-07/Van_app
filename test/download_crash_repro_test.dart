@@ -28,12 +28,7 @@ import 'package:vantera_domain/vantera_domain.dart';
 
 import 'subscribed.dart';
 
-const BBox bremenBox = (
-  minLat: 52.9,
-  minLon: 8.0,
-  maxLat: 53.7,
-  maxLon: 9.1,
-);
+const BBox bremenBox = (minLat: 52.9, minLon: 8.0, maxLat: 53.7, maxLon: 9.1);
 
 AppDb _emptyDb() {
   final db = AppDb.forTesting(NativeDatabase.memory());

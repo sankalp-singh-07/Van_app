@@ -173,7 +173,9 @@ void main() {
     expect(saved!.freshLitres, lessThan(const VanState().freshLitres));
   });
 
-  testWidgets('finishing onboarding hands the marker to the funnel', (tester) async {
+  testWidgets('finishing onboarding hands the marker to the funnel', (
+    tester,
+  ) async {
     await walkTo(tester, Routes.summary);
     await guessAWeek(tester);
     await tap(tester, 'Show me the number');
@@ -267,65 +269,63 @@ void main() {
     await tester.pumpAndSettle();
   });
 
-  testWidgets('an unknown stored step falls back to the paywall when a profile exists', (
-    tester,
-  ) async {
-    // A downgrade, or a step removed in a later release. Stranding the user on
-    // a route that no longer exists is the failure this guards. First run
-    // restarts onboarding; a profile exists → paywall (never cold: stranding
-    // a paying user is worse than asking again).
-    expect(Routes.resumeTarget('/step-from-the-future'), Routes.cold);
-    expect(Routes.resumeTarget(null), Routes.cold);
-    expect(Routes.resumeTarget(Routes.crew), Routes.crew);
+  testWidgets(
+    'an unknown stored step falls back to the paywall when a profile exists',
+    (tester) async {
+      // A downgrade, or a step removed in a later release. Stranding the user on
+      // a route that no longer exists is the failure this guards. First run
+      // restarts onboarding; a profile exists → paywall (never cold: stranding
+      // a paying user is worse than asking again).
+      expect(Routes.resumeTarget('/step-from-the-future'), Routes.cold);
+      expect(Routes.resumeTarget(null), Routes.cold);
+      expect(Routes.resumeTarget(Routes.crew), Routes.crew);
 
-    // A profile row with no step is a *finished* onboarding: that user lands
-    // on home, never back on the cold open.
-    expect(Routes.resumeTarget(null, hasProfile: true), Routes.home);
-    expect(
-      Routes.resumeTarget('/step-from-the-future', hasProfile: true),
-      Routes.paywall,
-    );
-
-    // Funnel positions echo back: a kill on reveal/tune/explain/paywall/
-    // location relaunches onto itself, not onto onboarding or home.
-    for (final step in Routes.funnelResume) {
+      // A profile row with no step is a *finished* onboarding: that user lands
+      // on home, never back on the cold open.
+      expect(Routes.resumeTarget(null, hasProfile: true), Routes.home);
       expect(
-        Routes.resumeTarget(step, hasProfile: true),
-        step,
-        reason: 'funnel step $step should echo',
+        Routes.resumeTarget('/step-from-the-future', hasProfile: true),
+        Routes.paywall,
       );
-    }
 
-    await tester.pumpWidget(
-      VanteraApp(
-        db: db,
-        resumed: (van: const VanState(), step: '/step-from-the-future'),
-      ),
-    );
-    await tester.pumpAndSettle();
-    // Unknown + profile → paywall (fail closed to resumeTarget, never cold:
-    // stranding a paying user on the cold open is worse than asking again).
-    expect(
-      find.text('That’s your van’s number, not a rule of thumb.'),
-      findsOneWidget,
-    );
-    expect(find.text('Set up my van'), findsNothing);
+      // Funnel positions echo back: a kill on reveal/tune/explain/paywall/
+      // location relaunches onto itself, not onto onboarding or home.
+      for (final step in Routes.funnelResume) {
+        expect(
+          Routes.resumeTarget(step, hasProfile: true),
+          step,
+          reason: 'funnel step $step should echo',
+        );
+      }
 
-    // Unmount inside the test and pump, or drift's stream-close timer is
-    // still pending when the harness checks (same as the eight-taps test:
-    // this is the other test ending with stream-backed providers mounted).
-    await tester.pumpWidget(const SizedBox());
-    await tester.pumpAndSettle();
-  });
+      await tester.pumpWidget(
+        VanteraApp(
+          db: db,
+          resumed: (van: const VanState(), step: '/step-from-the-future'),
+        ),
+      );
+      await tester.pumpAndSettle();
+      // Unknown + profile → paywall (fail closed to resumeTarget, never cold:
+      // stranding a paying user on the cold open is worse than asking again).
+      expect(
+        find.text('That’s your van’s number, not a rule of thumb.'),
+        findsOneWidget,
+      );
+      expect(find.text('Set up my van'), findsNothing);
+
+      // Unmount inside the test and pump, or drift's stream-close timer is
+      // still pending when the harness checks (same as the eight-taps test:
+      // this is the other test ending with stream-backed providers mounted).
+      await tester.pumpWidget(const SizedBox());
+      await tester.pumpAndSettle();
+    },
+  );
 
   test('finished profile with locked entitlement fails open to the reveal', () {
     // Null entitlement (widget tests) keeps the old home target; a locked
     // entitlement starts at the aha already earned, not at the gate.
     final now = DateTime.now();
-    final locked = Entitlement(
-      state: EntitlementState.expired,
-      checkedAt: now,
-    );
+    final locked = Entitlement(state: EntitlementState.expired, checkedAt: now);
     expect(locked.unlocked(now), isFalse);
     // resumeTarget itself stays home — the fail-open lives in main.dart's
     // _failOpenInitialLocation, asserted here via the contract it implements.

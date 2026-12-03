@@ -88,18 +88,19 @@ extension _OfferStateParts on _OfferState {
           plansLoading: plansLoading,
         ),
         sub: switch (annual?.perMonth) {
-        // The saving, when and only when both halves came from the store
-        // as *numbers* — see `_savingPercent`. Everything else falls back
-        // to stating the per-month figure without a comparison.
-        //
-        // No per-month figure from the store means no saving claim at all.
-        // An unverifiable "save 50 %" is the kind of line that fails an
-        // App Store review and deserves to.
-        final perMonth? => pct != null
-            ? l.planPerMonthSaving(perMonth, pct)
-            : l.planPerMonthBilledYearly(perMonth),
-        null => null,
-      },
+          // The saving, when and only when both halves came from the store
+          // as *numbers* — see `_savingPercent`. Everything else falls back
+          // to stating the per-month figure without a comparison.
+          //
+          // No per-month figure from the store means no saving claim at all.
+          // An unverifiable "save 50 %" is the kind of line that fails an
+          // App Store review and deserves to.
+          final perMonth? =>
+            pct != null
+                ? l.planPerMonthSaving(perMonth, pct)
+                : l.planPerMonthBilledYearly(perMonth),
+          null => null,
+        },
       ),
     );
   }
@@ -130,10 +131,7 @@ extension _OfferStateParts on _OfferState {
   /// Reuses [L.gateUnlock] ("See plans →") rather than adding an ARB key in
   /// ten locales for a state the store rarely produces.
   Widget allPlansToggle({required L l}) {
-    return QuietButton(
-      l.gateUnlock,
-      onTap: () => _setShowAllPlans(true),
-    );
+    return QuietButton(l.gateUnlock, onTap: () => _setShowAllPlans(true));
   }
 
   /// Cards for store periods beyond annual/monthly, shown only behind the

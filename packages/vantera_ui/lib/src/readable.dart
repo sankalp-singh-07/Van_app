@@ -59,18 +59,21 @@ class Readable extends StatelessWidget {
     );
     // Phones (<600) stay pixel-identical: same ColoredBox>Center tree.
     if (isNarrow(MediaQuery.sizeOf(context).width)) {
-      return ColoredBox(color: C.bg, child: Center(child: box));
+      return ColoredBox(
+        color: C.bg,
+        child: Center(child: box),
+      );
     }
     if (hingeGap(context) <= 0) {
-      return ColoredBox(color: C.bg, child: Center(child: box));
+      return ColoredBox(
+        color: C.bg,
+        child: Center(child: box),
+      );
     }
     // Unfolded Duo: leading pane dodges the center hinge, C.bg letterbox kept.
     return ColoredBox(
       color: C.bg,
-      child: Align(
-        alignment: AlignmentDirectional.centerStart,
-        child: box,
-      ),
+      child: Align(alignment: AlignmentDirectional.centerStart, child: box),
     );
   }
 }

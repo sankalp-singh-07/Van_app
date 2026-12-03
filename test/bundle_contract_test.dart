@@ -53,20 +53,24 @@ void main() {
 
     test('country Georgia resolves to the georgia.ndjson URL', () {
       expect(
-        _urlFor(
-          (minLat: 41.5, minLon: 40.5, maxLat: 43.0, maxLon: 46.0),
-          _index(),
-        ),
+        _urlFor((
+          minLat: 41.5,
+          minLon: 40.5,
+          maxLat: 43.0,
+          maxLon: 46.0,
+        ), _index()),
         '$_base/georgia.ndjson',
       );
     });
 
     test('the US state resolves to the us-georgia.ndjson URL', () {
       expect(
-        _urlFor(
-          (minLat: 31.0, minLon: -84.5, maxLat: 34.0, maxLon: -81.5),
-          _index(),
-        ),
+        _urlFor((
+          minLat: 31.0,
+          minLon: -84.5,
+          maxLat: 34.0,
+          maxLon: -81.5,
+        ), _index()),
         '$_base/us-georgia.ndjson',
       );
     });
@@ -87,10 +91,12 @@ void main() {
 
     test('an uncovered box resolves to nothing, never to a neighbour', () {
       expect(
-        resolveBundleName(
-          (minLat: 0.0, minLon: 0.0, maxLat: 1.0, maxLon: 1.0),
-          _index(),
-        ),
+        resolveBundleName((
+          minLat: 0.0,
+          minLon: 0.0,
+          maxLat: 1.0,
+          maxLon: 1.0,
+        ), _index()),
         isNull,
       );
     });

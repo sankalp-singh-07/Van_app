@@ -126,9 +126,9 @@ class RevenueCatBilling implements BillingApi {
     // Bounded: a hung store must not pin the paywall on loading forever.
     // A timeout here surfaces as [BillingUnavailable] (see [_guard]), which
     // [plansProvider] soft-fails to an empty list with honest placeholders.
-    final offering =
-        (await Purchases.getOfferings().timeout(const Duration(seconds: 8)))
-            .current;
+    final offering = (await Purchases.getOfferings().timeout(
+      const Duration(seconds: 8),
+    )).current;
     if (offering == null) return const [];
 
     return [
@@ -172,9 +172,9 @@ class RevenueCatBilling implements BillingApi {
 
   @override
   Future<Entitlement> purchase(String planId) => _guard(() async {
-    final offering =
-        (await Purchases.getOfferings().timeout(const Duration(seconds: 8)))
-            .current;
+    final offering = (await Purchases.getOfferings().timeout(
+      const Duration(seconds: 8),
+    )).current;
     final package = offering?.availablePackages.firstWhere(
       (p) => p.identifier == planId,
       orElse: () => throw BillingFailure('unknown plan $planId'),

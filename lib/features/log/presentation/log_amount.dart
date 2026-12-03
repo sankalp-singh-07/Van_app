@@ -147,10 +147,7 @@ class _NoCapacity extends StatelessWidget {
           style: sans(size: 13, color: C.muted, height: 1.45),
         ),
         const SizedBox(height: 12),
-        QuietButton(
-          'Set tank size',
-          onTap: () => context.push(Routes.systems),
-        ),
+        QuietButton('Set tank size', onTap: () => context.push(Routes.systems)),
       ],
     ),
   );

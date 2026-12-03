@@ -150,9 +150,9 @@ MigrationStrategy _migration(AppDb db) => MigrationStrategy(
       // guard below makes that assumption loud: if a row ever exists, the
       // migration fails instead of silently discarding a contribution, and
       // the fix is a TableMigration with a `columnTransformer`, not a drop.
-      final existing = await db.customSelect(
-        'SELECT COUNT(*) AS c FROM service_reports',
-      ).getSingle();
+      final existing = await db
+          .customSelect('SELECT COUNT(*) AS c FROM service_reports')
+          .getSingle();
       if ((existing.read<int>('c')) > 0) {
         throw StateError(
           'from3To4: service_reports is not empty; '

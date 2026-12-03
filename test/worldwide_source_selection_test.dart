@@ -13,13 +13,11 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 
 String get _query => File('tool/worldwide_query_source.ps1').readAsStringSync();
-String get _single =>
-    File('tool/worldwide_process.ps1').readAsStringSync();
+String get _single => File('tool/worldwide_process.ps1').readAsStringSync();
 String get _batch => File('tool/worldwide_batch.ps1').readAsStringSync();
 String get _ingest => File('tool/ingest_services.dart').readAsStringSync();
 String get _worker => File('workers/src/service.ts').readAsStringSync();
-String get _extract =>
-    File('tool/pbf_extract/extract.js').readAsStringSync();
+String get _extract => File('tool/pbf_extract/extract.js').readAsStringSync();
 
 // --- pure-Dart mirrors -------------------------------------------------------
 
@@ -68,8 +66,7 @@ String selectSource({
   return 'queued-fail-closed';
 }
 
-List<Map<String, Object?>> mergeTiles(
-    List<List<Map<String, Object?>>> tiles) {
+List<Map<String, Object?>> mergeTiles(List<List<Map<String, Object?>>> tiles) {
   final merged = <String, Map<String, Object?>>{};
   for (final t in tiles) {
     for (final e in t) {
@@ -87,11 +84,13 @@ List<Map<String, Object?>> mergeTiles(
 
 Set<String> nwrClauses(String source) => RegExp(r'nwr\[([^\]]+)\]')
     .allMatches(source)
-    .map((m) => m
-        .group(1)!
-        .replaceAll('`', '')
-        .replaceAll('"', '')
-        .replaceAll(RegExp(r'\$\{TileBbox\}|\(\$bbox\)'), ''))
+    .map(
+      (m) => m
+          .group(1)!
+          .replaceAll('`', '')
+          .replaceAll('"', '')
+          .replaceAll(RegExp(r'\$\{TileBbox\}|\(\$bbox\)'), ''),
+    )
     .toSet();
 
 void main() {
@@ -106,9 +105,9 @@ void main() {
     expect(_single, contains('tool/worldwide_query_source.ps1'));
     expect(_single, contains('source selected: method='));
     expect(
-        selectSource(
-            queryPrimaryOk: true, queryFallbackOk: false, pbfOk: true),
-        'overpass-tile-query:level-0');
+      selectSource(queryPrimaryOk: true, queryFallbackOk: false, pbfOk: true),
+      'overpass-tile-query:level-0',
+    );
   });
 
   test('2. primary failure falls over to the alternate query endpoint', () {
@@ -122,9 +121,9 @@ void main() {
     expect(_query, contains('fallbackLevel'));
     expect(_query, contains('in cooldown, skipping'));
     expect(
-        selectSource(
-            queryPrimaryOk: false, queryFallbackOk: true, pbfOk: true),
-        'overpass-tile-query:level-1+');
+      selectSource(queryPrimaryOk: false, queryFallbackOk: true, pbfOk: true),
+      'overpass-tile-query:level-1+',
+    );
   });
 
   test('3. all query sources failure falls back to the PBF pipeline', () {
@@ -136,16 +135,18 @@ void main() {
     expect(_single, contains(r'Save-UrlRobust -Url $srcUrl -OutFile $pbf'));
     expect(_single, contains(r'Save-UrlRobust -Url "$srcUrl.md5"'));
     expect(_single, contains('checksum mismatch'));
-    expect(_single,
-        contains(r'node tool/pbf_extract/extract.js --in $pbf --out $elements'));
     expect(
-        selectSource(
-            queryPrimaryOk: false, queryFallbackOk: false, pbfOk: true),
-        'geofabrik-pbf');
+      _single,
+      contains(r'node tool/pbf_extract/extract.js --in $pbf --out $elements'),
+    );
     expect(
-        selectSource(
-            queryPrimaryOk: false, queryFallbackOk: false, pbfOk: false),
-        'queued-fail-closed');
+      selectSource(queryPrimaryOk: false, queryFallbackOk: false, pbfOk: true),
+      'geofabrik-pbf',
+    );
+    expect(
+      selectSource(queryPrimaryOk: false, queryFallbackOk: false, pbfOk: false),
+      'queued-fail-closed',
+    );
   });
 
   test('4. partial tile failure cannot publish', () {
@@ -163,30 +164,34 @@ void main() {
     expect(complete(required: 1, ok: 0), isFalse);
   });
 
-  test('5. successful per-tile cache is reused, corrupt cache never trusted',
-      () {
-    expect(_query, contains('tile-'));
-    expect(_query, contains('.meta.json'));
-    expect(_query, contains('cache reuse'));
-    expect(_query, contains('RefreshCache'));
-    expect(_query, contains(r'querySha256 -ne $QueryHash'));
-    expect(_query, contains(r'tileBbox -ne $Tile.bbox'));
-    // Valid-only writes: the tile body/meta move into place only after a
-    // validated fetch; revalidation happens on every cache hit.
-    expect(_query, contains('Read-ValidTileCache'));
-    expect(_query, contains('Test-TileBody'));
-    // The unit-level cleanup keeps the tile cache (reuse across reruns).
-    expect(_single, contains('query tile cache'));
-    expect(_single, contains('retained'));
-  });
+  test(
+    '5. successful per-tile cache is reused, corrupt cache never trusted',
+    () {
+      expect(_query, contains('tile-'));
+      expect(_query, contains('.meta.json'));
+      expect(_query, contains('cache reuse'));
+      expect(_query, contains('RefreshCache'));
+      expect(_query, contains(r'querySha256 -ne $QueryHash'));
+      expect(_query, contains(r'tileBbox -ne $Tile.bbox'));
+      // Valid-only writes: the tile body/meta move into place only after a
+      // validated fetch; revalidation happens on every cache hit.
+      expect(_query, contains('Read-ValidTileCache'));
+      expect(_query, contains('Test-TileBody'));
+      // The unit-level cleanup keeps the tile cache (reuse across reruns).
+      expect(_single, contains('query tile cache'));
+      expect(_single, contains('retained'));
+    },
+  );
 
   test('6. deterministic output: tiling, merge, ordering', () {
     // Deterministic tiling: row-major exact cover, clamped last row/col.
     final a = splitTiles(0, 0, 2.5, 1.5, 1.0);
     final b = splitTiles(0, 0, 2.5, 1.5, 1.0);
     expect(a, hasLength(6));
-    expect(a.map((t) => '${t.south},${t.west},${t.north},${t.east}').toList(),
-        b.map((t) => '${t.south},${t.west},${t.north},${t.east}').toList());
+    expect(
+      a.map((t) => '${t.south},${t.west},${t.north},${t.east}').toList(),
+      b.map((t) => '${t.south},${t.west},${t.north},${t.east}').toList(),
+    );
     expect(() => splitTiles(0, 170, 1, -170, 1.0), throwsArgumentError);
     // Deterministic merge: first-wins dedupe, type-then-id sort.
     final merged = mergeTiles([
@@ -199,10 +204,11 @@ void main() {
         {'type': 'way', 'id': 2, 'v': 'a'},
       ],
     ]);
-    expect(
-      merged.map((e) => '${e['type']}/${e['id']}').toList(),
-      ['node/10', 'way/2', 'way/3'],
-    );
+    expect(merged.map((e) => '${e['type']}/${e['id']}').toList(), [
+      'node/10',
+      'way/2',
+      'way/3',
+    ]);
     expect(merged.last['v'], 'a');
     // Script pins: sequential tiles, @() single-tile guard, sorted merge.
     expect(_query, contains(r'foreach ($tile in $tiles)'));
@@ -262,8 +268,12 @@ void main() {
     // reshape elements; the unit must not fork downstream by source.
     expect(_query, contains('.center'));
     expect(_extract, contains('center: { lat:'));
-    expect(_single,
-        contains(r'dart run tool/ingest_services.dart --region $RegionLabel --bbox $Bbox --out $ndjson --from $elements'));
+    expect(
+      _single,
+      contains(
+        r'dart run tool/ingest_services.dart --region $RegionLabel --bbox $Bbox --out $ndjson --from $elements',
+      ),
+    );
     expect(_single, contains('bundle_to_d1.dart'));
     expect(_single, contains('--remote'));
     expect(_single, contains('vantera-bundles-staging'));
@@ -291,7 +301,8 @@ void main() {
     expect(_single, contains('PBF fallback path'));
     expect(_single, contains('not removed'));
     final call = _single.indexOf(
-        r'node tool/pbf_extract/extract.js --in $pbf --out $elements');
+      r'node tool/pbf_extract/extract.js --in $pbf --out $elements',
+    );
     expect(call, isNot(-1));
     expect(_single.indexOf(r'if ($LASTEXITCODE -ne 0)', call), isNot(-1));
     expect(_single, contains(r'md5=$actual'));

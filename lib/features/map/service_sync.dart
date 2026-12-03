@@ -317,7 +317,10 @@ bool _sameArea(
   // Longitude degrees shrink with latitude; without the cosine the box is half
   // as wide at 60°N as at the equator. Capped so the span never exceeds the
   // server's limit no matter how far north the van goes.
-  final lonHalf = math.min(half / math.cos(lat * math.pi / 180).clamp(0.2, 1.0), 1.4);
+  final lonHalf = math.min(
+    half / math.cos(lat * math.pi / 180).clamp(0.2, 1.0),
+    1.4,
+  );
   return (
     minLat: math.max(lat - half, -90),
     minLon: math.max(lon - lonHalf, -180),

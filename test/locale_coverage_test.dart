@@ -17,20 +17,15 @@ import 'package:vantera/l10n/app_localizations.dart';
 void main() {
   const gatedPrefixes = ['paywall', 'reveal', 'buildDiscard'];
 
-  Map<String, dynamic> enArb() => jsonDecode(
-    File('lib/l10n/app_en.arb').readAsStringSync(),
-  )
-      as Map<String, dynamic>;
+  Map<String, dynamic> enArb() =>
+      jsonDecode(File('lib/l10n/app_en.arb').readAsStringSync())
+          as Map<String, dynamic>;
 
   test('gated keys exist in the EN template (fallback exists)', () {
     final arb = enArb();
     final keys = arb.keys
         .where((k) => !k.startsWith('@'))
-        .where(
-          (k) => gatedPrefixes.any(
-            (p) => k == p || k.startsWith(p),
-          ),
-        )
+        .where((k) => gatedPrefixes.any((p) => k == p || k.startsWith(p)))
         .toList();
     expect(keys, isNotEmpty, reason: 'no gated keys found in app_en.arb');
     // Spot-check the wall/beat keys the interim relies on.
@@ -71,17 +66,7 @@ void main() {
                 as Map<String, dynamic>)
             .map((k, v) => MapEntry(k, (v as List).cast<String>()));
     final arb = enArb();
-    const locales = [
-      'de',
-      'es',
-      'fr',
-      'it',
-      'ja',
-      'ko',
-      'pt',
-      'pt_BR',
-      'zh',
-    ];
+    const locales = ['de', 'es', 'fr', 'it', 'ja', 'ko', 'pt', 'pt_BR', 'zh'];
     final failures = <String>[];
     for (final loc in locales) {
       final other =

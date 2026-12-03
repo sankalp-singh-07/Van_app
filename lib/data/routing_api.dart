@@ -99,8 +99,7 @@ class Osrm {
       ids: [for (final c in take) c.point.id],
     );
     final hit = _cache[key];
-    if (hit != null &&
-        DateTime.now().difference(hit.at) < _cacheTtl) {
+    if (hit != null && DateTime.now().difference(hit.at) < _cacheTtl) {
       return hit.result;
     }
 
@@ -223,7 +222,8 @@ class Osrm {
     required double? towardLat,
     required double? towardLon,
     required List<String> ids,
-  }) => '${lat.toStringAsFixed(2)},${lon.toStringAsFixed(2)}'
+  }) =>
+      '${lat.toStringAsFixed(2)},${lon.toStringAsFixed(2)}'
       '|${towardLat?.toStringAsFixed(2)},${towardLon?.toStringAsFixed(2)}'
       "|${ids.join(',')}";
 

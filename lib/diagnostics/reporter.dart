@@ -248,9 +248,7 @@ class Reporter {
   /// Synchronously persist a fatal to temp (best-effort, never throws).
   static void persistFatalSync(CrashReport report) {
     try {
-      final file = File(
-        '${Directory.systemTemp.path}/vantera_fatals.jsonl',
-      );
+      final file = File('${Directory.systemTemp.path}/vantera_fatals.jsonl');
       file.writeAsStringSync(
         '${jsonEncode({
           'kind': report.kind,
@@ -258,11 +256,7 @@ class Reporter {
           'stack': report.stack,
           'fatal': report.fatal,
           'breadcrumbs': [
-            for (final c in report.breadcrumbs)
-              {
-                'at': c.at.toUtc().toIso8601String(),
-                'message': c.message,
-              },
+            for (final c in report.breadcrumbs) {'at': c.at.toUtc().toIso8601String(), 'message': c.message},
           ],
         })}\n',
         mode: FileMode.append,
@@ -277,9 +271,7 @@ class Reporter {
   // ignore: avoid_slow_async_io, startup flush must not block on sync IO.
   Future<void> flushPersistedFatals() async {
     try {
-      final file = File(
-        '${Directory.systemTemp.path}/vantera_fatals.jsonl',
-      );
+      final file = File('${Directory.systemTemp.path}/vantera_fatals.jsonl');
       // ignore: avoid_slow_async_io, startup flush must not block on sync IO.
       if (!await file.exists()) return;
       final lines = await file.readAsLines();

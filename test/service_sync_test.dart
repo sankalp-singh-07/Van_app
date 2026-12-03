@@ -48,7 +48,9 @@ void main() {
       overrides: [
         maybeAppDbProvider.overrideWithValue(db),
         serviceApiProvider.overrideWithValue(
-          ServiceApi(ApiClient(db, baseUrl: 'https://staging.test', http: http)),
+          ServiceApi(
+            ApiClient(db, baseUrl: 'https://staging.test', http: http),
+          ),
         ),
       ],
     );
@@ -74,11 +76,17 @@ void main() {
     expect(http.requests, hasLength(1));
     final url = http.requests.single.url;
     expect(url.path, '/v1/service/points');
-    expect(url.queryParameters.keys, containsAll(['south', 'west', 'north', 'east']));
     expect(
-      url.queryParameters.keys.where((k) => const {'lat', 'lon', 'position'}.contains(k)),
+      url.queryParameters.keys,
+      containsAll(['south', 'west', 'north', 'east']),
+    );
+    expect(
+      url.queryParameters.keys.where(
+        (k) => const {'lat', 'lon', 'position'}.contains(k),
+      ),
       isEmpty,
-      reason: 'the approved service-query path sends a bbox, never a position fix',
+      reason:
+          'the approved service-query path sends a bbox, never a position fix',
     );
 
     // Mapped into the existing Service model, real OSM shape and all.
@@ -94,12 +102,9 @@ void main() {
 
     // And the local repo now holds them: the offline path serves the same rows
     // with no network involved.
-    final cached = await repoOf(c).inBox(
-      minLat: 52.9,
-      minLon: 8.0,
-      maxLat: 53.7,
-      maxLon: 9.1,
-    );
+    final cached = await repoOf(
+      c,
+    ).inBox(minLat: 52.9, minLon: 8.0, maxLat: 53.7, maxLon: 9.1);
     expect(cached.map((p) => p.id), contains('osm:node/10047134679'));
 
     // Filtering and ranking still work over the real-shaped rows: the free-only
@@ -170,27 +175,25 @@ void main() {
     final c = fresh(lat: 53.3, lon: 8.8);
     http.respondWith(_bremenPage);
 
-    final points = await c.read(serviceSyncProvider).refreshBox(
-      minLat: 52.8,
-      minLon: 7.96,
-      maxLat: 53.8,
-      maxLon: 9.64,
-    );
+    final points = await c
+        .read(serviceSyncProvider)
+        .refreshBox(minLat: 52.8, minLon: 7.96, maxLat: 53.8, maxLon: 9.64);
 
     expect(http.requests, hasLength(1));
     final url = http.requests.single.url;
     expect(
-      url.queryParameters.keys.where((k) => const {'lat', 'lon', 'position'}.contains(k)),
+      url.queryParameters.keys.where(
+        (k) => const {'lat', 'lon', 'position'}.contains(k),
+      ),
       isEmpty,
-      reason: 'the approved service-query path sends a bbox, never a position fix',
+      reason:
+          'the approved service-query path sends a bbox, never a position fix',
     );
     expect(points.map((p) => p.id), contains('osm:node/10047134679'));
 
     // The existing local stream picks up the cached rows with no new request:
     // network filled the table, the stream is what the UI reads.
-    final streamed = await repoOf(
-      c,
-    ).watchNear(lat: 53.3, lon: 8.8).first;
+    final streamed = await repoOf(c).watchNear(lat: 53.3, lon: 8.8).first;
     expect(streamed.map((p) => p.id), contains('osm:node/10047134679'));
     expect(http.requests, hasLength(1));
   });
@@ -199,18 +202,12 @@ void main() {
     final c = fresh(lat: 53.3, lon: 8.8);
     http.respondWith(_bremenPage);
 
-    await c.read(serviceSyncProvider).refreshBox(
-      minLat: 52.8,
-      minLon: 7.96,
-      maxLat: 53.8,
-      maxLon: 9.64,
-    );
-    await c.read(serviceSyncProvider).refreshBox(
-      minLat: 52.81,
-      minLon: 7.97,
-      maxLat: 53.81,
-      maxLon: 9.65,
-    );
+    await c
+        .read(serviceSyncProvider)
+        .refreshBox(minLat: 52.8, minLon: 7.96, maxLat: 53.8, maxLon: 9.64);
+    await c
+        .read(serviceSyncProvider)
+        .refreshBox(minLat: 52.81, minLon: 7.97, maxLat: 53.81, maxLon: 9.65);
 
     expect(http.requests, hasLength(1));
   });
@@ -219,19 +216,18 @@ void main() {
     final c = fresh(lat: 53.3, lon: 8.8);
     http.respondWith(_bremenPage);
 
-    await c.read(serviceSyncProvider).refreshBox(
-      minLat: 52.8,
-      minLon: 7.96,
-      maxLat: 53.8,
-      maxLon: 9.64,
-    );
-    await c.read(serviceSyncProvider).refreshBox(
-      minLat: 47.0,
-      minLon: 1.0,
-      maxLat: 48.0,
-      maxLon: 2.5,
-      force: true,
-    );
+    await c
+        .read(serviceSyncProvider)
+        .refreshBox(minLat: 52.8, minLon: 7.96, maxLat: 53.8, maxLon: 9.64);
+    await c
+        .read(serviceSyncProvider)
+        .refreshBox(
+          minLat: 47.0,
+          minLon: 1.0,
+          maxLat: 48.0,
+          maxLon: 2.5,
+          force: true,
+        );
 
     expect(http.requests, hasLength(2));
   });
@@ -253,12 +249,9 @@ void main() {
         );
     http.respondWith(_bremenPage);
 
-    final points = await c.read(serviceSyncProvider).refreshBox(
-      minLat: 40,
-      minLon: -2,
-      maxLat: 50,
-      maxLon: 8,
-    );
+    final points = await c
+        .read(serviceSyncProvider)
+        .refreshBox(minLat: 40, minLon: -2, maxLat: 50, maxLon: 8);
 
     expect(http.requests, isEmpty);
     expect(points.map((p) => p.id), ['osm:node/9']);
@@ -294,13 +287,15 @@ void main() {
         );
     http.respondWith('boom', status: 500);
 
-    final points = await c.read(serviceSyncProvider).refreshBox(
-      minLat: 52.8,
-      minLon: 7.96,
-      maxLat: 53.8,
-      maxLon: 9.64,
-      force: true,
-    );
+    final points = await c
+        .read(serviceSyncProvider)
+        .refreshBox(
+          minLat: 52.8,
+          minLon: 7.96,
+          maxLat: 53.8,
+          maxLon: 9.64,
+          force: true,
+        );
 
     expect(points.map((p) => p.id), ['osm:node/9']);
   });

@@ -133,7 +133,9 @@ class HttpAuthApi implements AuthApi, SessionRestoringAuthApi {
       return;
     } on AuthFailure catch (e) {
       final r = e.reason.toLowerCase();
-      if (r.contains('401') || r.contains('unauthorised') || r.contains('unauthorized')) {
+      if (r.contains('401') ||
+          r.contains('unauthorised') ||
+          r.contains('unauthorized')) {
         return;
       }
       rethrow;

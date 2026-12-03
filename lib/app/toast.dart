@@ -32,12 +32,7 @@ const kToastBottomOffset = 90.0;
 /// while one is showing queues behind it instead of evicting it, so an undo
 /// window stays for its full duration and the critical message follows.
 
-
-void showToast(
-  BuildContext context,
-  String msg, {
-  bool critical = false,
-}) {
+void showToast(BuildContext context, String msg, {bool critical = false}) {
   final mq = MediaQuery.of(context);
   // SideNav mode has no bottom nav: clear gesture bar only (+16), else +74.
   final hasBottomNav = mq.size.width < kSideNavWidth;
@@ -118,7 +113,11 @@ void showToastVia(
 /// a toast stops being transient and should have been a card. [floorMs] is
 /// raised by the undo snackbar, whose floor is the length of the undo window
 /// rather than of the sentence.
-Duration readingTime(String msg, {int floorMs = 2000, double textScaler = 1.0}) {
+Duration readingTime(
+  String msg, {
+  int floorMs = 2000,
+  double textScaler = 1.0,
+}) {
   const cjk = r'[\u3040-\u30FF\u3400-\u4DBF\u4E00-\u9FFF\uAC00-\uD7AF]';
   final isCjk = RegExp(cjk).hasMatch(msg);
   final cap = textScaler > 1.3 ? 12000 : 8000;

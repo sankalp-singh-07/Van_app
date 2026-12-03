@@ -170,8 +170,7 @@ class _ServiceMapViewState extends State<ServiceMapView>
         old.points.length != widget.points.length ||
         _pointsHash(old.points, old.selectedId) !=
             _pointsHash(widget.points, widget.selectedId);
-    final fillsChanged =
-        _fillsHashOf(old.fills) != _fillsHashOf(widget.fills);
+    final fillsChanged = _fillsHashOf(old.fills) != _fillsHashOf(widget.fills);
     // First fix: the initial camera was built while the position was still
     // resolving, so fly from the fallback to the van once it lands.
     if (old.centre == null && widget.centre != null) _flyToFixIfFirst();
@@ -243,9 +242,7 @@ class _ServiceMapViewState extends State<ServiceMapView>
     final onEscape = widget.onEscape;
     if (onEscape == null) return withSafeArea;
     return CallbackShortcuts(
-      bindings: {
-        const SingleActivator(LogicalKeyboardKey.escape): onEscape,
-      },
+      bindings: {const SingleActivator(LogicalKeyboardKey.escape): onEscape},
       child: Focus(autofocus: false, child: withSafeArea),
     );
   }

@@ -138,7 +138,10 @@ mixin _MapViewLogic on State<ServiceMapView> {
     _flyToFixIfFirst();
   }
 
-  Future<void> _pushPoints({bool pushPoints = true, bool pushFills = true}) async {
+  Future<void> _pushPoints({
+    bool pushPoints = true,
+    bool pushFills = true,
+  }) async {
     final c = _controller;
     if (c == null) return;
     // One payload, one channel crossing per changed source. An unchanged
@@ -171,11 +174,9 @@ mixin _MapViewLogic on State<ServiceMapView> {
       }
       // Then clusters: zoom in rather than dead-end. Querying every layer
       // would also hit roads and water; these two are the only tappables.
-      final clusters = await c.queryRenderedFeatures(
-        screen,
-        [kClusterLayerId],
-        null,
-      );
+      final clusters = await c.queryRenderedFeatures(screen, [
+        kClusterLayerId,
+      ], null);
       if (clusters.isEmpty) return;
       try {
         final zoom = (await c.queryCameraPosition())?.zoom ?? 8;
@@ -361,7 +362,9 @@ class _LocationBlockedCard extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Text(
-            serviceDisabled ? l.locationServiceOffTitle : l.locationBlockedTitle,
+            serviceDisabled
+                ? l.locationServiceOffTitle
+                : l.locationBlockedTitle,
             style: sans(size: 14, weight: FontWeight.w600),
           ),
           const SizedBox(height: 4),

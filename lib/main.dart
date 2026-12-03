@@ -114,7 +114,10 @@ bool _reachedDatabase = false;
 /// already earned — rather than at home, where the gate would be the first
 /// thing they see. Null entitlement (widget tests, which pass none) keeps the
 /// old target.
-String _failOpenInitialLocation(ProfileDraft? resumed, Entitlement? entitlement) {
+String _failOpenInitialLocation(
+  ProfileDraft? resumed,
+  Entitlement? entitlement,
+) {
   final target = Routes.resumeTarget(
     resumed?.step,
     hasProfile: resumed != null,
@@ -164,9 +167,7 @@ Future<void> _start(Flavor flavor) async {
   // a user off step 3. Fail-open: null on any platform error.
   final coldRoute = await readColdNotificationRoute();
   final String? initialRoute =
-      (coldRoute != null &&
-          coldRoute.isNotEmpty &&
-          resumed?.step == null)
+      (coldRoute != null && coldRoute.isNotEmpty && resumed?.step == null)
       ? coldRoute
       : null;
 

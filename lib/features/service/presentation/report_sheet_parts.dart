@@ -102,18 +102,14 @@ class _ReportForm extends StatelessWidget {
               Expanded(
                 child: _Secondary(
                   label: l.reportSheetTakePhoto,
-                  onTap: busy
-                      ? () {}
-                      : () => onAddPhoto(ImageSource.camera),
+                  onTap: busy ? () {} : () => onAddPhoto(ImageSource.camera),
                 ),
               ),
               const SizedBox(width: 8),
               Expanded(
                 child: _Secondary(
                   label: l.reportSheetChoosePhoto,
-                  onTap: busy
-                      ? () {}
-                      : () => onAddPhoto(ImageSource.gallery),
+                  onTap: busy ? () {} : () => onAddPhoto(ImageSource.gallery),
                 ),
               ),
             ],

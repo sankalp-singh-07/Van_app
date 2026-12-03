@@ -67,77 +67,79 @@ class TrialSheet extends ConsumerWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             mainAxisSize: MainAxisSize.min,
             children: [
-            Text(l.autonomyEyebrow, style: mono(size: 11, spacing: 3)),
-            Text(
-              f.duration(a.totalHours),
-              style: mono(size: 44, color: C.accent, spacing: -1.5),
-            ),
-            const SizedBox(height: 12),
-            // A running trial with the store's date, an expired (or never
-            // started) trial with a way back, and a loading row for every
-            // "the answer is not in yet" in between. A trial claiming to run
-            // with no date beyond 8 s falls back to expired rather than
-            // spinning forever (store date missing, not pending).
-            _EndsLine(ends: ends, isTrial: isTrial, expired: expired),
-            const SizedBox(height: 16),
-            Text(l.sinceYouStarted, style: mono(size: 11, spacing: 2)),
-            const SizedBox(height: 8),
-            _Stat(value: f.integer(logs), label: l.fillsLogged(logs)),
-            // Only once the estimator is off the prior. Before that there is no
-            // "your real use" to report and the row is absent rather than
-            // hedged — see `Confidence`.
-            if (rate != null && rate.confidence != Confidence.estimated)
-              _Stat(
-                value: l.perDay(
-                  f.measure(canonicalMeasure(binding.key, binding.ratePerDay)),
+              Text(l.autonomyEyebrow, style: mono(size: 11, spacing: 3)),
+              Text(
+                f.duration(a.totalHours),
+                style: mono(size: 44, color: C.accent, spacing: -1.5),
+              ),
+              const SizedBox(height: 12),
+              // A running trial with the store's date, an expired (or never
+              // started) trial with a way back, and a loading row for every
+              // "the answer is not in yet" in between. A trial claiming to run
+              // with no date beyond 8 s falls back to expired rather than
+              // spinning forever (store date missing, not pending).
+              _EndsLine(ends: ends, isTrial: isTrial, expired: expired),
+              const SizedBox(height: 16),
+              Text(l.sinceYouStarted, style: mono(size: 11, spacing: 2)),
+              const SizedBox(height: 8),
+              _Stat(value: f.integer(logs), label: l.fillsLogged(logs)),
+              // Only once the estimator is off the prior. Before that there is no
+              // "your real use" to report and the row is absent rather than
+              // hedged — see `Confidence`.
+              if (rate != null && rate.confidence != Confidence.estimated)
+                _Stat(
+                  value: l.perDay(
+                    f.measure(
+                      canonicalMeasure(binding.key, binding.ratePerDay),
+                    ),
+                  ),
+                  // The label as-is, not lowercased: it is localised, and
+                  // lowercasing a localised string is wrong in half the locales
+                  // that capitalise nouns. The ARB sentence leads with it.
+                  label: l.yourRealUse(
+                    binding.label,
+                    confidenceText(l, rate.confidence),
+                  ),
                 ),
-                // The label as-is, not lowercased: it is localised, and
-                // lowercasing a localised string is wrong in half the locales
-                // that capitalise nouns. The ARB sentence leads with it.
-                label: l.yourRealUse(
-                  binding.label,
-                  confidenceText(l, rate.confidence),
+              if (binding.accuracy != null)
+                _Stat(
+                  value: l.percentAccurate(binding.accuracy!.round()),
+                  label: l.modelAccuracy,
                 ),
+              const SizedBox(height: 16),
+              Text(
+                ends != null
+                    ? l.planStartsOn(f.date(ends))
+                    : expired
+                    ? l.trialExpiredBody
+                    : l.checkingPrices,
+                style: sans(size: 14, color: C.muted, height: 1.5),
               ),
-            if (binding.accuracy != null)
-              _Stat(
-                value: l.percentAccurate(binding.accuracy!.round()),
-                label: l.modelAccuracy,
-              ),
-            const SizedBox(height: 16),
-            Text(
-              ends != null
-                  ? l.planStartsOn(f.date(ends))
-                  : expired
-                  ? l.trialExpiredBody
-                  : l.checkingPrices,
-              style: sans(size: 14, color: C.muted, height: 1.5),
-            ),
-            const SizedBox(height: 18),
-            if (expired)
-              AccentButton(
-                l.gateUnlock,
-                onTap: () {
-                  Navigator.of(context).pop();
-                  openOffer(context, from: 'trialSheet');
-                },
-              )
-            else
-              AccentButton(
-                l.soundsGood,
-                onTap: () => Navigator.of(context).pop(),
-              ),
-            // Absent when expired: the primary button above already goes to
-            // the paywall, and a second route there is noise, not choice.
-            if (!expired)
-              QuietButton(
-                l.managePlan,
-                onTap: () {
-                  Navigator.of(context).pop();
-                  openOffer(context, from: 'trialSheet');
-                },
-              ),
-          ],
+              const SizedBox(height: 18),
+              if (expired)
+                AccentButton(
+                  l.gateUnlock,
+                  onTap: () {
+                    Navigator.of(context).pop();
+                    openOffer(context, from: 'trialSheet');
+                  },
+                )
+              else
+                AccentButton(
+                  l.soundsGood,
+                  onTap: () => Navigator.of(context).pop(),
+                ),
+              // Absent when expired: the primary button above already goes to
+              // the paywall, and a second route there is noise, not choice.
+              if (!expired)
+                QuietButton(
+                  l.managePlan,
+                  onTap: () {
+                    Navigator.of(context).pop();
+                    openOffer(context, from: 'trialSheet');
+                  },
+                ),
+            ],
           ),
         ),
       ),
@@ -200,10 +202,7 @@ class _EndsLineState extends ConsumerState<_EndsLine> {
         ),
         const SizedBox(width: 8),
         Expanded(
-          child: Text(
-            l.checkingPrices,
-            style: sans(size: 14, color: C.muted),
-          ),
+          child: Text(l.checkingPrices, style: sans(size: 14, color: C.muted)),
         ),
       ],
     );

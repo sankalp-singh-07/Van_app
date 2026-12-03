@@ -84,24 +84,21 @@ class ForecastRepo {
   Future<void> save(String cell, List<DayForecast> forecast) async {
     final now = DateTime.now().toUtc();
     await _db.batch((b) {
-      b.insertAllOnConflictUpdate(
-        _db.forecastCache,
-        [
-          for (final d in forecast)
-            ForecastCacheCompanion.insert(
-              cell: cell,
-              day: _midnight(d.day),
-              payload: jsonEncode({
-                'peakSunHours': d.peakSunHours,
-                'ambientC': d.ambientC,
-                'minC': d.minC,
-                'ghiWhM2': d.ghiWhM2,
-              }),
-              fetchedAt: d.fetchedAt ?? now,
-              ttlSeconds: Value(parameters.ttl.inSeconds),
-            ),
-        ],
-      );
+      b.insertAllOnConflictUpdate(_db.forecastCache, [
+        for (final d in forecast)
+          ForecastCacheCompanion.insert(
+            cell: cell,
+            day: _midnight(d.day),
+            payload: jsonEncode({
+              'peakSunHours': d.peakSunHours,
+              'ambientC': d.ambientC,
+              'minC': d.minC,
+              'ghiWhM2': d.ghiWhM2,
+            }),
+            fetchedAt: d.fetchedAt ?? now,
+            ttlSeconds: Value(parameters.ttl.inSeconds),
+          ),
+      ]);
     });
   }
 

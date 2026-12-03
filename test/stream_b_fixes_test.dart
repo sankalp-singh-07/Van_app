@@ -12,24 +12,15 @@ void main() {
     });
 
     test('finished onboarding lands home', () {
-      expect(
-        Routes.resumeTarget(null, hasProfile: true),
-        Routes.home,
-      );
+      expect(Routes.resumeTarget(null, hasProfile: true), Routes.home);
     });
 
     test('incomplete draft resumes its step', () {
       for (final s in Routes.onboarding) {
-        expect(
-          Routes.resumeTarget(s, hasProfile: true),
-          s,
-        );
+        expect(Routes.resumeTarget(s, hasProfile: true), s);
       }
       for (final s in Routes.funnelResume) {
-        expect(
-          Routes.resumeTarget(s, hasProfile: true),
-          s,
-        );
+        expect(Routes.resumeTarget(s, hasProfile: true), s);
       }
     });
 
@@ -75,10 +66,7 @@ void main() {
       expect(Routes.isForwardStep(Routes.reveal, Routes.summary), isTrue);
       // Null/unknown stored steps allow nothing (caller falls back).
       expect(Routes.isForwardStep(null, Routes.rig), isFalse);
-      expect(
-        Routes.isForwardStep('/deleted-step', Routes.rig),
-        isFalse,
-      );
+      expect(Routes.isForwardStep('/deleted-step', Routes.rig), isFalse);
     });
   });
 
@@ -89,10 +77,7 @@ void main() {
       expect(path, '/stop/${Uri.encodeComponent(id)}');
       expect(path.contains('/stop/osm:node/'), isFalse);
       // Round-trips through decode.
-      expect(
-        Uri.decodeComponent(path.replaceFirst('/stop/', '')),
-        id,
-      );
+      expect(Uri.decodeComponent(path.replaceFirst('/stop/', '')), id);
     });
 
     test('serviceFor encodes slashes', () {
@@ -143,10 +128,7 @@ void main() {
   group('HomeIntent equality', () {
     test('const intents equal, distinct intents differ', () {
       expect(const HomeIntent(), const HomeIntent());
-      expect(
-        const HomeIntent(openLog: true),
-        isNot(const HomeIntent()),
-      );
+      expect(const HomeIntent(openLog: true), isNot(const HomeIntent()));
       expect(
         const HomeIntent(openTrial: true),
         isNot(const HomeIntent(openLog: true)),

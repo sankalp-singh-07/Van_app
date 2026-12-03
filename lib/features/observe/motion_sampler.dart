@@ -77,12 +77,7 @@ class MotionSampler {
     final lastAt = _lastAt;
     if (lastAt != null &&
         now.difference(lastAt) < minInterval &&
-        haversineKm(
-              _lastLat!,
-              _lastLon!,
-              at.latitude!,
-              at.longitude!,
-            ) <
+        haversineKm(_lastLat!, _lastLon!, at.latitude!, at.longitude!) <
             minDisplacementKm) {
       return;
     }

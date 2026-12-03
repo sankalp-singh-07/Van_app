@@ -103,21 +103,36 @@ void main() {
     );
 
     test('a dismissed chooser is a cancel, not a failure', () async {
-      Future<bool> cancel(Uri _, {LaunchMode mode = LaunchMode.platformDefault}) async {
+      Future<bool> cancel(
+        Uri _, {
+        LaunchMode mode = LaunchMode.platformDefault,
+      }) async {
         throw PlatformException(code: 'USER_CANCELLED');
       }
 
-      expect(await openDirections(point, launch: cancel), DirectionsResult.cancelled);
+      expect(
+        await openDirections(point, launch: cancel),
+        DirectionsResult.cancelled,
+      );
     });
 
     test('nothing taking it is unavailable', () async {
-      Future<bool> nope(Uri _, {LaunchMode mode = LaunchMode.platformDefault}) async => false;
+      Future<bool> nope(
+        Uri _, {
+        LaunchMode mode = LaunchMode.platformDefault,
+      }) async => false;
 
-      expect(await openDirections(point, launch: nope), DirectionsResult.unavailable);
+      expect(
+        await openDirections(point, launch: nope),
+        DirectionsResult.unavailable,
+      );
     });
 
     test('a handler opening it is opened', () async {
-      Future<bool> yes(Uri _, {LaunchMode mode = LaunchMode.platformDefault}) async => true;
+      Future<bool> yes(
+        Uri _, {
+        LaunchMode mode = LaunchMode.platformDefault,
+      }) async => true;
 
       expect(await openDirections(point, launch: yes), DirectionsResult.opened);
     });
