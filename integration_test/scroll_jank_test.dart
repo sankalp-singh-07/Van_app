@@ -92,7 +92,7 @@ void main() {
     await pumpAt(tester, db, Routes.home);
 
     await binding.watchPerformance(
-      () => fling(tester, find.byType(ListView).first),
+      () => fling(tester, find.byType(SingleChildScrollView).first),
       reportKey: 'home_scroll',
     );
 
