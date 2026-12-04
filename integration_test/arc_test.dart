@@ -2,13 +2,12 @@ import 'dart:io';
 
 import 'package:drift/native.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
-import 'package:vantera/app/data_providers.dart';
 import 'package:vantera/app/router.dart';
 import 'package:vantera/data/app_db.dart';
-import 'package:vantera/l10n/app_localizations.dart';
+import 'package:vantera/main.dart';
+import 'package:vantera_domain/vantera_domain.dart';
 
 import '../tool/budgets.dart';
 
@@ -27,21 +26,32 @@ import '../tool/budgets.dart';
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
 
-  Future<void> launch(WidgetTester tester, AppDb db, {String? at}) async {
+  Future<void> launch(
+    WidgetTester tester,
+    AppDb db, {
+    String? at,
+    ({VanState van, String? step})? resumed,
+    Entitlement? entitlement,
+  }) async {
     await tester.pumpWidget(
-      ProviderScope(
-        overrides: [maybeAppDbProvider.overrideWithValue(db)],
-        child: MaterialApp.router(
-          debugShowCheckedModeBanner: false,
-          localizationsDelegates: L.localizationsDelegates,
-          supportedLocales: L.supportedLocales,
-          routerConfig: createRouter(initialLocation: at ?? Routes.cold),
-          theme: ThemeData(brightness: Brightness.dark),
-        ),
+      VanteraApp(
+        db: db,
+        resumed: resumed,
+        entitlement: entitlement,
+        initialRoute: at,
       ),
     );
     await tester.pumpAndSettle();
   }
+
+  Entitlement unlocked() => Entitlement(
+    state: EntitlementState.active,
+    productId: 'test.active',
+    expiresAt: DateTime.now().toUtc().add(const Duration(days: 30)),
+    willRenew: true,
+    trialConsumed: true,
+    checkedAt: DateTime.now().toUtc(),
+  );
 
   testWidgets('the whole arc, on device', (tester) async {
     final db = AppDb.forTesting(NativeDatabase.memory());
@@ -76,22 +86,41 @@ void main() {
       EnginePhase.sendSemanticsUpdate,
       const Duration(seconds: 20),
     );
-    await tester.tap(find.text('YOUR AUTONOMY'));
+    await tester.tap(find.text('YOU CAN STAY OUT'));
     await tester.pumpAndSettle();
 
-    // The what-if, then the paywall. Nothing is dragged here — that is
+    // The location ask sits between the reveal and the what-if. Open the
+    // primer, then decline it: the app is fully functional with no position,
+    // and this walk is not a permissions test.
+    await tester.tap(find.text('Sharpen my solar'));
+    await tester.pumpAndSettle();
+    expect(find.textContaining('sunlight'), findsOneWidget);
+    await tester.tap(find.text('Not now'));
+    await tester.pumpAndSettle();
+    expect(find.text('What would give you longer?'), findsOneWidget);
+
+    // The explain screen, then the paywall. Nothing is dragged here — that is
     // `tune_test.dart`'s job; this walk only proves the route exists on a real
     // device and that the screen after it is the offer.
-    await tester.tap(find.text('So what would fix it?'));
+    await tester.tap(find.text('How we got this'));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('Keep my number live'));
+    expect(find.text('The arithmetic'), findsOneWidget);
+    await tester.tap(find.text('Start my free trial'));
     await tester.pumpAndSettle();
 
-    // Home, through whatever the paywall did.
-    if (find.byIcon(Icons.close).evaluate().isNotEmpty) {
-      await tester.tap(find.byIcon(Icons.close));
-      await tester.pumpAndSettle();
-    }
+    // Buy through the fake store the profile build is wired to. The paywall
+    // scrolls; its primary action is below the fold on a phone.
+    await tester.scrollUntilVisible(
+      find.text('Start 7 days free'),
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Start 7 days free'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text("I'll do it later"));
+    await tester.pumpAndSettle();
+    expect(find.text('OFF-GRID FOR'), findsOneWidget);
 
     // Every tab is reachable and none of them reports being unbuilt.
     for (final tab in const ['LOG', 'MAP', 'BUILD', 'HOME']) {
@@ -116,9 +145,15 @@ void main() {
     final db = AppDb.forTesting(NativeDatabase.memory());
     addTearDown(db.close);
 
-    await launch(tester, db, at: Routes.home);
+    await launch(
+      tester,
+      db,
+      at: Routes.home,
+      resumed: (van: const VanState(), step: null),
+      entitlement: unlocked(),
+    );
 
-    expect(find.text('AUTONOMY'), findsOneWidget);
+    expect(find.text('OFF-GRID FOR'), findsOneWidget);
     // State Rule 1: offline is a state, not a failure. No dialog, no banner.
     expect(find.byType(AlertDialog), findsNothing);
     expect(find.byType(CircularProgressIndicator), findsNothing);
@@ -128,7 +163,13 @@ void main() {
     final db = AppDb.forTesting(NativeDatabase.memory());
     addTearDown(db.close);
 
-    await launch(tester, db, at: Routes.home);
+    await launch(
+      tester,
+      db,
+      at: Routes.home,
+      resumed: (van: const VanState(), step: null),
+      entitlement: unlocked(),
+    );
     for (var i = 0; i < 3; i++) {
       for (final tab in const ['LOG', 'MAP', 'BUILD', 'HOME']) {
         await tester.tap(find.text(tab));
